@@ -1,6 +1,336 @@
 {
- "atualizado_em": "2026-11-28T07:47:22+00:00",
+ "atualizado_em": "2026-11-28T20:01:08+00:00",
  "jogos": [
+  {
+   "id": "401876382",
+   "selecionado_em": "2026-11-28T20:01:08+00:00",
+   "estado": "pendente",
+   "data": "2026-12-05T19:45Z",
+   "liga": "Ligue 1",
+   "pais": "França",
+   "liga_id": "fra.1",
+   "casa": {
+    "nome": "AS Monaco",
+    "posicao": 9,
+    "total": 18
+   },
+   "fora": {
+    "nome": "Angers",
+    "posicao": 17,
+    "total": 18
+   },
+   "criterios": [
+    "serie_derrotas"
+   ],
+   "favorito": "casa",
+   "aposta": "1",
+   "cotas": {
+    "2": 8.0,
+    "1": 1.27,
+    "X": 5.25
+   },
+   "cota": 1.27
+  },
+  {
+   "id": "401876385",
+   "selecionado_em": "2026-11-28T20:01:08+00:00",
+   "estado": "pendente",
+   "data": "2026-12-05T19:45Z",
+   "liga": "Ligue 1",
+   "pais": "França",
+   "liga_id": "fra.1",
+   "casa": {
+    "nome": "Lens",
+    "posicao": 7,
+    "total": 18
+   },
+   "fora": {
+    "nome": "Le Havre AC",
+    "posicao": 18,
+    "total": 18
+   },
+   "criterios": [
+    "serie_derrotas"
+   ],
+   "favorito": "casa",
+   "aposta": "1",
+   "cotas": {
+    "2": 6.0,
+    "1": 1.41,
+    "X": 4.45
+   },
+   "cota": 1.41
+  },
+  {
+   "id": "401878315",
+   "selecionado_em": "2026-11-28T20:01:08+00:00",
+   "estado": "pendente",
+   "data": "2026-12-05T17:30Z",
+   "liga": "Premiership",
+   "pais": "Escócia",
+   "liga_id": "sco.1",
+   "casa": {
+    "nome": "St Mirren",
+    "posicao": 11,
+    "total": 12
+   },
+   "fora": {
+    "nome": "Heart of Midlothian",
+    "posicao": 4,
+    "total": 12
+   },
+   "criterios": [
+    "serie_derrotas"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
+   "cota": null
+  },
+  {
+   "id": "401881735",
+   "selecionado_em": "2026-11-28T20:01:08+00:00",
+   "estado": "pendente",
+   "data": "2026-12-05T16:00Z",
+   "liga": "Bundesliga",
+   "pais": "Áustria",
+   "liga_id": "aut.1",
+   "casa": {
+    "nome": "TSV Hartberg",
+    "posicao": 4,
+    "total": 12
+   },
+   "fora": {
+    "nome": "Grazer AK",
+    "posicao": 11,
+    "total": 12
+   },
+   "criterios": [
+    "serie_derrotas"
+   ],
+   "favorito": "casa",
+   "aposta": "1",
+   "cota": null
+  },
+  {
+   "id": "401878513",
+   "selecionado_em": "2026-11-28T20:01:08+00:00",
+   "estado": "pendente",
+   "data": "2026-12-05T15:00Z",
+   "liga": "Championship",
+   "pais": "Escócia",
+   "liga_id": "sco.2",
+   "casa": {
+    "nome": "Queen's Park",
+    "posicao": 10,
+    "total": 10
+   },
+   "fora": {
+    "nome": "Arbroath",
+    "posicao": 8,
+    "total": 10
+   },
+   "criterios": [
+    "serie_derrotas"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
+   "cota": null
+  },
+  {
+   "id": "401878318",
+   "selecionado_em": "2026-11-28T20:01:08+00:00",
+   "estado": "pendente",
+   "data": "2026-12-05T15:00Z",
+   "liga": "Premiership",
+   "pais": "Escócia",
+   "liga_id": "sco.1",
+   "casa": {
+    "nome": "Dundee",
+    "posicao": 8,
+    "total": 12
+   },
+   "fora": {
+    "nome": "Falkirk",
+    "posicao": 3,
+    "total": 12
+   },
+   "criterios": [
+    "serie_derrotas"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
+   "cota": null
+  },
+  {
+   "id": "401880748",
+   "selecionado_em": "2026-11-28T20:01:08+00:00",
+   "estado": "pendente",
+   "data": "2026-12-05T15:00Z",
+   "liga": "League One",
+   "pais": "Inglaterra",
+   "liga_id": "eng.3",
+   "casa": {
+    "nome": "Peterborough United",
+    "posicao": 22,
+    "total": 24
+   },
+   "fora": {
+    "nome": "Oxford United",
+    "posicao": 3,
+    "total": 24
+   },
+   "criterios": [
+    "top_vs_bottom"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
+   "cota": null
+  },
+  {
+   "id": "401879215",
+   "selecionado_em": "2026-11-28T20:01:08+00:00",
+   "estado": "pendente",
+   "data": "2026-12-05T15:00Z",
+   "liga": "Premier League",
+   "pais": "Inglaterra",
+   "liga_id": "eng.1",
+   "casa": {
+    "nome": "Aston Villa",
+    "posicao": 11,
+    "total": 20
+   },
+   "fora": {
+    "nome": "Crystal Palace",
+    "posicao": 20,
+    "total": 20
+   },
+   "criterios": [
+    "serie_derrotas"
+   ],
+   "favorito": "casa",
+   "aposta": "1",
+   "cota": null
+  },
+  {
+   "id": "401843506",
+   "selecionado_em": "2026-11-28T20:01:08+00:00",
+   "estado": "pendente",
+   "data": "2026-12-05T15:00Z",
+   "liga": "Eliteserien",
+   "pais": "Noruega",
+   "liga_id": "nor.1",
+   "casa": {
+    "nome": "Aalesund",
+    "posicao": 15,
+    "total": 16
+   },
+   "fora": {
+    "nome": "Bodo/Glimt",
+    "posicao": 1,
+    "total": 16
+   },
+   "criterios": [
+    "top_vs_bottom"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
+   "cotas": {
+    "1": 7.75,
+    "2": 1.2,
+    "X": 5.6
+   },
+   "cota": 1.2
+  },
+  {
+   "id": "401888365",
+   "selecionado_em": "2026-11-28T20:01:08+00:00",
+   "estado": "pendente",
+   "data": "2026-12-05T13:00Z",
+   "liga": "Süper Lig",
+   "pais": "Turquia",
+   "liga_id": "tur.1",
+   "casa": {
+    "nome": "Amed SFK",
+    "posicao": 3,
+    "total": 18
+   },
+   "fora": {
+    "nome": "Alanyaspor",
+    "posicao": 14,
+    "total": 18
+   },
+   "criterios": [
+    "serie_derrotas"
+   ],
+   "favorito": "casa",
+   "aposta": "1",
+   "cotas": {
+    "2": 5.9,
+    "1": 1.37,
+    "X": 3.98
+   },
+   "cota": 1.37
+  },
+  {
+   "id": "401880119",
+   "selecionado_em": "2026-11-28T20:01:08+00:00",
+   "estado": "pendente",
+   "data": "2026-12-05T12:30Z",
+   "liga": "Championship",
+   "pais": "Inglaterra",
+   "liga_id": "eng.2",
+   "casa": {
+    "nome": "Middlesbrough",
+    "posicao": 1,
+    "total": 24
+   },
+   "fora": {
+    "nome": "Derby County",
+    "posicao": 24,
+    "total": 24
+   },
+   "criterios": [
+    "top_vs_bottom"
+   ],
+   "favorito": "casa",
+   "aposta": "1",
+   "cotas": {
+    "2": 8.0,
+    "1": 1.21,
+    "X": 5.4
+   },
+   "cota": 1.21
+  },
+  {
+   "id": "401888232",
+   "selecionado_em": "2026-11-28T20:01:08+00:00",
+   "estado": "pendente",
+   "data": "2026-12-05T10:30Z",
+   "liga": "Süper Lig",
+   "pais": "Turquia",
+   "liga_id": "tur.1",
+   "casa": {
+    "nome": "Konyaspor",
+    "posicao": 15,
+    "total": 18
+   },
+   "fora": {
+    "nome": "Gaziantep FK",
+    "posicao": 17,
+    "total": 18
+   },
+   "criterios": [
+    "serie_derrotas"
+   ],
+   "favorito": "casa",
+   "aposta": "1",
+   "cotas": {
+    "2": 3.53,
+    "1": 1.8,
+    "X": 3.33
+   },
+   "cota": 1.8
+  },
   {
    "id": "401885376",
    "selecionado_em": "2026-11-28T07:47:22+00:00",
@@ -112,25 +442,50 @@
    "cota": null
   },
   {
-   "id": "401878325",
-   "selecionado_em": "2026-11-25T21:41:17+00:00",
+   "id": "401878326",
+   "selecionado_em": "2026-11-28T20:01:08+00:00",
    "estado": "pendente",
    "data": "2026-12-02T19:45Z",
    "liga": "Premiership",
    "pais": "Escócia",
    "liga_id": "sco.1",
    "casa": {
-    "nome": "Falkirk",
-    "posicao": 3,
+    "nome": "Dundee",
+    "posicao": 8,
     "total": 12
    },
    "fora": {
-    "nome": "Motherwell",
+    "nome": "Celtic",
+    "posicao": 2,
+    "total": 12
+   },
+   "criterios": [
+    "serie_derrotas"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
+   "cota": null
+  },
+  {
+   "id": "401878321",
+   "selecionado_em": "2026-11-28T20:01:08+00:00",
+   "estado": "pendente",
+   "data": "2026-12-02T19:45Z",
+   "liga": "Premiership",
+   "pais": "Escócia",
+   "liga_id": "sco.1",
+   "casa": {
+    "nome": "St Johnstone",
+    "posicao": 5,
+    "total": 12
+   },
+   "fora": {
+    "nome": "St Mirren",
     "posicao": 11,
     "total": 12
    },
    "criterios": [
-    "top_vs_bottom"
+    "serie_derrotas"
    ],
    "favorito": "casa",
    "aposta": "1",
@@ -181,7 +536,7 @@
    },
    "fora": {
     "nome": "Rotherham United",
-    "posicao": 23,
+    "posicao": 22,
     "total": 24
    },
    "criterios": [
@@ -192,28 +547,28 @@
    "cota": null
   },
   {
-   "id": "401881238",
-   "selecionado_em": "2026-11-24T22:25:55+00:00",
+   "id": "401880718",
+   "selecionado_em": "2026-11-28T20:01:08+00:00",
    "estado": "pendente",
    "data": "2026-12-01T19:45Z",
-   "liga": "League Two",
+   "liga": "League One",
    "pais": "Inglaterra",
-   "liga_id": "eng.4",
+   "liga_id": "eng.3",
    "casa": {
-    "nome": "Cheltenham Town",
-    "posicao": 12,
+    "nome": "Barnsley",
+    "posicao": 24,
     "total": 24
    },
    "fora": {
-    "nome": "Rochdale",
-    "posicao": 22,
+    "nome": "Wycombe Wanderers",
+    "posicao": 15,
     "total": 24
    },
    "criterios": [
     "serie_derrotas"
    ],
-   "favorito": "casa",
-   "aposta": "1",
+   "favorito": "fora",
+   "aposta": "2",
    "cota": null
   },
   {
@@ -247,6 +602,36 @@
    "cota": 1.75
   },
   {
+   "id": "401896719",
+   "selecionado_em": "2026-11-28T20:01:08+00:00",
+   "estado": "pendente",
+   "data": "2026-11-29T15:00Z",
+   "liga": "Super League",
+   "pais": "Grécia",
+   "liga_id": "gre.1",
+   "casa": {
+    "nome": "Atromitos",
+    "posicao": 12,
+    "total": 14
+   },
+   "fora": {
+    "nome": "Panathinaikos",
+    "posicao": 1,
+    "total": 14
+   },
+   "criterios": [
+    "top_vs_bottom"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
+   "cotas": {
+    "1": 6.4,
+    "2": 1.34,
+    "X": 4.2
+   },
+   "cota": 1.34
+  },
+  {
    "id": "401879230",
    "selecionado_em": "2026-11-22T19:38:49+00:00",
    "estado": "pendente",
@@ -261,7 +646,7 @@
    },
    "fora": {
     "nome": "Hull City",
-    "posicao": 11,
+    "posicao": 12,
     "total": 20
    },
    "criterios": [
@@ -286,7 +671,7 @@
    "liga_id": "ita.1",
    "casa": {
     "nome": "Sassuolo",
-    "posicao": 18,
+    "posicao": 17,
     "total": 20
    },
    "fora": {
@@ -299,11 +684,11 @@
    ],
    "favorito": "fora",
    "aposta": "2",
-   "cota": 1.61,
+   "cota": 1.6,
    "cotas": {
-    "2": 1.61,
-    "1": 4.5,
-    "X": 4.05
+    "2": 1.6,
+    "1": 4.55,
+    "X": 4.1
    }
   },
   {
@@ -346,7 +731,7 @@
    "liga_id": "esp.2",
    "casa": {
     "nome": "Granada",
-    "posicao": 4,
+    "posicao": 5,
     "total": 22
    },
    "fora": {
@@ -411,7 +796,7 @@
    },
    "fora": {
     "nome": "Energie Cottbus",
-    "posicao": 17,
+    "posicao": 18,
     "total": 18
    },
    "criterios": [
@@ -459,7 +844,7 @@
   {
    "id": "401882793",
    "selecionado_em": "2026-11-21T19:14:47+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-11-28T17:30Z",
    "liga": "LaLiga",
    "pais": "Espanha",
@@ -484,12 +869,18 @@
     "2": 1.42,
     "1": 6.4,
     "X": 4.55
-   }
+   },
+   "golos_casa": 2,
+   "golos_fora": 3,
+   "resultado": "2",
+   "acertou": true,
+   "resolvido_em": "2026-11-28T20:01:08+00:00",
+   "lucro": 0.42
   },
   {
    "id": "401888368",
    "selecionado_em": "2026-11-21T19:14:47+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-11-28T16:00Z",
    "liga": "Süper Lig",
    "pais": "Turquia",
@@ -514,12 +905,18 @@
     "1": 2.98,
     "X": 3.3
    },
-   "cota": 2.07
+   "cota": 2.07,
+   "golos_casa": 1,
+   "golos_fora": 2,
+   "resultado": "2",
+   "acertou": true,
+   "resolvido_em": "2026-11-28T20:01:08+00:00",
+   "lucro": 1.07
   },
   {
    "id": "401881246",
    "selecionado_em": "2026-11-21T19:14:47+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-11-28T15:00Z",
    "liga": "League Two",
    "pais": "Inglaterra",
@@ -540,12 +937,18 @@
    ],
    "favorito": "fora",
    "aposta": "2",
-   "cota": null
+   "cota": null,
+   "golos_casa": 2,
+   "golos_fora": 1,
+   "resultado": "1",
+   "acertou": false,
+   "resolvido_em": "2026-11-28T20:01:08+00:00",
+   "lucro": null
   },
   {
    "id": "401896723",
    "selecionado_em": "2026-11-22T19:38:49+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-11-28T15:00Z",
    "liga": "Super League",
    "pais": "Grécia",
@@ -570,12 +973,18 @@
     "1": 2.58,
     "X": 2.95
    },
-   "cota": 2.42
+   "cota": 2.42,
+   "golos_casa": 0,
+   "golos_fora": 0,
+   "resultado": "X",
+   "acertou": false,
+   "resolvido_em": "2026-11-28T20:01:08+00:00",
+   "lucro": -1.0
   },
   {
    "id": "401880133",
    "selecionado_em": "2026-11-21T19:14:47+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-11-28T12:30Z",
    "liga": "Championship",
    "pais": "Inglaterra",
@@ -600,7 +1009,13 @@
     "2": 1.47,
     "X": 4.0
    },
-   "cota": 1.47
+   "cota": 1.47,
+   "golos_casa": 0,
+   "golos_fora": 0,
+   "resultado": "X",
+   "acertou": false,
+   "resolvido_em": "2026-11-28T20:01:08+00:00",
+   "lucro": -1.0
   },
   {
    "id": "401875831",

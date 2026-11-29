@@ -1,6 +1,211 @@
 {
- "atualizado_em": "2026-11-29T07:26:09+00:00",
+ "atualizado_em": "2026-11-29T20:30:12+00:00",
  "jogos": [
+  {
+   "id": "401885381",
+   "selecionado_em": "2026-11-29T20:30:12+00:00",
+   "estado": "pendente",
+   "data": "2026-12-06T18:00Z",
+   "liga": "Liga Portugal Betclic",
+   "pais": "Portugal",
+   "liga_id": "por.1",
+   "casa": {
+    "nome": "Estoril",
+    "posicao": 18,
+    "total": 18
+   },
+   "fora": {
+    "nome": "Vitória de Guimaraes",
+    "posicao": 14,
+    "total": 18
+   },
+   "criterios": [
+    "serie_derrotas"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
+   "cotas": {
+    "1": 3.38,
+    "2": 1.9,
+    "X": 3.48
+   },
+   "cota": 1.9
+  },
+  {
+   "id": "401882292",
+   "selecionado_em": "2026-11-29T20:30:12+00:00",
+   "estado": "pendente",
+   "data": "2026-12-06T17:30Z",
+   "liga": "LaLiga 2",
+   "pais": "Espanha",
+   "liga_id": "esp.2",
+   "casa": {
+    "nome": "Ceuta",
+    "posicao": 22,
+    "total": 22
+   },
+   "fora": {
+    "nome": "Albacete",
+    "posicao": 17,
+    "total": 22
+   },
+   "criterios": [
+    "serie_derrotas"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
+   "cotas": {
+    "1": 2.23,
+    "2": 2.55,
+    "X": 3.15
+   },
+   "cota": 2.55
+  },
+  {
+   "id": "401884711",
+   "selecionado_em": "2026-11-29T20:30:12+00:00",
+   "estado": "pendente",
+   "data": "2026-12-06T14:30Z",
+   "liga": "Bundesliga",
+   "pais": "Alemanha",
+   "liga_id": "ger.1",
+   "casa": {
+    "nome": "Schalke 04",
+    "posicao": 16,
+    "total": 18
+   },
+   "fora": {
+    "nome": "Borussia Dortmund",
+    "posicao": 1,
+    "total": 18
+   },
+   "criterios": [
+    "top_vs_bottom"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
+   "cotas": {
+    "2": 1.61,
+    "1": 4.4,
+    "X": 4.0
+   },
+   "cota": 1.61
+  },
+  {
+   "id": "401843501",
+   "selecionado_em": "2026-11-29T20:30:12+00:00",
+   "estado": "pendente",
+   "data": "2026-12-06T13:30Z",
+   "liga": "Eliteserien",
+   "pais": "Noruega",
+   "liga_id": "nor.1",
+   "casa": {
+    "nome": "Sarpsborg FK",
+    "posicao": 10,
+    "total": 16
+   },
+   "fora": {
+    "nome": "SK Brann",
+    "posicao": 7,
+    "total": 16
+   },
+   "criterios": [
+    "serie_derrotas"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
+   "cotas": {
+    "1": 2.0,
+    "2": 2.7,
+    "X": 3.73
+   },
+   "cota": 2.7
+  },
+  {
+   "id": "401875825",
+   "selecionado_em": "2026-11-29T20:30:12+00:00",
+   "estado": "pendente",
+   "data": "2026-12-06T13:30Z",
+   "liga": "Eerste Divisie",
+   "pais": "Países Baixos",
+   "liga_id": "ned.2",
+   "casa": {
+    "nome": "Heracles Almelo",
+    "posicao": 1,
+    "total": 20
+   },
+   "fora": {
+    "nome": "FC Emmen",
+    "posicao": 7,
+    "total": 20
+   },
+   "criterios": [
+    "serie_derrotas"
+   ],
+   "favorito": "casa",
+   "aposta": "1",
+   "cota": null
+  },
+  {
+   "id": "401888233",
+   "selecionado_em": "2026-11-29T20:30:12+00:00",
+   "estado": "pendente",
+   "data": "2026-12-06T13:00Z",
+   "liga": "Süper Lig",
+   "pais": "Turquia",
+   "liga_id": "tur.1",
+   "casa": {
+    "nome": "Genclerbirligi",
+    "posicao": 12,
+    "total": 18
+   },
+   "fora": {
+    "nome": "Eyupspor",
+    "posicao": 18,
+    "total": 18
+   },
+   "criterios": [
+    "serie_derrotas"
+   ],
+   "favorito": "casa",
+   "aposta": "1",
+   "cotas": {
+    "2": 6.0,
+    "1": 1.38,
+    "X": 4.05
+   },
+   "cota": 1.38
+  },
+  {
+   "id": "401888229",
+   "selecionado_em": "2026-11-29T20:30:12+00:00",
+   "estado": "pendente",
+   "data": "2026-12-06T10:30Z",
+   "liga": "Süper Lig",
+   "pais": "Turquia",
+   "liga_id": "tur.1",
+   "casa": {
+    "nome": "Erzurum BB",
+    "posicao": 13,
+    "total": 18
+   },
+   "fora": {
+    "nome": "Kocaelispor",
+    "posicao": 8,
+    "total": 18
+   },
+   "criterios": [
+    "serie_derrotas"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
+   "cotas": {
+    "1": 2.35,
+    "2": 2.68,
+    "X": 2.92
+   },
+   "cota": 2.68
+  },
   {
    "id": "401876382",
    "selecionado_em": "2026-11-28T20:01:08+00:00",
@@ -11,7 +216,7 @@
    "liga_id": "fra.1",
    "casa": {
     "nome": "AS Monaco",
-    "posicao": 9,
+    "posicao": 10,
     "total": 18
    },
    "fora": {
@@ -76,11 +281,12 @@
    },
    "fora": {
     "nome": "Heart of Midlothian",
-    "posicao": 4,
+    "posicao": 3,
     "total": 12
    },
    "criterios": [
-    "serie_derrotas"
+    "serie_derrotas",
+    "top_vs_bottom"
    ],
    "favorito": "fora",
    "aposta": "2",
@@ -109,7 +315,12 @@
    ],
    "favorito": "casa",
    "aposta": "1",
-   "cota": null
+   "cota": 1.84,
+   "cotas": {
+    "2": 3.07,
+    "1": 1.84,
+    "X": 3.43
+   }
   },
   {
    "id": "401878513",
@@ -151,7 +362,7 @@
    },
    "fora": {
     "nome": "Falkirk",
-    "posicao": 3,
+    "posicao": 4,
     "total": 12
    },
    "criterios": [
@@ -196,7 +407,7 @@
    "liga_id": "eng.1",
    "casa": {
     "nome": "Aston Villa",
-    "posicao": 11,
+    "posicao": 13,
     "total": 20
    },
    "fora": {
@@ -236,10 +447,10 @@
    "aposta": "2",
    "cotas": {
     "1": 7.75,
-    "2": 1.2,
-    "X": 5.6
+    "2": 1.18,
+    "X": 6.25
    },
-   "cota": 1.2
+   "cota": 1.18
   },
   {
    "id": "401888365",
@@ -501,7 +712,7 @@
    "liga_id": "eng.1",
    "casa": {
     "nome": "Chelsea",
-    "posicao": 8,
+    "posicao": 11,
     "total": 20
    },
    "fora": {
@@ -515,11 +726,11 @@
    "favorito": "casa",
    "aposta": "1",
    "cotas": {
-    "1": 1.56,
-    "2": 4.5,
-    "X": 4.15
+    "1": 1.52,
+    "2": 4.85,
+    "X": 4.3
    },
-   "cota": 1.56
+   "cota": 1.52
   },
   {
    "id": "401881239",
@@ -574,7 +785,7 @@
   {
    "id": "401885390",
    "selecionado_em": "2026-11-22T19:38:49+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-11-29T18:00Z",
    "liga": "Liga Portugal Betclic",
    "pais": "Portugal",
@@ -599,12 +810,18 @@
     "1": 1.75,
     "X": 3.58
    },
-   "cota": 1.75
+   "cota": 1.75,
+   "golos_casa": 4,
+   "golos_fora": 1,
+   "resultado": "1",
+   "acertou": true,
+   "resolvido_em": "2026-11-29T20:30:12+00:00",
+   "lucro": 0.75
   },
   {
    "id": "401896719",
    "selecionado_em": "2026-11-28T20:01:08+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-11-29T15:00Z",
    "liga": "Super League",
    "pais": "Grécia",
@@ -629,12 +846,18 @@
     "2": 1.33,
     "X": 4.25
    },
-   "cota": 1.33
+   "cota": 1.33,
+   "golos_casa": 0,
+   "golos_fora": 4,
+   "resultado": "2",
+   "acertou": true,
+   "resolvido_em": "2026-11-29T20:30:12+00:00",
+   "lucro": 0.33
   },
   {
    "id": "401879230",
    "selecionado_em": "2026-11-22T19:38:49+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-11-29T14:05Z",
    "liga": "Premier League",
    "pais": "Inglaterra",
@@ -659,12 +882,18 @@
     "2": 3.63,
     "X": 3.53
    },
-   "cota": 3.63
+   "cota": 3.63,
+   "golos_casa": 2,
+   "golos_fora": 3,
+   "resultado": "2",
+   "acertou": true,
+   "resolvido_em": "2026-11-29T20:30:12+00:00",
+   "lucro": 2.63
   },
   {
    "id": "401874992",
    "selecionado_em": "2026-11-22T19:38:49+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-11-29T14:00Z",
    "liga": "Serie A",
    "pais": "Itália",
@@ -689,12 +918,18 @@
     "2": 1.68,
     "1": 4.25,
     "X": 3.98
-   }
+   },
+   "golos_casa": 0,
+   "golos_fora": 0,
+   "resultado": "X",
+   "acertou": false,
+   "resolvido_em": "2026-11-29T20:30:12+00:00",
+   "lucro": -1.0
   },
   {
    "id": "401874500",
    "selecionado_em": "2026-11-22T19:38:49+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-11-29T13:00Z",
    "liga": "Superliga",
    "pais": "Dinamarca",
@@ -719,12 +954,18 @@
     "2": 1.8,
     "X": 3.53
    },
-   "cota": 1.8
+   "cota": 1.8,
+   "golos_casa": 2,
+   "golos_fora": 4,
+   "resultado": "2",
+   "acertou": true,
+   "resolvido_em": "2026-11-29T20:30:12+00:00",
+   "lucro": 0.8
   },
   {
    "id": "401883103",
    "selecionado_em": "2026-11-22T19:38:49+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-11-29T13:00Z",
    "liga": "LaLiga 2",
    "pais": "Espanha",
@@ -749,12 +990,18 @@
     "1": 1.54,
     "X": 3.75
    },
-   "cota": 1.54
+   "cota": 1.54,
+   "golos_casa": 3,
+   "golos_fora": 1,
+   "resultado": "1",
+   "acertou": true,
+   "resolvido_em": "2026-11-29T20:30:12+00:00",
+   "lucro": 0.54
   },
   {
    "id": "401888242",
    "selecionado_em": "2026-11-22T19:38:49+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-11-29T13:00Z",
    "liga": "Süper Lig",
    "pais": "Turquia",
@@ -779,12 +1026,18 @@
     "1": 6.6,
     "X": 4.65
    },
-   "cota": 1.33
+   "cota": 1.33,
+   "golos_casa": 1,
+   "golos_fora": 5,
+   "resultado": "2",
+   "acertou": true,
+   "resolvido_em": "2026-11-29T20:30:12+00:00",
+   "lucro": 0.33
   },
   {
    "id": "401885042",
    "selecionado_em": "2026-11-22T19:38:49+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-11-29T12:30Z",
    "liga": "2. Bundesliga",
    "pais": "Alemanha",
@@ -809,7 +1062,13 @@
     "2": 4.85,
     "X": 4.5
    },
-   "cota": 1.44
+   "cota": 1.44,
+   "golos_casa": 2,
+   "golos_fora": 1,
+   "resultado": "1",
+   "acertou": true,
+   "resolvido_em": "2026-11-29T20:30:12+00:00",
+   "lucro": 0.44
   },
   {
    "id": "401876391",

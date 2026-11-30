@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-29T20:30:12+00:00",
+ "gerado_em": "2026-11-30T08:20:26+00:00",
  "cotas_atualizadas": true,
  "parametros": {
   "top_n": 3,
@@ -116,7 +116,7 @@
    "jogos_agendados": 11,
    "selecionados": 0,
    "com_resultados": 20,
-   "resultados_em_falta": 2
+   "resultados_em_falta": 0
   },
   {
    "liga": "Ligue 1",
@@ -236,7 +236,7 @@
    "jogos_agendados": 9,
    "selecionados": 2,
    "com_resultados": 16,
-   "resultados_em_falta": 2
+   "resultados_em_falta": 0
   },
   {
    "liga": "Allsvenskan",
@@ -253,8 +253,8 @@
    "pais": "Brasil",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 14,
-   "selecionados": 2,
+   "jogos_agendados": 10,
+   "selecionados": 1,
    "com_resultados": 20,
    "resultados_em_falta": 0
   },
@@ -263,7 +263,7 @@
    "pais": "Argentina",
    "ok": true,
    "equipas": 30,
-   "jogos_agendados": 1,
+   "jogos_agendados": 0,
    "selecionados": 0,
    "com_resultados": 30,
    "resultados_em_falta": 0
@@ -407,7 +407,7 @@
       "2": 4.85,
       "X": 4.3
      },
-     "atualizado": "2026-11-29T20:27:50Z"
+     "atualizado": "2026-11-30T08:20:32Z"
     }
    }
   },
@@ -480,47 +480,15 @@
    "liga_id": "sco.1"
   },
   {
-   "id": "401841340",
-   "data": "2026-12-03T00:30Z",
-   "casa": {
-    "nome": "Cruzeiro",
-    "posicao": 3,
-    "total": 20,
-    "pontos": 69,
-    "jogos": 37,
-    "forma": "VVVVV",
-    "serie_derrotas": 0
-   },
-   "fora": {
-    "nome": "Internacional",
-    "posicao": 18,
-    "total": 20,
-    "pontos": 38,
-    "jogos": 36,
-    "forma": "DDVDV",
-    "serie_derrotas": 2
-   },
-   "criterios": [
-    {
-     "tipo": "top_vs_bottom",
-     "favorito": "casa",
-     "texto": "3 primeiros vs 3 últimos"
-    }
-   ],
-   "liga": "Série A",
-   "pais": "Brasil",
-   "liga_id": "bra.1"
-  },
-  {
    "id": "401841341",
    "data": "2026-12-03T00:30Z",
    "casa": {
     "nome": "Flamengo",
     "posicao": 1,
     "total": 20,
-    "pontos": 80,
-    "jogos": 36,
-    "forma": "EVVVV",
+    "pontos": 81,
+    "jogos": 37,
+    "forma": "EEVVV",
     "serie_derrotas": 0
    },
    "fora": {
@@ -597,9 +565,9 @@
     "posicao": 3,
     "total": 18,
     "pontos": 24,
-    "jogos": 11,
-    "forma": "VVDVE",
-    "serie_derrotas": 0
+    "jogos": 12,
+    "forma": "DVVDV",
+    "serie_derrotas": 1
    },
    "fora": {
     "nome": "Maritimo",
@@ -632,7 +600,8 @@
      },
      "atualizado": "2026-11-29T20:30:07Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401888232",
@@ -677,7 +646,8 @@
      },
      "atualizado": "2026-11-29T20:31:05Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401880119",
@@ -766,7 +736,8 @@
      },
      "atualizado": "2026-11-29T20:31:05Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401878513",
@@ -900,7 +871,18 @@
    ],
    "liga": "Premier League",
    "pais": "Inglaterra",
-   "liga_id": "eng.1"
+   "liga_id": "eng.1",
+   "cotas": {
+    "betclic_fr": {
+     "titulo": "Betclic (FR)",
+     "cotas": {
+      "1": 1.57,
+      "2": 4.55,
+      "X": 4.05
+     },
+     "atualizado": "2026-11-30T08:20:32Z"
+    }
+   }
   },
   {
    "id": "401843506",
@@ -943,7 +925,8 @@
      },
      "atualizado": "2026-11-29T20:30:10Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401881735",
@@ -988,7 +971,8 @@
      },
      "atualizado": "2026-11-29T20:30:20Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401878315",
@@ -1034,11 +1018,11 @@
    "data": "2026-12-05T19:45Z",
    "casa": {
     "nome": "AS Monaco",
-    "posicao": 10,
+    "posicao": 8,
     "total": 18,
-    "pontos": 17,
-    "jogos": 11,
-    "forma": "EEDED",
+    "pontos": 20,
+    "jogos": 12,
+    "forma": "VEEDE",
     "serie_derrotas": 0
    },
    "fora": {
@@ -1080,7 +1064,7 @@
    "data": "2026-12-05T19:45Z",
    "casa": {
     "nome": "Lens",
-    "posicao": 8,
+    "posicao": 9,
     "total": 18,
     "pontos": 17,
     "jogos": 12,
@@ -1164,7 +1148,8 @@
      },
      "atualizado": "2026-11-29T20:31:05Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401888233",
@@ -1209,7 +1194,8 @@
      },
      "atualizado": "2026-11-29T20:31:05Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401843501",
@@ -1254,7 +1240,8 @@
      },
      "atualizado": "2026-11-29T20:30:10Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401875825",
@@ -1331,7 +1318,8 @@
      },
      "atualizado": "2026-11-29T20:30:12Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401882292",
@@ -1376,7 +1364,8 @@
      },
      "atualizado": "2026-11-29T20:29:58Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401885381",
@@ -1421,7 +1410,8 @@
      },
      "atualizado": "2026-11-29T20:30:07Z"
     }
-   }
+   },
+   "cotas_antigas": true
   }
  ]
 }

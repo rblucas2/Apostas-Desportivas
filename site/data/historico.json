@@ -1,6 +1,91 @@
 {
- "atualizado_em": "2026-11-30T08:20:26+00:00",
+ "atualizado_em": "2026-12-01T02:00:13+00:00",
  "jogos": [
+  {
+   "id": "401878317",
+   "selecionado_em": "2026-12-01T02:00:13+00:00",
+   "estado": "pendente",
+   "data": "2026-12-07T20:00Z",
+   "liga": "Premiership",
+   "pais": "Escócia",
+   "liga_id": "sco.1",
+   "casa": {
+    "nome": "Hibernian",
+    "posicao": 10,
+    "total": 12
+   },
+   "fora": {
+    "nome": "Rangers",
+    "posicao": 1,
+    "total": 12
+   },
+   "criterios": [
+    "top_vs_bottom"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
+   "cota": null
+  },
+  {
+   "id": "401882778",
+   "selecionado_em": "2026-12-01T02:00:13+00:00",
+   "estado": "pendente",
+   "data": "2026-12-07T20:00Z",
+   "liga": "LaLiga",
+   "pais": "Espanha",
+   "liga_id": "esp.1",
+   "casa": {
+    "nome": "Sevilla",
+    "posicao": 5,
+    "total": 20
+   },
+   "fora": {
+    "nome": "Málaga",
+    "posicao": 20,
+    "total": 20
+   },
+   "criterios": [
+    "serie_derrotas"
+   ],
+   "favorito": "casa",
+   "aposta": "1",
+   "cotas": {
+    "2": 6.6,
+    "1": 1.39,
+    "X": 4.4
+   },
+   "cota": 1.39
+  },
+  {
+   "id": "401874729",
+   "selecionado_em": "2026-12-01T02:00:13+00:00",
+   "estado": "pendente",
+   "data": "2026-12-07T18:00Z",
+   "liga": "Superliga",
+   "pais": "Dinamarca",
+   "liga_id": "den.1",
+   "casa": {
+    "nome": "Viborg FF",
+    "posicao": 3,
+    "total": 12
+   },
+   "fora": {
+    "nome": "Sønderjyske Fodbold",
+    "posicao": 12,
+    "total": 12
+   },
+   "criterios": [
+    "top_vs_bottom"
+   ],
+   "favorito": "casa",
+   "aposta": "1",
+   "cotas": {
+    "2": 5.25,
+    "1": 1.37,
+    "X": 4.15
+   },
+   "cota": 1.37
+  },
   {
    "id": "401885381",
    "selecionado_em": "2026-11-29T20:30:12+00:00",
@@ -60,6 +145,36 @@
     "X": 3.15
    },
    "cota": 2.55
+  },
+  {
+   "id": "401843503",
+   "selecionado_em": "2026-12-01T02:00:13+00:00",
+   "estado": "pendente",
+   "data": "2026-12-06T16:00Z",
+   "liga": "Eliteserien",
+   "pais": "Noruega",
+   "liga_id": "nor.1",
+   "casa": {
+    "nome": "Kristiansund BK",
+    "posicao": 14,
+    "total": 16
+   },
+   "fora": {
+    "nome": "Lillestrom",
+    "posicao": 3,
+    "total": 16
+   },
+   "criterios": [
+    "top_vs_bottom"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
+   "cotas": {
+    "1": 2.4,
+    "2": 2.22,
+    "X": 3.98
+   },
+   "cota": 2.22
   },
   {
    "id": "401884711",
@@ -177,6 +292,36 @@
    "cota": 1.38
   },
   {
+   "id": "401888230",
+   "selecionado_em": "2026-12-01T02:00:13+00:00",
+   "estado": "pendente",
+   "data": "2026-12-06T13:00Z",
+   "liga": "Süper Lig",
+   "pais": "Turquia",
+   "liga_id": "tur.1",
+   "casa": {
+    "nome": "Besiktas",
+    "posicao": 3,
+    "total": 18
+   },
+   "fora": {
+    "nome": "Samsunspor",
+    "posicao": 16,
+    "total": 18
+   },
+   "criterios": [
+    "top_vs_bottom"
+   ],
+   "favorito": "casa",
+   "aposta": "1",
+   "cotas": {
+    "1": 1.2,
+    "2": 8.0,
+    "X": 5.4
+   },
+   "cota": 1.2
+  },
+  {
    "id": "401888229",
    "selecionado_em": "2026-11-29T20:30:12+00:00",
    "estado": "pendente",
@@ -200,11 +345,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "1": 2.35,
-    "2": 2.68,
-    "X": 2.92
+    "1": 2.25,
+    "2": 2.8,
+    "X": 2.95
    },
-   "cota": 2.68
+   "cota": 2.8
   },
   {
    "id": "401876382",
@@ -451,11 +596,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "1": 7.75,
-    "2": 1.18,
-    "X": 6.25
+    "1": 7.5,
+    "2": 1.19,
+    "X": 5.9
    },
-   "cota": 1.18
+   "cota": 1.19
   },
   {
    "id": "401888365",
@@ -467,7 +612,7 @@
    "liga_id": "tur.1",
    "casa": {
     "nome": "Amed SFK",
-    "posicao": 3,
+    "posicao": 4,
     "total": 18
    },
    "fora": {
@@ -481,11 +626,11 @@
    "favorito": "casa",
    "aposta": "1",
    "cotas": {
-    "2": 5.1,
-    "1": 1.46,
-    "X": 3.88
+    "2": 5.25,
+    "1": 1.44,
+    "X": 3.95
    },
-   "cota": 1.46
+   "cota": 1.44
   },
   {
    "id": "401880119",
@@ -562,11 +707,12 @@
    },
    "fora": {
     "nome": "Maritimo",
-    "posicao": 15,
+    "posicao": 16,
     "total": 18
    },
    "criterios": [
-    "serie_derrotas"
+    "serie_derrotas",
+    "top_vs_bottom"
    ],
    "favorito": "casa",
    "aposta": "1",

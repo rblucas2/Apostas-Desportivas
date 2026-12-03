@@ -1,6 +1,66 @@
 {
- "atualizado_em": "2026-12-02T02:26:11+00:00",
+ "atualizado_em": "2026-12-03T07:17:26+00:00",
  "jogos": [
+  {
+   "id": "401915370",
+   "selecionado_em": "2026-12-03T07:17:26+00:00",
+   "estado": "pendente",
+   "data": "2026-12-09T20:00Z",
+   "liga": "Liga dos Campeões",
+   "pais": "Europa (UEFA)",
+   "liga_id": "uefa.champions",
+   "casa": {
+    "nome": "Lens",
+    "posicao": 34,
+    "total": 36
+   },
+   "fora": {
+    "nome": "Bodo/Glimt",
+    "posicao": 20,
+    "total": 36
+   },
+   "criterios": [
+    "serie_derrotas"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
+   "cotas": {
+    "2": 2.78,
+    "1": 2.08,
+    "X": 3.58
+   },
+   "cota": 2.78
+  },
+  {
+   "id": "401915282",
+   "selecionado_em": "2026-12-03T07:17:26+00:00",
+   "estado": "pendente",
+   "data": "2026-12-09T17:45Z",
+   "liga": "Liga dos Campeões",
+   "pais": "Europa (UEFA)",
+   "liga_id": "uefa.champions",
+   "casa": {
+    "nome": "Slovan Bratislava",
+    "posicao": 36,
+    "total": 36
+   },
+   "fora": {
+    "nome": "Shakhtar Donetsk",
+    "posicao": 26,
+    "total": 36
+   },
+   "criterios": [
+    "serie_derrotas"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
+   "cotas": {
+    "2": 1.6,
+    "1": 4.25,
+    "X": 3.83
+   },
+   "cota": 1.6
+  },
   {
    "id": "401915289",
    "selecionado_em": "2026-12-02T02:26:11+00:00",
@@ -90,31 +150,6 @@
     "X": 3.38
    },
    "cota": 2.28
-  },
-  {
-   "id": "401878317",
-   "selecionado_em": "2026-12-01T02:00:13+00:00",
-   "estado": "pendente",
-   "data": "2026-12-07T20:00Z",
-   "liga": "Premiership",
-   "pais": "Escócia",
-   "liga_id": "sco.1",
-   "casa": {
-    "nome": "Hibernian",
-    "posicao": 10,
-    "total": 12
-   },
-   "fora": {
-    "nome": "Rangers",
-    "posicao": 1,
-    "total": 12
-   },
-   "criterios": [
-    "top_vs_bottom"
-   ],
-   "favorito": "fora",
-   "aposta": "2",
-   "cota": null
   },
   {
    "id": "401882778",
@@ -520,7 +555,6 @@
     "total": 12
    },
    "criterios": [
-    "serie_derrotas",
     "top_vs_bottom"
    ],
    "favorito": "fora",
@@ -592,7 +626,7 @@
    "liga_id": "sco.1",
    "casa": {
     "nome": "Dundee",
-    "posicao": 8,
+    "posicao": 10,
     "total": 12
    },
    "fora": {
@@ -642,7 +676,7 @@
    "liga_id": "eng.1",
    "casa": {
     "nome": "Aston Villa",
-    "posicao": 13,
+    "posicao": 12,
     "total": 20
    },
    "fora": {
@@ -837,16 +871,16 @@
    "favorito": "casa",
    "aposta": "1",
    "cotas": {
-    "1": 1.83,
-    "2": 3.7,
-    "X": 3.28
+    "1": 1.77,
+    "2": 3.8,
+    "X": 3.4
    },
-   "cota": 1.83
+   "cota": 1.77
   },
   {
    "id": "401841341",
    "selecionado_em": "2026-11-26T08:16:32+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-12-03T00:30Z",
    "liga": "Série A",
    "pais": "Brasil",
@@ -866,12 +900,18 @@
    ],
    "favorito": "casa",
    "aposta": "1",
-   "cota": null
+   "cota": null,
+   "golos_casa": 0,
+   "golos_fora": 0,
+   "resultado": "X",
+   "acertou": false,
+   "resolvido_em": "2026-12-03T07:17:26+00:00",
+   "lucro": null
   },
   {
    "id": "401878326",
    "selecionado_em": "2026-11-28T20:01:08+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-12-02T19:45Z",
    "liga": "Premiership",
    "pais": "Escócia",
@@ -891,12 +931,18 @@
    ],
    "favorito": "fora",
    "aposta": "2",
-   "cota": null
+   "cota": null,
+   "golos_casa": 1,
+   "golos_fora": 3,
+   "resultado": "2",
+   "acertou": true,
+   "resolvido_em": "2026-12-03T07:17:26+00:00",
+   "lucro": null
   },
   {
    "id": "401878321",
    "selecionado_em": "2026-11-28T20:01:08+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-12-02T19:45Z",
    "liga": "Premiership",
    "pais": "Escócia",
@@ -916,12 +962,18 @@
    ],
    "favorito": "casa",
    "aposta": "1",
-   "cota": null
+   "cota": null,
+   "golos_casa": 1,
+   "golos_fora": 4,
+   "resultado": "2",
+   "acertou": false,
+   "resolvido_em": "2026-12-03T07:17:26+00:00",
+   "lucro": null
   },
   {
    "id": "401879222",
    "selecionado_em": "2026-11-25T21:41:17+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-12-02T19:30Z",
    "liga": "Premier League",
    "pais": "Inglaterra",
@@ -946,7 +998,13 @@
     "2": 5.25,
     "X": 4.5
    },
-   "cota": 1.48
+   "cota": 1.48,
+   "golos_casa": 2,
+   "golos_fora": 1,
+   "resultado": "1",
+   "acertou": true,
+   "resolvido_em": "2026-12-03T07:17:26+00:00",
+   "lucro": 0.48
   },
   {
    "id": "401881239",

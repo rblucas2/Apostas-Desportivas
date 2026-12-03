@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02T02:26:11+00:00",
+ "gerado_em": "2026-12-03T07:17:26+00:00",
  "cotas_atualizadas": true,
  "parametros": {
   "top_n": 3,
@@ -23,8 +23,8 @@
    "pais": "Inglaterra",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 19,
-   "selecionados": 2,
+   "jogos_agendados": 11,
+   "selecionados": 1,
    "com_resultados": 20,
    "resultados_em_falta": 0
   },
@@ -33,7 +33,7 @@
    "pais": "Inglaterra",
    "ok": true,
    "equipas": 24,
-   "jogos_agendados": 20,
+   "jogos_agendados": 24,
    "selecionados": 2,
    "com_resultados": 24,
    "resultados_em_falta": 0
@@ -63,7 +63,7 @@
    "pais": "Espanha",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 12,
+   "jogos_agendados": 11,
    "selecionados": 1,
    "com_resultados": 20,
    "resultados_em_falta": 0
@@ -73,7 +73,7 @@
    "pais": "Espanha",
    "ok": true,
    "equipas": 22,
-   "jogos_agendados": 11,
+   "jogos_agendados": 14,
    "selecionados": 1,
    "com_resultados": 22,
    "resultados_em_falta": 0
@@ -113,7 +113,7 @@
    "pais": "Itália",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 15,
+   "jogos_agendados": 20,
    "selecionados": 1,
    "com_resultados": 20,
    "resultados_em_falta": 0
@@ -183,8 +183,8 @@
    "pais": "Escócia",
    "ok": true,
    "equipas": 12,
-   "jogos_agendados": 12,
-   "selecionados": 5,
+   "jogos_agendados": 6,
+   "selecionados": 2,
    "com_resultados": 12,
    "resultados_em_falta": 0
   },
@@ -253,8 +253,8 @@
    "pais": "Brasil",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 10,
-   "selecionados": 1,
+   "jogos_agendados": 0,
+   "selecionados": 0,
    "com_resultados": 20,
    "resultados_em_falta": 0
   },
@@ -273,8 +273,8 @@
    "pais": "Europa (UEFA)",
    "ok": true,
    "equipas": 36,
-   "jogos_agendados": 9,
-   "selecionados": 1,
+   "jogos_agendados": 18,
+   "selecionados": 3,
    "com_resultados": 36,
    "resultados_em_falta": 0
   },
@@ -300,151 +300,6 @@
   }
  ],
  "jogos": [
-  {
-   "id": "401879222",
-   "data": "2026-12-02T19:30Z",
-   "casa": {
-    "nome": "Chelsea",
-    "posicao": 11,
-    "total": 20,
-    "pontos": 16,
-    "jogos": 12,
-    "forma": "DDDVD",
-    "serie_derrotas": 3
-   },
-   "fora": {
-    "nome": "Crystal Palace",
-    "posicao": 20,
-    "total": 20,
-    "pontos": 7,
-    "jogos": 12,
-    "forma": "DDDDD",
-    "serie_derrotas": 6
-   },
-   "criterios": [
-    {
-     "tipo": "serie_derrotas",
-     "equipa": "fora",
-     "derrotas": 6,
-     "favorito": "casa",
-     "texto": "Crystal Palace com 6 derrotas seguidas vs melhor classificado"
-    }
-   ],
-   "liga": "Premier League",
-   "pais": "Inglaterra",
-   "liga_id": "eng.1",
-   "cotas": {
-    "betclic_fr": {
-     "titulo": "Betclic (FR)",
-     "cotas": {
-      "1": 1.48,
-      "2": 5.25,
-      "X": 4.5
-     },
-     "atualizado": "2026-12-02T02:28:11Z"
-    }
-   }
-  },
-  {
-   "id": "401878326",
-   "data": "2026-12-02T19:45Z",
-   "casa": {
-    "nome": "Dundee",
-    "posicao": 8,
-    "total": 12,
-    "pontos": 17,
-    "jogos": 15,
-    "forma": "DDDDV",
-    "serie_derrotas": 4
-   },
-   "fora": {
-    "nome": "Celtic",
-    "posicao": 2,
-    "total": 12,
-    "pontos": 34,
-    "jogos": 15,
-    "forma": "DVVDE",
-    "serie_derrotas": 1
-   },
-   "criterios": [
-    {
-     "tipo": "serie_derrotas",
-     "equipa": "casa",
-     "derrotas": 4,
-     "favorito": "fora",
-     "texto": "Dundee com 4 derrotas seguidas vs melhor classificado"
-    }
-   ],
-   "liga": "Premiership",
-   "pais": "Escócia",
-   "liga_id": "sco.1"
-  },
-  {
-   "id": "401878321",
-   "data": "2026-12-02T19:45Z",
-   "casa": {
-    "nome": "St Johnstone",
-    "posicao": 5,
-    "total": 12,
-    "pontos": 20,
-    "jogos": 15,
-    "forma": "VDVEE",
-    "serie_derrotas": 0
-   },
-   "fora": {
-    "nome": "St Mirren",
-    "posicao": 11,
-    "total": 12,
-    "pontos": 14,
-    "jogos": 15,
-    "forma": "DDDDE",
-    "serie_derrotas": 4
-   },
-   "criterios": [
-    {
-     "tipo": "serie_derrotas",
-     "equipa": "fora",
-     "derrotas": 4,
-     "favorito": "casa",
-     "texto": "St Mirren com 4 derrotas seguidas vs melhor classificado"
-    }
-   ],
-   "liga": "Premiership",
-   "pais": "Escócia",
-   "liga_id": "sco.1"
-  },
-  {
-   "id": "401841341",
-   "data": "2026-12-03T00:30Z",
-   "casa": {
-    "nome": "Flamengo",
-    "posicao": 1,
-    "total": 20,
-    "pontos": 81,
-    "jogos": 37,
-    "forma": "EEVVV",
-    "serie_derrotas": 0
-   },
-   "fora": {
-    "nome": "Chapecoense",
-    "posicao": 20,
-    "total": 20,
-    "pontos": 24,
-    "jogos": 37,
-    "forma": "VDDDD",
-    "serie_derrotas": 0
-   },
-   "criterios": [
-    {
-     "tipo": "top_vs_bottom",
-     "favorito": "casa",
-     "texto": "3 primeiros vs 3 últimos"
-    }
-   ],
-   "liga": "Série A",
-   "pais": "Brasil",
-   "liga_id": "bra.1"
-  },
   {
    "id": "401876679",
    "data": "2026-12-04T19:00Z",
@@ -482,14 +337,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "1": 1.83,
-      "2": 3.7,
-      "X": 3.28
+      "1": 1.77,
+      "2": 3.8,
+      "X": 3.4
      },
-     "atualizado": "2026-11-27T21:17:52Z"
+     "atualizado": "2026-12-03T07:17:42Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401885376",
@@ -629,7 +483,8 @@
      },
      "atualizado": "2026-12-02T02:27:28Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401888365",
@@ -716,29 +571,29 @@
    "data": "2026-12-05T15:00Z",
    "casa": {
     "nome": "Dundee",
-    "posicao": 8,
+    "posicao": 10,
     "total": 12,
     "pontos": 17,
-    "jogos": 15,
-    "forma": "DDDDV",
-    "serie_derrotas": 4
+    "jogos": 16,
+    "forma": "DDDDD",
+    "serie_derrotas": 5
    },
    "fora": {
     "nome": "Falkirk",
     "posicao": 4,
     "total": 12,
-    "pontos": 24,
-    "jogos": 15,
-    "forma": "DVVVV",
-    "serie_derrotas": 1
+    "pontos": 25,
+    "jogos": 16,
+    "forma": "EDVVV",
+    "serie_derrotas": 0
    },
    "criterios": [
     {
      "tipo": "serie_derrotas",
      "equipa": "casa",
-     "derrotas": 4,
+     "derrotas": 5,
      "favorito": "fora",
-     "texto": "Dundee com 4 derrotas seguidas vs melhor classificado"
+     "texto": "Dundee com 5 derrotas seguidas vs melhor classificado"
     }
    ],
    "liga": "Premiership",
@@ -782,11 +637,11 @@
    "data": "2026-12-05T15:00Z",
    "casa": {
     "nome": "Aston Villa",
-    "posicao": 13,
+    "posicao": 12,
     "total": 20,
-    "pontos": 15,
-    "jogos": 12,
-    "forma": "EEEEV",
+    "pontos": 18,
+    "jogos": 13,
+    "forma": "VEEEE",
     "serie_derrotas": 0
    },
    "fora": {
@@ -794,17 +649,17 @@
     "posicao": 20,
     "total": 20,
     "pontos": 7,
-    "jogos": 12,
+    "jogos": 13,
     "forma": "DDDDD",
-    "serie_derrotas": 6
+    "serie_derrotas": 7
    },
    "criterios": [
     {
      "tipo": "serie_derrotas",
      "equipa": "fora",
-     "derrotas": 6,
+     "derrotas": 7,
      "favorito": "casa",
-     "texto": "Crystal Palace com 6 derrotas seguidas vs melhor classificado"
+     "texto": "Crystal Palace com 7 derrotas seguidas vs melhor classificado"
     }
    ],
    "liga": "Premier League",
@@ -820,7 +675,8 @@
      },
      "atualizado": "2026-12-02T02:28:11Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401843506",
@@ -919,18 +775,18 @@
     "nome": "St Mirren",
     "posicao": 11,
     "total": 12,
-    "pontos": 14,
-    "jogos": 15,
-    "forma": "DDDDE",
-    "serie_derrotas": 4
+    "pontos": 17,
+    "jogos": 16,
+    "forma": "VDDDD",
+    "serie_derrotas": 0
    },
    "fora": {
     "nome": "Heart of Midlothian",
     "posicao": 3,
     "total": 12,
-    "pontos": 26,
-    "jogos": 14,
-    "forma": "VVDEV",
+    "pontos": 29,
+    "jogos": 15,
+    "forma": "VVVDE",
     "serie_derrotas": 0
    },
    "criterios": [
@@ -938,13 +794,6 @@
      "tipo": "top_vs_bottom",
      "favorito": "fora",
      "texto": "3 primeiros vs 3 últimos"
-    },
-    {
-     "tipo": "serie_derrotas",
-     "equipa": "casa",
-     "derrotas": 4,
-     "favorito": "fora",
-     "texto": "St Mirren com 4 derrotas seguidas vs melhor classificado"
     }
    ],
    "liga": "Premiership",
@@ -1516,38 +1365,6 @@
    "liga_id": "ned.2"
   },
   {
-   "id": "401878317",
-   "data": "2026-12-07T20:00Z",
-   "casa": {
-    "nome": "Hibernian",
-    "posicao": 10,
-    "total": 12,
-    "pontos": 14,
-    "jogos": 15,
-    "forma": "DVDVE",
-    "serie_derrotas": 1
-   },
-   "fora": {
-    "nome": "Rangers",
-    "posicao": 1,
-    "total": 12,
-    "pontos": 36,
-    "jogos": 15,
-    "forma": "VVVVE",
-    "serie_derrotas": 0
-   },
-   "criterios": [
-    {
-     "tipo": "top_vs_bottom",
-     "favorito": "fora",
-     "texto": "3 primeiros vs 3 últimos"
-    }
-   ],
-   "liga": "Premiership",
-   "pais": "Escócia",
-   "liga_id": "sco.1"
-  },
-  {
    "id": "401882778",
    "data": "2026-12-07T20:00Z",
    "casa": {
@@ -1634,7 +1451,8 @@
      },
      "atualizado": "2026-12-02T02:28:16Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401880110",
@@ -1679,7 +1497,8 @@
      },
      "atualizado": "2026-12-02T02:27:28Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401915289",
@@ -1722,7 +1541,97 @@
       "2": 2.5,
       "X": 3.5
      },
-     "atualizado": "2026-12-02T02:25:14Z"
+     "atualizado": "2026-12-03T07:18:02Z"
+    }
+   }
+  },
+  {
+   "id": "401915282",
+   "data": "2026-12-09T17:45Z",
+   "casa": {
+    "nome": "Slovan Bratislava",
+    "posicao": 36,
+    "total": 36,
+    "pontos": 0,
+    "jogos": 5,
+    "forma": "DDDDD",
+    "serie_derrotas": 5
+   },
+   "fora": {
+    "nome": "Shakhtar Donetsk",
+    "posicao": 26,
+    "total": 36,
+    "pontos": 4,
+    "jogos": 5,
+    "forma": "DDDVE",
+    "serie_derrotas": 3
+   },
+   "criterios": [
+    {
+     "tipo": "serie_derrotas",
+     "equipa": "casa",
+     "derrotas": 5,
+     "favorito": "fora",
+     "texto": "Slovan Bratislava com 5 derrotas seguidas vs melhor classificado"
+    }
+   ],
+   "liga": "Liga dos Campeões",
+   "pais": "Europa (UEFA)",
+   "liga_id": "uefa.champions",
+   "cotas": {
+    "betclic_fr": {
+     "titulo": "Betclic (FR)",
+     "cotas": {
+      "2": 1.6,
+      "1": 4.25,
+      "X": 3.83
+     },
+     "atualizado": "2026-12-03T07:18:02Z"
+    }
+   }
+  },
+  {
+   "id": "401915370",
+   "data": "2026-12-09T20:00Z",
+   "casa": {
+    "nome": "Lens",
+    "posicao": 34,
+    "total": 36,
+    "pontos": 3,
+    "jogos": 5,
+    "forma": "DDDDV",
+    "serie_derrotas": 4
+   },
+   "fora": {
+    "nome": "Bodo/Glimt",
+    "posicao": 20,
+    "total": 36,
+    "pontos": 7,
+    "jogos": 5,
+    "forma": "VEDVD",
+    "serie_derrotas": 0
+   },
+   "criterios": [
+    {
+     "tipo": "serie_derrotas",
+     "equipa": "casa",
+     "derrotas": 4,
+     "favorito": "fora",
+     "texto": "Lens com 4 derrotas seguidas vs melhor classificado"
+    }
+   ],
+   "liga": "Liga dos Campeões",
+   "pais": "Europa (UEFA)",
+   "liga_id": "uefa.champions",
+   "cotas": {
+    "betclic_fr": {
+     "titulo": "Betclic (FR)",
+     "cotas": {
+      "2": 2.78,
+      "1": 2.08,
+      "X": 3.58
+     },
+     "atualizado": "2026-12-03T07:18:02Z"
     }
    }
   }

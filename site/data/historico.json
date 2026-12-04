@@ -1,6 +1,56 @@
 {
- "atualizado_em": "2026-12-04T07:55:23+00:00",
+ "atualizado_em": "2026-12-04T20:49:26+00:00",
  "jogos": [
+  {
+   "id": "401878511",
+   "selecionado_em": "2026-12-04T20:49:26+00:00",
+   "estado": "pendente",
+   "data": "2026-12-11T19:30Z",
+   "liga": "Championship",
+   "pais": "Escócia",
+   "liga_id": "sco.2",
+   "casa": {
+    "nome": "Arbroath",
+    "posicao": 8,
+    "total": 10
+   },
+   "fora": {
+    "nome": "Partick Thistle",
+    "posicao": 1,
+    "total": 10
+   },
+   "criterios": [
+    "top_vs_bottom"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
+   "cota": null
+  },
+  {
+   "id": "401876669",
+   "selecionado_em": "2026-12-04T20:49:26+00:00",
+   "estado": "pendente",
+   "data": "2026-12-11T19:00Z",
+   "liga": "Ligue 2",
+   "pais": "França",
+   "liga_id": "fra.2",
+   "casa": {
+    "nome": "AS Nancy Lorraine",
+    "posicao": 2,
+    "total": 18
+   },
+   "fora": {
+    "nome": "Clermont Foot",
+    "posicao": 16,
+    "total": 18
+   },
+   "criterios": [
+    "top_vs_bottom"
+   ],
+   "favorito": "casa",
+   "aposta": "1",
+   "cota": null
+  },
   {
    "id": "401915486",
    "selecionado_em": "2026-12-04T07:55:23+00:00",
@@ -206,11 +256,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "1": 2.1,
-    "2": 2.77,
-    "X": 3.32
+    "1": 2.05,
+    "2": 2.9,
+    "X": 3.23
    },
-   "cota": 2.77
+   "cota": 2.9
   },
   {
    "id": "401899502",
@@ -387,10 +437,10 @@
    "aposta": "2",
    "cotas": {
     "1": 2.27,
-    "2": 2.22,
-    "X": 3.73
+    "2": 2.25,
+    "X": 3.9
    },
-   "cota": 2.22
+   "cota": 2.25
   },
   {
    "id": "401884711",
@@ -446,11 +496,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "1": 2.0,
-    "2": 2.7,
-    "X": 3.73
+    "1": 1.96,
+    "2": 2.65,
+    "X": 3.68
    },
-   "cota": 2.7
+   "cota": 2.65
   },
   {
    "id": "401875825",
@@ -501,9 +551,9 @@
    "favorito": "casa",
    "aposta": "1",
    "cotas": {
-    "2": 6.25,
+    "2": 6.4,
     "1": 1.37,
-    "X": 4.0
+    "X": 4.1
    },
    "cota": 1.37
   },
@@ -531,11 +581,11 @@
    "favorito": "casa",
    "aposta": "1",
    "cotas": {
-    "1": 1.18,
+    "1": 1.19,
     "2": 8.75,
-    "X": 5.5
+    "X": 5.75
    },
-   "cota": 1.18
+   "cota": 1.19
   },
   {
    "id": "401888229",
@@ -561,11 +611,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "1": 2.38,
-    "2": 2.67,
-    "X": 2.9
+    "1": 2.42,
+    "2": 2.65,
+    "X": 2.95
    },
-   "cota": 2.67
+   "cota": 2.65
   },
   {
    "id": "401876382",
@@ -780,10 +830,10 @@
    ],
    "favorito": "casa",
    "aposta": "1",
-   "cota": 1.62,
+   "cota": 1.59,
    "cotas": {
-    "1": 1.62,
-    "2": 4.45,
+    "1": 1.59,
+    "2": 4.6,
     "X": 4.05
    }
   },
@@ -802,7 +852,7 @@
    },
    "fora": {
     "nome": "Bodo/Glimt",
-    "posicao": 1,
+    "posicao": 2,
     "total": 16
    },
    "criterios": [
@@ -811,11 +861,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "1": 8.25,
-    "2": 1.16,
-    "X": 6.5
+    "1": 8.75,
+    "2": 1.14,
+    "X": 6.75
    },
-   "cota": 1.16
+   "cota": 1.14
   },
   {
    "id": "401888365",
@@ -871,11 +921,11 @@
    "favorito": "casa",
    "aposta": "1",
    "cotas": {
-    "2": 9.0,
-    "1": 1.2,
-    "X": 5.6
+    "2": 10.0,
+    "1": 1.18,
+    "X": 5.9
    },
-   "cota": 1.2
+   "cota": 1.18
   },
   {
    "id": "401888232",

@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04T20:49:26+00:00",
+ "atualizado_em": "2026-12-05T07:44:47+00:00",
  "jogos": [
   {
    "id": "401878511",
@@ -41,7 +41,7 @@
    },
    "fora": {
     "nome": "Clermont Foot",
-    "posicao": 16,
+    "posicao": 17,
     "total": 18
    },
    "criterios": [
@@ -49,6 +49,36 @@
    ],
    "favorito": "casa",
    "aposta": "1",
+   "cota": 1.44,
+   "cotas": {
+    "2": 5.9,
+    "1": 1.44,
+    "X": 3.88
+   }
+  },
+  {
+   "id": "401876072",
+   "selecionado_em": "2026-12-05T07:44:47+00:00",
+   "estado": "pendente",
+   "data": "2026-12-11T19:00Z",
+   "liga": "Eerste Divisie",
+   "pais": "Países Baixos",
+   "liga_id": "ned.2",
+   "casa": {
+    "nome": "Vitesse",
+    "posicao": 17,
+    "total": 20
+   },
+   "fora": {
+    "nome": "Helmond Sport",
+    "posicao": 16,
+    "total": 20
+   },
+   "criterios": [
+    "serie_derrotas"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
    "cota": null
   },
   {
@@ -247,7 +277,7 @@
    },
    "fora": {
     "nome": "Sheffield United",
-    "posicao": 11,
+    "posicao": 10,
     "total": 24
    },
    "criterios": [
@@ -376,11 +406,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "1": 3.25,
-    "2": 1.94,
-    "X": 3.5
+    "1": 3.23,
+    "2": 2.02,
+    "X": 3.42
    },
-   "cota": 1.94
+   "cota": 2.02
   },
   {
    "id": "401882292",
@@ -406,11 +436,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "1": 2.23,
-    "2": 2.55,
-    "X": 3.15
+    "1": 2.68,
+    "2": 2.1,
+    "X": 3.42
    },
-   "cota": 2.55
+   "cota": 2.1
   },
   {
    "id": "401843503",
@@ -457,7 +487,7 @@
    },
    "fora": {
     "nome": "Borussia Dortmund",
-    "posicao": 1,
+    "posicao": 2,
     "total": 18
    },
    "criterios": [
@@ -466,11 +496,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "2": 1.61,
-    "1": 4.4,
-    "X": 4.0
+    "2": 1.59,
+    "1": 4.6,
+    "X": 4.05
    },
-   "cota": 1.61
+   "cota": 1.59
   },
   {
    "id": "401843501",
@@ -641,11 +671,11 @@
    "favorito": "casa",
    "aposta": "1",
    "cotas": {
-    "2": 9.25,
-    "1": 1.23,
-    "X": 5.9
+    "2": 10.25,
+    "1": 1.2,
+    "X": 6.25
    },
-   "cota": 1.23
+   "cota": 1.2
   },
   {
    "id": "401876385",
@@ -671,7 +701,7 @@
    "favorito": "casa",
    "aposta": "1",
    "cotas": {
-    "2": 7.5,
+    "2": 7.75,
     "1": 1.29,
     "X": 5.4
    },
@@ -725,11 +755,11 @@
    ],
    "favorito": "casa",
    "aposta": "1",
-   "cota": 1.73,
+   "cota": 1.67,
    "cotas": {
-    "2": 3.42,
-    "1": 1.73,
-    "X": 3.45
+    "2": 3.78,
+    "1": 1.67,
+    "X": 3.63
    }
   },
   {
@@ -830,11 +860,11 @@
    ],
    "favorito": "casa",
    "aposta": "1",
-   "cota": 1.59,
+   "cota": 1.63,
    "cotas": {
-    "1": 1.59,
-    "2": 4.6,
-    "X": 4.05
+    "1": 1.63,
+    "2": 4.55,
+    "X": 4.0
    }
   },
   {
@@ -861,11 +891,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "1": 8.75,
-    "2": 1.14,
-    "X": 6.75
+    "1": 9.0,
+    "2": 1.15,
+    "X": 7.25
    },
-   "cota": 1.14
+   "cota": 1.15
   },
   {
    "id": "401888365",
@@ -891,11 +921,11 @@
    "favorito": "casa",
    "aposta": "1",
    "cotas": {
-    "2": 5.4,
-    "1": 1.44,
-    "X": 3.98
+    "2": 5.1,
+    "1": 1.5,
+    "X": 3.88
    },
-   "cota": 1.44
+   "cota": 1.5
   },
   {
    "id": "401880119",
@@ -921,11 +951,11 @@
    "favorito": "casa",
    "aposta": "1",
    "cotas": {
-    "2": 10.0,
-    "1": 1.18,
-    "X": 5.9
+    "2": 11.25,
+    "1": 1.17,
+    "X": 6.5
    },
-   "cota": 1.18
+   "cota": 1.17
   },
   {
    "id": "401888232",
@@ -951,16 +981,16 @@
    "favorito": "casa",
    "aposta": "1",
    "cotas": {
-    "2": 3.7,
-    "1": 1.77,
-    "X": 3.4
+    "2": 3.38,
+    "1": 1.9,
+    "X": 3.35
    },
-   "cota": 1.77
+   "cota": 1.9
   },
   {
    "id": "401885376",
    "selecionado_em": "2026-11-28T07:47:22+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-12-04T20:15Z",
    "liga": "Liga Portugal Betclic",
    "pais": "Portugal",
@@ -986,12 +1016,18 @@
     "1": 1.12,
     "X": 7.0
    },
-   "cota": 1.12
+   "cota": 1.12,
+   "golos_casa": 3,
+   "golos_fora": 2,
+   "resultado": "1",
+   "acertou": true,
+   "resolvido_em": "2026-12-05T07:44:47+00:00",
+   "lucro": 0.12
   },
   {
    "id": "401876679",
    "selecionado_em": "2026-11-27T21:15:56+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-12-04T19:00Z",
    "liga": "Ligue 2",
    "pais": "França",
@@ -1016,7 +1052,13 @@
     "2": 3.78,
     "X": 3.45
    },
-   "cota": 1.8
+   "cota": 1.8,
+   "golos_casa": 0,
+   "golos_fora": 0,
+   "resultado": "X",
+   "acertou": false,
+   "resolvido_em": "2026-12-05T07:44:47+00:00",
+   "lucro": -1.0
   },
   {
    "id": "401841341",

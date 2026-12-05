@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-04T20:49:26+00:00",
+ "gerado_em": "2026-12-05T07:44:47+00:00",
  "cotas_atualizadas": true,
  "parametros": {
   "top_n": 3,
@@ -337,11 +337,11 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 3.7,
-      "1": 1.77,
-      "X": 3.4
+      "2": 3.38,
+      "1": 1.9,
+      "X": 3.35
      },
-     "atualizado": "2026-12-04T20:48:05Z"
+     "atualizado": "2026-12-05T07:43:02Z"
     }
    }
   },
@@ -380,11 +380,11 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 10.0,
-      "1": 1.18,
-      "X": 5.9
+      "2": 11.25,
+      "1": 1.17,
+      "X": 6.5
      },
-     "atualizado": "2026-12-04T20:50:37Z"
+     "atualizado": "2026-12-05T07:44:51Z"
     }
    }
   },
@@ -425,11 +425,11 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 5.4,
-      "1": 1.44,
-      "X": 3.98
+      "2": 5.1,
+      "1": 1.5,
+      "X": 3.88
      },
-     "atualizado": "2026-12-04T20:48:05Z"
+     "atualizado": "2026-12-05T07:43:02Z"
     }
    }
   },
@@ -570,11 +570,11 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "1": 1.59,
-      "2": 4.6,
-      "X": 4.05
+      "1": 1.63,
+      "2": 4.55,
+      "X": 4.0
      },
-     "atualizado": "2026-12-04T20:49:53Z"
+     "atualizado": "2026-12-05T07:44:14Z"
     }
    }
   },
@@ -613,11 +613,11 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "1": 8.75,
-      "2": 1.14,
-      "X": 6.75
+      "1": 9.0,
+      "2": 1.15,
+      "X": 7.25
      },
-     "atualizado": "2026-12-04T20:49:46Z"
+     "atualizado": "2026-12-05T07:44:21Z"
     }
    }
   },
@@ -658,14 +658,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 3.42,
-      "1": 1.73,
-      "X": 3.45
+      "2": 3.78,
+      "1": 1.67,
+      "X": 3.63
      },
-     "atualizado": "2026-12-04T07:54:38Z"
+     "atualizado": "2026-12-05T07:45:27Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401878315",
@@ -736,14 +735,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 9.25,
-      "1": 1.23,
-      "X": 5.9
+      "2": 10.25,
+      "1": 1.2,
+      "X": 6.25
      },
-     "atualizado": "2026-12-04T07:54:34Z"
+     "atualizado": "2026-12-05T07:43:59Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401876385",
@@ -782,14 +780,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 7.5,
+      "2": 7.75,
       "1": 1.29,
       "X": 5.4
      },
-     "atualizado": "2026-12-04T07:54:34Z"
+     "atualizado": "2026-12-05T07:43:59Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401888229",
@@ -832,7 +829,7 @@
       "2": 2.65,
       "X": 2.95
      },
-     "atualizado": "2026-12-04T20:48:05Z"
+     "atualizado": "2026-12-05T07:43:02Z"
     }
    }
   },
@@ -875,7 +872,7 @@
       "2": 8.75,
       "X": 5.75
      },
-     "atualizado": "2026-12-04T20:48:05Z"
+     "atualizado": "2026-12-05T07:43:02Z"
     }
    }
   },
@@ -920,7 +917,7 @@
       "1": 1.37,
       "X": 4.1
      },
-     "atualizado": "2026-12-04T20:48:05Z"
+     "atualizado": "2026-12-05T07:43:02Z"
     }
    }
   },
@@ -965,7 +962,7 @@
       "2": 2.65,
       "X": 3.68
      },
-     "atualizado": "2026-12-04T20:49:46Z"
+     "atualizado": "2026-12-05T07:44:21Z"
     }
    }
   },
@@ -1017,7 +1014,7 @@
    },
    "fora": {
     "nome": "Borussia Dortmund",
-    "posicao": 1,
+    "posicao": 2,
     "total": 18,
     "pontos": 24,
     "jogos": 11,
@@ -1038,14 +1035,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 1.61,
-      "1": 4.4,
-      "X": 4.0
+      "2": 1.59,
+      "1": 4.6,
+      "X": 4.05
      },
-     "atualizado": "2026-11-29T20:30:12Z"
+     "atualizado": "2026-12-05T07:41:09Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401843503",
@@ -1086,7 +1082,7 @@
       "2": 2.25,
       "X": 3.9
      },
-     "atualizado": "2026-12-04T20:49:46Z"
+     "atualizado": "2026-12-05T07:44:21Z"
     }
    }
   },
@@ -1127,14 +1123,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "1": 2.23,
-      "2": 2.55,
-      "X": 3.15
+      "1": 2.68,
+      "2": 2.1,
+      "X": 3.42
      },
-     "atualizado": "2026-11-29T20:29:58Z"
+     "atualizado": "2026-12-05T07:42:48Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401885381",
@@ -1173,14 +1168,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "1": 3.25,
-      "2": 1.94,
-      "X": 3.5
+      "1": 3.23,
+      "2": 2.02,
+      "X": 3.42
      },
-     "atualizado": "2026-12-04T07:54:55Z"
+     "atualizado": "2026-12-05T07:44:21Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401874729",
@@ -1225,38 +1219,6 @@
     }
    },
    "cotas_antigas": true
-  },
-  {
-   "id": "401875831",
-   "data": "2026-12-07T19:00Z",
-   "casa": {
-    "nome": "Jong FC Utrecht",
-    "posicao": 19,
-    "total": 20,
-    "pontos": 14,
-    "jogos": 16,
-    "forma": "DVEVD",
-    "serie_derrotas": 1
-   },
-   "fora": {
-    "nome": "Almere City",
-    "posicao": 3,
-    "total": 20,
-    "pontos": 31,
-    "jogos": 16,
-    "forma": "DVVVD",
-    "serie_derrotas": 1
-   },
-   "criterios": [
-    {
-     "tipo": "top_vs_bottom",
-     "favorito": "fora",
-     "texto": "3 primeiros vs 3 últimos"
-    }
-   ],
-   "liga": "Eerste Divisie",
-   "pais": "Países Baixos",
-   "liga_id": "ned.2"
   },
   {
    "id": "401882778",
@@ -1362,11 +1324,11 @@
    },
    "fora": {
     "nome": "Sheffield United",
-    "posicao": 11,
+    "posicao": 10,
     "total": 24,
-    "pontos": 27,
-    "jogos": 18,
-    "forma": "EEVDV",
+    "pontos": 28,
+    "jogos": 19,
+    "forma": "EEEVD",
     "serie_derrotas": 0
    },
    "criterios": [
@@ -1389,7 +1351,7 @@
       "2": 2.9,
       "X": 3.23
      },
-     "atualizado": "2026-12-04T20:50:37Z"
+     "atualizado": "2026-12-05T07:44:51Z"
     }
    }
   },
@@ -1686,12 +1648,12 @@
    },
    "fora": {
     "nome": "Clermont Foot",
-    "posicao": 16,
+    "posicao": 17,
     "total": 18,
     "pontos": 11,
-    "jogos": 13,
-    "forma": "DVEDE",
-    "serie_derrotas": 1
+    "jogos": 14,
+    "forma": "DDVED",
+    "serie_derrotas": 2
    },
    "criterios": [
     {
@@ -1702,7 +1664,52 @@
    ],
    "liga": "Ligue 2",
    "pais": "França",
-   "liga_id": "fra.2"
+   "liga_id": "fra.2",
+   "cotas": {
+    "betclic_fr": {
+     "titulo": "Betclic (FR)",
+     "cotas": {
+      "2": 5.9,
+      "1": 1.44,
+      "X": 3.88
+     },
+     "atualizado": "2026-12-05T07:41:36Z"
+    }
+   }
+  },
+  {
+   "id": "401876072",
+   "data": "2026-12-11T19:00Z",
+   "casa": {
+    "nome": "Vitesse",
+    "posicao": 17,
+    "total": 20,
+    "pontos": 18,
+    "jogos": 17,
+    "forma": "DDDDE",
+    "serie_derrotas": 4
+   },
+   "fora": {
+    "nome": "Helmond Sport",
+    "posicao": 16,
+    "total": 20,
+    "pontos": 18,
+    "jogos": 17,
+    "forma": "VVDDV",
+    "serie_derrotas": 0
+   },
+   "criterios": [
+    {
+     "tipo": "serie_derrotas",
+     "equipa": "casa",
+     "derrotas": 4,
+     "favorito": "fora",
+     "texto": "Vitesse com 4 derrotas seguidas vs melhor classificado"
+    }
+   ],
+   "liga": "Eerste Divisie",
+   "pais": "Países Baixos",
+   "liga_id": "ned.2"
   },
   {
    "id": "401878511",

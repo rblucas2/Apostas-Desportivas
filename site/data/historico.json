@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-05T20:28:33+00:00",
+ "atualizado_em": "2026-12-06T07:30:36+00:00",
  "jogos": [
   {
    "id": "401876376",
@@ -24,32 +24,12 @@
    ],
    "favorito": "fora",
    "aposta": "2",
-   "cota": null
-  },
-  {
-   "id": "401876373",
-   "selecionado_em": "2026-12-05T20:28:33+00:00",
-   "estado": "pendente",
-   "data": "2026-12-12T19:45Z",
-   "liga": "Ligue 1",
-   "pais": "França",
-   "liga_id": "fra.1",
-   "casa": {
-    "nome": "Le Havre AC",
-    "posicao": 18,
-    "total": 18
-   },
-   "fora": {
-    "nome": "Le Mans",
-    "posicao": 13,
-    "total": 18
-   },
-   "criterios": [
-    "serie_derrotas"
-   ],
-   "favorito": "fora",
-   "aposta": "2",
-   "cota": null
+   "cota": 1.75,
+   "cotas": {
+    "1": 3.88,
+    "2": 1.75,
+    "X": 3.68
+   }
   },
   {
    "id": "401882770",
@@ -75,7 +55,12 @@
    ],
    "favorito": "fora",
    "aposta": "2",
-   "cota": null
+   "cota": 1.14,
+   "cotas": {
+    "2": 1.14,
+    "1": 11.25,
+    "X": 7.5
+   }
   },
   {
    "id": "401888227",
@@ -236,7 +221,12 @@
    ],
    "favorito": "casa",
    "aposta": "1",
-   "cota": null
+   "cota": 1.29,
+   "cotas": {
+    "2": 7.0,
+    "1": 1.29,
+    "X": 5.6
+   }
   },
   {
    "id": "401883089",
@@ -291,7 +281,12 @@
    ],
    "favorito": "casa",
    "aposta": "1",
-   "cota": null
+   "cota": 1.33,
+   "cotas": {
+    "1": 1.33,
+    "2": 4.95,
+    "X": 4.8
+   }
   },
   {
    "id": "401888221",
@@ -614,10 +609,10 @@
    "aposta": "1",
    "cotas": {
     "2": 6.6,
-    "1": 1.39,
-    "X": 4.4
+    "1": 1.4,
+    "X": 4.45
    },
-   "cota": 1.39
+   "cota": 1.4
   },
   {
    "id": "401878317",
@@ -698,11 +693,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "1": 3.07,
-    "2": 2.1,
-    "X": 3.37
+    "1": 2.98,
+    "2": 2.15,
+    "X": 3.42
    },
-   "cota": 2.1
+   "cota": 2.15
   },
   {
    "id": "401882292",
@@ -728,11 +723,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "1": 2.68,
-    "2": 2.1,
-    "X": 3.42
+    "1": 2.42,
+    "2": 2.4,
+    "X": 3.43
    },
-   "cota": 2.1
+   "cota": 2.4
   },
   {
    "id": "401843501",
@@ -813,11 +808,11 @@
    "favorito": "casa",
    "aposta": "1",
    "cotas": {
-    "2": 6.4,
-    "1": 1.37,
-    "X": 4.1
+    "2": 6.0,
+    "1": 1.41,
+    "X": 4.05
    },
-   "cota": 1.37
+   "cota": 1.41
   },
   {
    "id": "401874733",
@@ -843,11 +838,11 @@
    "favorito": "casa",
    "aposta": "1",
    "cotas": {
-    "1": 1.21,
-    "2": 7.5,
-    "X": 5.0
+    "1": 1.22,
+    "2": 7.75,
+    "X": 5.25
    },
-   "cota": 1.21
+   "cota": 1.22
   },
   {
    "id": "401888229",
@@ -873,16 +868,16 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "1": 2.42,
-    "2": 2.65,
+    "1": 2.6,
+    "2": 2.52,
     "X": 2.95
    },
-   "cota": 2.65
+   "cota": 2.52
   },
   {
    "id": "401876382",
    "selecionado_em": "2026-11-28T20:01:08+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-12-05T19:45Z",
    "liga": "Ligue 1",
    "pais": "França",
@@ -907,12 +902,18 @@
     "1": 1.2,
     "X": 6.25
    },
-   "cota": 1.2
+   "cota": 1.2,
+   "golos_casa": 2,
+   "golos_fora": 1,
+   "resultado": "1",
+   "acertou": true,
+   "resolvido_em": "2026-12-06T07:30:36+00:00",
+   "lucro": 0.2
   },
   {
    "id": "401876385",
    "selecionado_em": "2026-11-28T20:01:08+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-12-05T19:45Z",
    "liga": "Ligue 1",
    "pais": "França",
@@ -937,7 +938,13 @@
     "1": 1.29,
     "X": 5.4
    },
-   "cota": 1.29
+   "cota": 1.29,
+   "golos_casa": 0,
+   "golos_fora": 1,
+   "resultado": "2",
+   "acertou": false,
+   "resolvido_em": "2026-12-06T07:30:36+00:00",
+   "lucro": -1.0
   },
   {
    "id": "401878315",

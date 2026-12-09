@@ -1,6 +1,31 @@
 {
- "atualizado_em": "2026-12-08T18:23:40+00:00",
+ "atualizado_em": "2026-12-09T11:20:02+00:00",
  "jogos": [
+  {
+   "id": "401878520",
+   "selecionado_em": "2026-12-09T11:20:02+00:00",
+   "estado": "pendente",
+   "data": "2026-12-15T19:45Z",
+   "liga": "Championship",
+   "pais": "Escócia",
+   "liga_id": "sco.2",
+   "casa": {
+    "nome": "Dunfermline Athletic",
+    "posicao": 3,
+    "total": 10
+   },
+   "fora": {
+    "nome": "Greenock Morton",
+    "posicao": 9,
+    "total": 10
+   },
+   "criterios": [
+    "top_vs_bottom"
+   ],
+   "favorito": "casa",
+   "aposta": "1",
+   "cota": null
+  },
   {
    "id": "401876665",
    "selecionado_em": "2026-12-08T01:58:47+00:00",
@@ -499,6 +524,36 @@
    }
   },
   {
+   "id": "401880094",
+   "selecionado_em": "2026-12-09T11:20:02+00:00",
+   "estado": "pendente",
+   "data": "2026-12-12T12:30Z",
+   "liga": "Championship",
+   "pais": "Inglaterra",
+   "liga_id": "eng.2",
+   "casa": {
+    "nome": "Preston North End",
+    "posicao": 23,
+    "total": 24
+   },
+   "fora": {
+    "nome": "Middlesbrough",
+    "posicao": 2,
+    "total": 24
+   },
+   "criterios": [
+    "top_vs_bottom"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
+   "cotas": {
+    "2": 1.43,
+    "1": 4.95,
+    "X": 4.15
+   },
+   "cota": 1.43
+  },
+  {
    "id": "401876669",
    "selecionado_em": "2026-12-04T20:49:26+00:00",
    "estado": "pendente",
@@ -607,11 +662,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "2": 2.38,
-    "1": 2.5,
-    "X": 3.25
+    "2": 2.35,
+    "1": 2.75,
+    "X": 3.42
    },
-   "cota": 2.38
+   "cota": 2.35
   },
   {
    "id": "401915500",
@@ -637,11 +692,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "1": 5.75,
-    "2": 1.34,
-    "X": 4.8
+    "1": 6.1,
+    "2": 1.39,
+    "X": 5.1
    },
-   "cota": 1.34
+   "cota": 1.39
   },
   {
    "id": "401915499",
@@ -668,11 +723,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "1": 7.0,
-    "2": 1.26,
-    "X": 5.1
+    "1": 9.0,
+    "2": 1.25,
+    "X": 6.0
    },
-   "cota": 1.26
+   "cota": 1.25
   },
   {
    "id": "401915370",
@@ -684,12 +739,12 @@
    "liga_id": "uefa.champions",
    "casa": {
     "nome": "Lens",
-    "posicao": 34,
+    "posicao": 35,
     "total": 36
    },
    "fora": {
     "nome": "Bodo/Glimt",
-    "posicao": 20,
+    "posicao": 24,
     "total": 36
    },
    "criterios": [
@@ -698,11 +753,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "2": 2.77,
-    "1": 2.15,
-    "X": 3.95
+    "2": 2.57,
+    "1": 2.5,
+    "X": 3.85
    },
-   "cota": 2.77
+   "cota": 2.57
   },
   {
    "id": "401915282",
@@ -719,7 +774,7 @@
    },
    "fora": {
     "nome": "Shakhtar Donetsk",
-    "posicao": 26,
+    "posicao": 28,
     "total": 36
    },
    "criterios": [
@@ -728,16 +783,16 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "2": 1.56,
-    "1": 4.95,
-    "X": 4.25
+    "2": 1.62,
+    "1": 5.25,
+    "X": 4.1
    },
-   "cota": 1.56
+   "cota": 1.62
   },
   {
    "id": "401915289",
    "selecionado_em": "2026-12-02T02:26:11+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-12-08T20:00Z",
    "liga": "Liga dos Campeões",
    "pais": "Europa (UEFA)",
@@ -762,7 +817,13 @@
     "2": 2.82,
     "X": 3.55
    },
-   "cota": 2.82
+   "cota": 2.82,
+   "golos_casa": 3,
+   "golos_fora": 3,
+   "resultado": "X",
+   "acertou": false,
+   "resolvido_em": "2026-12-09T11:20:02+00:00",
+   "lucro": -1.0
   },
   {
    "id": "401899502",

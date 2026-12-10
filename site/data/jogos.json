@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T11:20:02+00:00",
+ "gerado_em": "2026-12-10T02:59:44+00:00",
  "cotas_atualizadas": true,
  "parametros": {
   "top_n": 3,
@@ -33,7 +33,7 @@
    "pais": "Inglaterra",
    "ok": true,
    "equipas": 24,
-   "jogos_agendados": 16,
+   "jogos_agendados": 12,
    "selecionados": 1,
    "com_resultados": 24,
    "resultados_em_falta": 0
@@ -63,7 +63,7 @@
    "pais": "Espanha",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 11,
+   "jogos_agendados": 10,
    "selecionados": 1,
    "com_resultados": 20,
    "resultados_em_falta": 0
@@ -73,7 +73,7 @@
    "pais": "Espanha",
    "ok": true,
    "equipas": 22,
-   "jogos_agendados": 14,
+   "jogos_agendados": 11,
    "selecionados": 0,
    "com_resultados": 22,
    "resultados_em_falta": 0
@@ -113,7 +113,7 @@
    "pais": "Itália",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 15,
+   "jogos_agendados": 10,
    "selecionados": 0,
    "com_resultados": 20,
    "resultados_em_falta": 0
@@ -203,8 +203,8 @@
    "pais": "Grécia",
    "ok": true,
    "equipas": 14,
-   "jogos_agendados": 7,
-   "selecionados": 2,
+   "jogos_agendados": 8,
+   "selecionados": 3,
    "com_resultados": 14,
    "resultados_em_falta": 0
   },
@@ -273,8 +273,8 @@
    "pais": "Europa (UEFA)",
    "ok": true,
    "equipas": 36,
-   "jogos_agendados": 9,
-   "selecionados": 2,
+   "jogos_agendados": 0,
+   "selecionados": 0,
    "com_resultados": 36,
    "resultados_em_falta": 0
   },
@@ -300,96 +300,6 @@
   }
  ],
  "jogos": [
-  {
-   "id": "401915282",
-   "data": "2026-12-09T17:45Z",
-   "casa": {
-    "nome": "Slovan Bratislava",
-    "posicao": 36,
-    "total": 36,
-    "pontos": 0,
-    "jogos": 5,
-    "forma": "DDDDD",
-    "serie_derrotas": 5
-   },
-   "fora": {
-    "nome": "Shakhtar Donetsk",
-    "posicao": 28,
-    "total": 36,
-    "pontos": 4,
-    "jogos": 5,
-    "forma": "DDDVE",
-    "serie_derrotas": 3
-   },
-   "criterios": [
-    {
-     "tipo": "serie_derrotas",
-     "equipa": "casa",
-     "derrotas": 5,
-     "favorito": "fora",
-     "texto": "Slovan Bratislava com 5 derrotas seguidas vs melhor classificado"
-    }
-   ],
-   "liga": "Liga dos Campeões",
-   "pais": "Europa (UEFA)",
-   "liga_id": "uefa.champions",
-   "cotas": {
-    "betclic_fr": {
-     "titulo": "Betclic (FR)",
-     "cotas": {
-      "2": 1.62,
-      "1": 5.25,
-      "X": 4.1
-     },
-     "atualizado": "2026-12-09T11:21:11Z"
-    }
-   }
-  },
-  {
-   "id": "401915370",
-   "data": "2026-12-09T20:00Z",
-   "casa": {
-    "nome": "Lens",
-    "posicao": 35,
-    "total": 36,
-    "pontos": 3,
-    "jogos": 5,
-    "forma": "DDDDV",
-    "serie_derrotas": 4
-   },
-   "fora": {
-    "nome": "Bodo/Glimt",
-    "posicao": 24,
-    "total": 36,
-    "pontos": 7,
-    "jogos": 5,
-    "forma": "VEDVD",
-    "serie_derrotas": 0
-   },
-   "criterios": [
-    {
-     "tipo": "serie_derrotas",
-     "equipa": "casa",
-     "derrotas": 4,
-     "favorito": "fora",
-     "texto": "Lens com 4 derrotas seguidas vs melhor classificado"
-    }
-   ],
-   "liga": "Liga dos Campeões",
-   "pais": "Europa (UEFA)",
-   "liga_id": "uefa.champions",
-   "cotas": {
-    "betclic_fr": {
-     "titulo": "Betclic (FR)",
-     "cotas": {
-      "2": 2.57,
-      "1": 2.5,
-      "X": 3.85
-     },
-     "atualizado": "2026-12-09T11:21:11Z"
-    }
-   }
-  },
   {
    "id": "401915500",
    "data": "2026-12-10T17:45Z",
@@ -427,11 +337,11 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "1": 6.1,
-      "2": 1.39,
-      "X": 5.1
+      "1": 5.6,
+      "2": 1.43,
+      "X": 4.9
      },
-     "atualizado": "2026-12-09T11:21:08Z"
+     "atualizado": "2026-12-10T03:01:44Z"
     }
    }
   },
@@ -479,9 +389,9 @@
      "cotas": {
       "1": 9.0,
       "2": 1.25,
-      "X": 6.0
+      "X": 5.9
      },
-     "atualizado": "2026-12-09T11:21:08Z"
+     "atualizado": "2026-12-10T03:01:44Z"
     }
    }
   },
@@ -524,7 +434,7 @@
       "1": 2.75,
       "X": 3.42
      },
-     "atualizado": "2026-12-09T11:21:08Z"
+     "atualizado": "2026-12-10T03:01:44Z"
     }
    }
   },
@@ -657,12 +567,12 @@
    "data": "2026-12-12T12:30Z",
    "casa": {
     "nome": "Preston North End",
-    "posicao": 23,
+    "posicao": 24,
     "total": 24,
     "pontos": 14,
-    "jogos": 19,
-    "forma": "EEVEV",
-    "serie_derrotas": 0
+    "jogos": 20,
+    "forma": "DEEVE",
+    "serie_derrotas": 1
    },
    "fora": {
     "nome": "Middlesbrough",
@@ -693,7 +603,8 @@
      },
      "atualizado": "2026-12-09T11:21:54Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401884708",
@@ -1197,14 +1108,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "1": 7.0,
-      "2": 1.31,
-      "X": 4.3
+      "1": 7.5,
+      "2": 1.27,
+      "X": 4.2
      },
-     "atualizado": "2026-12-07T08:09:37Z"
+     "atualizado": "2026-12-10T03:01:48Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401896713",
@@ -1245,10 +1155,9 @@
       "2": 17.0,
       "X": 6.4
      },
-     "atualizado": "2026-12-07T08:09:37Z"
+     "atualizado": "2026-12-10T03:01:48Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401874761",
@@ -1466,6 +1375,49 @@
    "liga": "Championship",
    "pais": "Escócia",
    "liga_id": "sco.2"
+  },
+  {
+   "id": "401896749",
+   "data": "2026-12-16T17:00Z",
+   "casa": {
+    "nome": "Atromitos",
+    "posicao": 12,
+    "total": 14,
+    "pontos": 7,
+    "jogos": 12,
+    "forma": "DDEEV",
+    "serie_derrotas": 2
+   },
+   "fora": {
+    "nome": "AEK Athens",
+    "posicao": 3,
+    "total": 14,
+    "pontos": 26,
+    "jogos": 11,
+    "forma": "VVVDV",
+    "serie_derrotas": 0
+   },
+   "criterios": [
+    {
+     "tipo": "top_vs_bottom",
+     "favorito": "fora",
+     "texto": "3 primeiros vs 3 últimos"
+    }
+   ],
+   "liga": "Super League",
+   "pais": "Grécia",
+   "liga_id": "gre.1",
+   "cotas": {
+    "betclic_fr": {
+     "titulo": "Betclic (FR)",
+     "cotas": {
+      "2": 1.26,
+      "1": 6.4,
+      "X": 4.35
+     },
+     "atualizado": "2026-12-10T03:01:48Z"
+    }
+   }
   }
  ]
 }

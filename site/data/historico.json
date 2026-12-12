@@ -1,6 +1,31 @@
 {
- "atualizado_em": "2026-12-11T15:04:09+00:00",
+ "atualizado_em": "2026-12-12T09:33:10+00:00",
  "jogos": [
+  {
+   "id": "401878503",
+   "selecionado_em": "2026-12-12T09:33:10+00:00",
+   "estado": "pendente",
+   "data": "2026-12-18T19:30Z",
+   "liga": "Championship",
+   "pais": "Escócia",
+   "liga_id": "sco.2",
+   "casa": {
+    "nome": "Queen's Park",
+    "posicao": 10,
+    "total": 10
+   },
+   "fora": {
+    "nome": "Raith Rovers",
+    "posicao": 5,
+    "total": 10
+   },
+   "criterios": [
+    "serie_derrotas"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
+   "cota": null
+  },
   {
    "id": "401915627",
    "selecionado_em": "2026-12-10T22:41:14+00:00",
@@ -131,12 +156,11 @@
    },
    "fora": {
     "nome": "Besiktas",
-    "posicao": 3,
+    "posicao": 4,
     "total": 18
    },
    "criterios": [
-    "serie_derrotas",
-    "top_vs_bottom"
+    "serie_derrotas"
    ],
    "favorito": "fora",
    "aposta": "2",
@@ -170,11 +194,11 @@
    ],
    "favorito": "fora",
    "aposta": "2",
-   "cota": 1.33,
+   "cota": 1.36,
    "cotas": {
-    "1": 5.9,
-    "2": 1.33,
-    "X": 4.2
+    "1": 6.25,
+    "2": 1.36,
+    "X": 4.45
    }
   },
   {
@@ -200,11 +224,11 @@
    ],
    "favorito": "casa",
    "aposta": "1",
-   "cota": 1.06,
+   "cota": 1.07,
    "cotas": {
-    "1": 1.06,
-    "2": 17.0,
-    "X": 6.4
+    "1": 1.07,
+    "2": 17.5,
+    "X": 6.75
    }
   },
   {
@@ -231,11 +255,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "2": 1.61,
-    "1": 4.5,
-    "X": 3.85
+    "2": 1.54,
+    "1": 5.4,
+    "X": 4.1
    },
-   "cota": 1.61
+   "cota": 1.54
   },
   {
    "id": "401878918",
@@ -252,7 +276,7 @@
    },
    "fora": {
     "nome": "KVC Westerlo",
-    "posicao": 11,
+    "posicao": 12,
     "total": 18
    },
    "criterios": [
@@ -260,11 +284,11 @@
    ],
    "favorito": "casa",
    "aposta": "1",
-   "cota": 1.14,
+   "cota": 1.16,
    "cotas": {
-    "1": 1.14,
-    "2": 8.25,
-    "X": 6.1
+    "1": 1.16,
+    "2": 9.25,
+    "X": 6.75
    }
   },
   {
@@ -290,11 +314,11 @@
    ],
    "favorito": "fora",
    "aposta": "2",
-   "cota": 1.27,
+   "cota": 1.34,
    "cotas": {
-    "1": 7.5,
-    "2": 1.27,
-    "X": 4.2
+    "1": 6.9,
+    "2": 1.34,
+    "X": 4.05
    }
   },
   {
@@ -320,11 +344,11 @@
    ],
    "favorito": "casa",
    "aposta": "1",
-   "cota": 1.16,
+   "cota": 1.18,
    "cotas": {
-    "1": 1.16,
-    "2": 8.25,
-    "X": 5.6
+    "1": 1.18,
+    "2": 9.25,
+    "X": 6.1
    }
   },
   {
@@ -350,11 +374,11 @@
    ],
    "favorito": "casa",
    "aposta": "1",
-   "cota": 1.08,
+   "cota": 1.07,
    "cotas": {
-    "1": 1.08,
-    "2": 13.25,
-    "X": 8.25
+    "1": 1.07,
+    "2": 14.25,
+    "X": 8.5
    }
   },
   {
@@ -380,11 +404,11 @@
    ],
    "favorito": "fora",
    "aposta": "2",
-   "cota": 1.81,
+   "cota": 1.88,
    "cotas": {
-    "1": 3.8,
-    "2": 1.81,
-    "X": 3.8
+    "1": 3.88,
+    "2": 1.88,
+    "X": 3.68
    }
   },
   {
@@ -411,11 +435,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "1": 2.02,
-    "2": 3.37,
-    "X": 3.25
+    "1": 1.95,
+    "2": 3.68,
+    "X": 3.4
    },
-   "cota": 3.37
+   "cota": 3.68
   },
   {
    "id": "401882770",
@@ -441,11 +465,11 @@
    ],
    "favorito": "fora",
    "aposta": "2",
-   "cota": 1.08,
+   "cota": 1.15,
    "cotas": {
-    "2": 1.08,
-    "1": 15.0,
-    "X": 11.5
+    "2": 1.15,
+    "1": 13.0,
+    "X": 9.0
    }
   },
   {
@@ -472,11 +496,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "1": 13.5,
-    "2": 1.1,
-    "X": 7.25
+    "1": 14.5,
+    "2": 1.11,
+    "X": 7.5
    },
-   "cota": 1.1
+   "cota": 1.11
   },
   {
    "id": "401878510",
@@ -576,11 +600,11 @@
    ],
    "favorito": "casa",
    "aposta": "1",
-   "cota": 1.38,
+   "cota": 1.41,
    "cotas": {
-    "2": 6.1,
-    "1": 1.38,
-    "X": 5.1
+    "2": 6.25,
+    "1": 1.41,
+    "X": 5.25
    }
   },
   {
@@ -607,16 +631,16 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "2": 1.38,
-    "1": 5.9,
+    "2": 1.41,
+    "1": 6.1,
     "X": 4.45
    },
-   "cota": 1.38
+   "cota": 1.41
   },
   {
    "id": "401876669",
    "selecionado_em": "2026-12-04T20:49:26+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-12-11T19:00Z",
    "liga": "Ligue 2",
    "pais": "França",
@@ -641,12 +665,18 @@
     "2": 6.9,
     "1": 1.42,
     "X": 4.0
-   }
+   },
+   "golos_casa": 1,
+   "golos_fora": 1,
+   "resultado": "X",
+   "acertou": false,
+   "resolvido_em": "2026-12-12T09:33:10+00:00",
+   "lucro": -1.0
   },
   {
    "id": "401876072",
    "selecionado_em": "2026-12-05T07:44:47+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-12-11T19:00Z",
    "liga": "Eerste Divisie",
    "pais": "Países Baixos",
@@ -666,12 +696,18 @@
    ],
    "favorito": "fora",
    "aposta": "2",
-   "cota": null
+   "cota": null,
+   "golos_casa": 4,
+   "golos_fora": 0,
+   "resultado": "1",
+   "acertou": false,
+   "resolvido_em": "2026-12-12T09:33:10+00:00",
+   "lucro": null
   },
   {
    "id": "401888364",
    "selecionado_em": "2026-12-06T20:29:46+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-12-11T17:00Z",
    "liga": "Süper Lig",
    "pais": "Turquia",
@@ -696,7 +732,13 @@
     "1": 2.35,
     "X": 3.38
    },
-   "cota": 2.63
+   "cota": 2.63,
+   "golos_casa": 0,
+   "golos_fora": 4,
+   "resultado": "2",
+   "acertou": true,
+   "resolvido_em": "2026-12-12T09:33:10+00:00",
+   "lucro": 1.63
   },
   {
    "id": "401915486",

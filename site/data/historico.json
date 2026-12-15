@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14T14:02:16+00:00",
+ "atualizado_em": "2026-12-15T13:55:14+00:00",
  "jogos": [
   {
    "id": "401878907",
@@ -191,7 +191,7 @@
    "liga_id": "esp.1",
    "casa": {
     "nome": "Rayo Vallecano",
-    "posicao": 13,
+    "posicao": 14,
     "total": 20
    },
    "fora": {
@@ -485,11 +485,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "2": 1.26,
-    "1": 6.4,
-    "X": 4.35
+    "2": 1.36,
+    "1": 5.6,
+    "X": 4.4
    },
-   "cota": 1.26
+   "cota": 1.36
   },
   {
    "id": "401878520",
@@ -519,7 +519,7 @@
   {
    "id": "401888228",
    "selecionado_em": "2026-12-08T01:58:47+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-12-14T17:00Z",
    "liga": "Süper Lig",
    "pais": "Turquia",
@@ -544,7 +544,13 @@
     "1": 5.25,
     "X": 4.4
    },
-   "cota": 1.47
+   "cota": 1.47,
+   "golos_casa": 1,
+   "golos_fora": 3,
+   "resultado": "2",
+   "acertou": true,
+   "resolvido_em": "2026-12-15T13:55:14+00:00",
+   "lucro": 0.47
   },
   {
    "id": "401878916",

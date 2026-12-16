@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15T13:55:14+00:00",
+ "gerado_em": "2026-12-16T08:32:58+00:00",
  "cotas_atualizadas": true,
  "parametros": {
   "top_n": 3,
@@ -13,8 +13,8 @@
    "pais": "Portugal",
    "ok": true,
    "equipas": 18,
-   "jogos_agendados": 7,
-   "selecionados": 1,
+   "jogos_agendados": 9,
+   "selecionados": 2,
    "com_resultados": 18,
    "resultados_em_falta": 0
   },
@@ -43,7 +43,7 @@
    "pais": "Inglaterra",
    "ok": true,
    "equipas": 24,
-   "jogos_agendados": 15,
+   "jogos_agendados": 13,
    "selecionados": 1,
    "com_resultados": 24,
    "resultados_em_falta": 0
@@ -53,7 +53,7 @@
    "pais": "Inglaterra",
    "ok": true,
    "equipas": 24,
-   "jogos_agendados": 13,
+   "jogos_agendados": 12,
    "selecionados": 2,
    "com_resultados": 24,
    "resultados_em_falta": 0
@@ -193,8 +193,8 @@
    "pais": "Escócia",
    "ok": true,
    "equipas": 10,
-   "jogos_agendados": 6,
-   "selecionados": 2,
+   "jogos_agendados": 5,
+   "selecionados": 1,
    "com_resultados": 10,
    "resultados_em_falta": 0
   },
@@ -301,38 +301,6 @@
  ],
  "jogos": [
   {
-   "id": "401878520",
-   "data": "2026-12-15T19:45Z",
-   "casa": {
-    "nome": "Dunfermline Athletic",
-    "posicao": 2,
-    "total": 10,
-    "pontos": 32,
-    "jogos": 17,
-    "forma": "VEVEV",
-    "serie_derrotas": 0
-   },
-   "fora": {
-    "nome": "Greenock Morton",
-    "posicao": 9,
-    "total": 10,
-    "pontos": 16,
-    "jogos": 16,
-    "forma": "VDDVV",
-    "serie_derrotas": 0
-   },
-   "criterios": [
-    {
-     "tipo": "top_vs_bottom",
-     "favorito": "casa",
-     "texto": "3 primeiros vs 3 últimos"
-    }
-   ],
-   "liga": "Championship",
-   "pais": "Escócia",
-   "liga_id": "sco.2"
-  },
-  {
    "id": "401896749",
    "data": "2026-12-16T17:00Z",
    "casa": {
@@ -367,11 +335,11 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 1.36,
-      "1": 5.6,
-      "X": 4.4
+      "2": 1.34,
+      "1": 6.4,
+      "X": 4.65
      },
-     "atualizado": "2026-12-15T13:55:51Z"
+     "atualizado": "2026-12-16T08:30:21Z"
     }
    }
   },
@@ -411,13 +379,12 @@
      "titulo": "Betclic (FR)",
      "cotas": {
       "1": 1.02,
-      "2": 33.0,
-      "X": 8.5
+      "2": 40.0,
+      "X": 13.25
      },
-     "atualizado": "2026-12-11T15:06:55Z"
+     "atualizado": "2026-12-16T08:29:39Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401878503",
@@ -506,9 +473,9 @@
     "nome": "Barnsley",
     "posicao": 24,
     "total": 24,
-    "pontos": 11,
-    "jogos": 18,
-    "forma": "EEDDD",
+    "pontos": 12,
+    "jogos": 19,
+    "forma": "EEEDD",
     "serie_derrotas": 0
    },
    "fora": {
@@ -626,7 +593,7 @@
    "data": "2026-12-19T15:00Z",
    "casa": {
     "nome": "Swindon Town",
-    "posicao": 21,
+    "posicao": 22,
     "total": 24,
     "pontos": 19,
     "jogos": 19,
@@ -669,7 +636,7 @@
    },
    "fora": {
     "nome": "Shrewsbury Town",
-    "posicao": 17,
+    "posicao": 18,
     "total": 24,
     "pontos": 21,
     "jogos": 19,
@@ -996,14 +963,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "1": 1.96,
-      "2": 3.37,
-      "X": 3.2
+      "1": 1.9,
+      "2": 3.53,
+      "X": 3.23
      },
-     "atualizado": "2026-12-13T21:33:44Z"
+     "atualizado": "2026-12-16T08:33:11Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401878907",
@@ -1050,6 +1016,49 @@
     }
    },
    "cotas_antigas": true
+  },
+  {
+   "id": "401885358",
+   "data": "2026-12-22T20:45Z",
+   "casa": {
+    "nome": "Sporting CP",
+    "posicao": 3,
+    "total": 18,
+    "pontos": 30,
+    "jogos": 14,
+    "forma": "VVDVV",
+    "serie_derrotas": 0
+   },
+   "fora": {
+    "nome": "Estoril",
+    "posicao": 18,
+    "total": 18,
+    "pontos": 6,
+    "jogos": 13,
+    "forma": "VEDDD",
+    "serie_derrotas": 0
+   },
+   "criterios": [
+    {
+     "tipo": "top_vs_bottom",
+     "favorito": "casa",
+     "texto": "3 primeiros vs 3 últimos"
+    }
+   ],
+   "liga": "Liga Portugal Betclic",
+   "pais": "Portugal",
+   "liga_id": "por.1",
+   "cotas": {
+    "betclic_fr": {
+     "titulo": "Betclic (FR)",
+     "cotas": {
+      "2": 11.0,
+      "1": 1.14,
+      "X": 6.6
+     },
+     "atualizado": "2026-12-16T08:33:11Z"
+    }
+   }
   }
  ]
 }

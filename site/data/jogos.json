@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T08:32:58+00:00",
+ "gerado_em": "2026-12-16T21:03:11+00:00",
  "cotas_atualizadas": true,
  "parametros": {
   "top_n": 3,
@@ -193,7 +193,7 @@
    "pais": "Escócia",
    "ok": true,
    "equipas": 10,
-   "jogos_agendados": 5,
+   "jogos_agendados": 7,
    "selecionados": 1,
    "com_resultados": 10,
    "resultados_em_falta": 0
@@ -301,49 +301,6 @@
  ],
  "jogos": [
   {
-   "id": "401896749",
-   "data": "2026-12-16T17:00Z",
-   "casa": {
-    "nome": "Atromitos",
-    "posicao": 13,
-    "total": 14,
-    "pontos": 7,
-    "jogos": 13,
-    "forma": "DDDEE",
-    "serie_derrotas": 3
-   },
-   "fora": {
-    "nome": "AEK Athens",
-    "posicao": 3,
-    "total": 14,
-    "pontos": 29,
-    "jogos": 12,
-    "forma": "VVVVD",
-    "serie_derrotas": 0
-   },
-   "criterios": [
-    {
-     "tipo": "top_vs_bottom",
-     "favorito": "fora",
-     "texto": "3 primeiros vs 3 últimos"
-    }
-   ],
-   "liga": "Super League",
-   "pais": "Grécia",
-   "liga_id": "gre.1",
-   "cotas": {
-    "betclic_fr": {
-     "titulo": "Betclic (FR)",
-     "cotas": {
-      "2": 1.34,
-      "1": 6.4,
-      "X": 4.65
-     },
-     "atualizado": "2026-12-16T08:30:21Z"
-    }
-   }
-  },
-  {
    "id": "401915627",
    "data": "2026-12-17T20:00Z",
    "casa": {
@@ -378,11 +335,11 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "1": 1.02,
-      "2": 40.0,
-      "X": 13.25
+      "1": 1.03,
+      "2": 33.0,
+      "X": 12.25
      },
-     "atualizado": "2026-12-16T08:29:39Z"
+     "atualizado": "2026-12-16T21:03:11Z"
     }
    }
   },
@@ -655,6 +612,51 @@
    "liga": "League Two",
    "pais": "Inglaterra",
    "liga_id": "eng.4"
+  },
+  {
+   "id": "401896705",
+   "data": "2026-12-19T18:00Z",
+   "casa": {
+    "nome": "Kifisia",
+    "posicao": 7,
+    "total": 14,
+    "pontos": 19,
+    "jogos": 14,
+    "forma": "EVEDV",
+    "serie_derrotas": 0
+   },
+   "fora": {
+    "nome": "Atromitos",
+    "posicao": 13,
+    "total": 14,
+    "pontos": 7,
+    "jogos": 14,
+    "forma": "DDDDE",
+    "serie_derrotas": 4
+   },
+   "criterios": [
+    {
+     "tipo": "serie_derrotas",
+     "equipa": "fora",
+     "derrotas": 4,
+     "favorito": "casa",
+     "texto": "Atromitos com 4 derrotas seguidas vs melhor classificado"
+    }
+   ],
+   "liga": "Super League",
+   "pais": "Grécia",
+   "liga_id": "gre.1",
+   "cotas": {
+    "betclic_fr": {
+     "titulo": "Betclic (FR)",
+     "cotas": {
+      "1": 1.98,
+      "2": 3.05,
+      "X": 3.05
+     },
+     "atualizado": "2026-12-16T21:02:50Z"
+    }
+   }
   },
   {
    "id": "401882759",
@@ -969,7 +971,8 @@
      },
      "atualizado": "2026-12-16T08:33:11Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401878907",
@@ -1058,7 +1061,8 @@
      },
      "atualizado": "2026-12-16T08:33:11Z"
     }
-   }
+   },
+   "cotas_antigas": true
   }
  ]
 }

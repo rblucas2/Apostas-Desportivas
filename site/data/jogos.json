@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17T05:50:45+00:00",
+ "gerado_em": "2026-12-17T13:01:33+00:00",
  "cotas_atualizadas": true,
  "parametros": {
   "top_n": 3,
@@ -335,14 +335,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "1": 1.03,
-      "2": 33.0,
-      "X": 12.25
+      "1": 1.04,
+      "2": 35.0,
+      "X": 11.5
      },
-     "atualizado": "2026-12-16T21:03:11Z"
+     "atualizado": "2026-12-17T13:01:22Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401878503",

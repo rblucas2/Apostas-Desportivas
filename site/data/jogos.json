@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17T13:01:33+00:00",
+ "gerado_em": "2026-12-17T22:04:22+00:00",
  "cotas_atualizadas": true,
  "parametros": {
   "top_n": 3,
@@ -53,10 +53,10 @@
    "pais": "Inglaterra",
    "ok": true,
    "equipas": 24,
-   "jogos_agendados": 12,
+   "jogos_agendados": 11,
    "selecionados": 2,
    "com_resultados": 24,
-   "resultados_em_falta": 0
+   "resultados_em_falta": 2
   },
   {
    "liga": "LaLiga",
@@ -293,56 +293,13 @@
    "pais": "Europa (UEFA)",
    "ok": true,
    "equipas": 36,
-   "jogos_agendados": 18,
-   "selecionados": 1,
+   "jogos_agendados": 0,
+   "selecionados": 0,
    "com_resultados": 36,
-   "resultados_em_falta": 0
+   "resultados_em_falta": 4
   }
  ],
  "jogos": [
-  {
-   "id": "401915627",
-   "data": "2026-12-17T20:00Z",
-   "casa": {
-    "nome": "AS Monaco",
-    "posicao": 1,
-    "total": 36,
-    "pontos": 13,
-    "jogos": 5,
-    "forma": "EVVVV",
-    "serie_derrotas": 0
-   },
-   "fora": {
-    "nome": "Lincoln Red Imps",
-    "posicao": 34,
-    "total": 36,
-    "pontos": 3,
-    "jogos": 5,
-    "forma": "DDVDD",
-    "serie_derrotas": 2
-   },
-   "criterios": [
-    {
-     "tipo": "top_vs_bottom",
-     "favorito": "casa",
-     "texto": "3 primeiros vs 3 últimos"
-    }
-   ],
-   "liga": "Liga Conferência",
-   "pais": "Europa (UEFA)",
-   "liga_id": "uefa.europa.conf",
-   "cotas": {
-    "betclic_fr": {
-     "titulo": "Betclic (FR)",
-     "cotas": {
-      "1": 1.04,
-      "2": 35.0,
-      "X": 11.5
-     },
-     "atualizado": "2026-12-17T13:01:22Z"
-    }
-   }
-  },
   {
    "id": "401878503",
    "data": "2026-12-18T19:30Z",

@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T05:21:12+00:00",
+ "gerado_em": "2026-12-18T12:43:37+00:00",
  "cotas_atualizadas": true,
  "parametros": {
   "top_n": 3,
@@ -377,7 +377,8 @@
      },
      "atualizado": "2026-12-18T05:19:47Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401880060",
@@ -454,7 +455,8 @@
      },
      "atualizado": "2026-12-18T05:21:22Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401880086",
@@ -497,7 +499,8 @@
      },
      "atualizado": "2026-12-18T05:19:47Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401881207",
@@ -605,13 +608,12 @@
      "titulo": "Betclic (FR)",
      "cotas": {
       "1": 1.98,
-      "2": 3.05,
-      "X": 3.05
+      "2": 3.03,
+      "X": 3.07
      },
-     "atualizado": "2026-12-16T21:02:50Z"
+     "atualizado": "2026-12-18T12:41:55Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401882759",
@@ -972,7 +974,8 @@
      },
      "atualizado": "2026-12-18T05:21:22Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401885358",

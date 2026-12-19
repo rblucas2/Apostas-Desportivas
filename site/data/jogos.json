@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T17:02:59+00:00",
+ "gerado_em": "2026-12-19T21:16:48+00:00",
  "cotas_atualizadas": true,
  "parametros": {
   "top_n": 3,
@@ -13,7 +13,7 @@
    "pais": "Portugal",
    "ok": true,
    "equipas": 18,
-   "jogos_agendados": 9,
+   "jogos_agendados": 7,
    "selecionados": 2,
    "com_resultados": 18,
    "resultados_em_falta": 0
@@ -23,10 +23,10 @@
    "pais": "Inglaterra",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 11,
-   "selecionados": 2,
+   "jogos_agendados": 12,
+   "selecionados": 1,
    "com_resultados": 20,
-   "resultados_em_falta": 2
+   "resultados_em_falta": 0
   },
   {
    "liga": "Championship",
@@ -46,7 +46,7 @@
    "jogos_agendados": 13,
    "selecionados": 1,
    "com_resultados": 24,
-   "resultados_em_falta": 12
+   "resultados_em_falta": 0
   },
   {
    "liga": "League Two",
@@ -56,14 +56,14 @@
    "jogos_agendados": 13,
    "selecionados": 0,
    "com_resultados": 24,
-   "resultados_em_falta": 2
+   "resultados_em_falta": 0
   },
   {
    "liga": "LaLiga",
    "pais": "Espanha",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 8,
+   "jogos_agendados": 6,
    "selecionados": 1,
    "com_resultados": 20,
    "resultados_em_falta": 0
@@ -73,7 +73,7 @@
    "pais": "Espanha",
    "ok": true,
    "equipas": 22,
-   "jogos_agendados": 9,
+   "jogos_agendados": 6,
    "selecionados": 0,
    "com_resultados": 22,
    "resultados_em_falta": 0
@@ -83,7 +83,7 @@
    "pais": "Alemanha",
    "ok": true,
    "equipas": 18,
-   "jogos_agendados": 4,
+   "jogos_agendados": 3,
    "selecionados": 1,
    "com_resultados": 18,
    "resultados_em_falta": 0
@@ -93,7 +93,7 @@
    "pais": "Alemanha",
    "ok": true,
    "equipas": 18,
-   "jogos_agendados": 4,
+   "jogos_agendados": 3,
    "selecionados": 0,
    "com_resultados": 18,
    "resultados_em_falta": 0
@@ -103,7 +103,7 @@
    "pais": "Itália",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 6,
+   "jogos_agendados": 5,
    "selecionados": 0,
    "com_resultados": 20,
    "resultados_em_falta": 0
@@ -113,7 +113,7 @@
    "pais": "Itália",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 4,
+   "jogos_agendados": 3,
    "selecionados": 1,
    "com_resultados": 20,
    "resultados_em_falta": 0
@@ -143,7 +143,7 @@
    "pais": "Países Baixos",
    "ok": true,
    "equipas": 18,
-   "jogos_agendados": 7,
+   "jogos_agendados": 5,
    "selecionados": 0,
    "com_resultados": 18,
    "resultados_em_falta": 0
@@ -153,8 +153,8 @@
    "pais": "Países Baixos",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 1,
-   "selecionados": 1,
+   "jogos_agendados": 0,
+   "selecionados": 0,
    "com_resultados": 20,
    "resultados_em_falta": 0
   },
@@ -164,7 +164,7 @@
    "ok": true,
    "equipas": 18,
    "jogos_agendados": 9,
-   "selecionados": 1,
+   "selecionados": 2,
    "com_resultados": 18,
    "resultados_em_falta": 0
   },
@@ -183,10 +183,10 @@
    "pais": "Escócia",
    "ok": true,
    "equipas": 12,
-   "jogos_agendados": 6,
-   "selecionados": 1,
+   "jogos_agendados": 7,
+   "selecionados": 2,
    "com_resultados": 12,
-   "resultados_em_falta": 2
+   "resultados_em_falta": 0
   },
   {
    "liga": "Championship",
@@ -196,15 +196,15 @@
    "jogos_agendados": 5,
    "selecionados": 1,
    "com_resultados": 10,
-   "resultados_em_falta": 6
+   "resultados_em_falta": 0
   },
   {
    "liga": "Super League",
    "pais": "Grécia",
    "ok": true,
    "equipas": 14,
-   "jogos_agendados": 7,
-   "selecionados": 1,
+   "jogos_agendados": 5,
+   "selecionados": 0,
    "com_resultados": 14,
    "resultados_em_falta": 0
   },
@@ -301,83 +301,6 @@
  ],
  "jogos": [
   {
-   "id": "401896705",
-   "data": "2026-12-19T18:00Z",
-   "casa": {
-    "nome": "Kifisia",
-    "posicao": 7,
-    "total": 14,
-    "pontos": 19,
-    "jogos": 14,
-    "forma": "EVEDV",
-    "serie_derrotas": 0
-   },
-   "fora": {
-    "nome": "Atromitos",
-    "posicao": 13,
-    "total": 14,
-    "pontos": 7,
-    "jogos": 14,
-    "forma": "DDDDE",
-    "serie_derrotas": 4
-   },
-   "criterios": [
-    {
-     "tipo": "serie_derrotas",
-     "equipa": "fora",
-     "derrotas": 4,
-     "favorito": "casa",
-     "texto": "Atromitos com 4 derrotas seguidas vs melhor classificado"
-    }
-   ],
-   "liga": "Super League",
-   "pais": "Grécia",
-   "liga_id": "gre.1",
-   "cotas": {
-    "betclic_fr": {
-     "titulo": "Betclic (FR)",
-     "cotas": {
-      "1": 1.97,
-      "2": 3.32,
-      "X": 3.22
-     },
-     "atualizado": "2026-12-19T17:03:55Z"
-    }
-   }
-  },
-  {
-   "id": "401875481",
-   "data": "2026-12-19T19:00Z",
-   "casa": {
-    "nome": "Almere City",
-    "posicao": 3,
-    "total": 20,
-    "pontos": 34,
-    "jogos": 19,
-    "forma": "VDDDV",
-    "serie_derrotas": 0
-   },
-   "fora": {
-    "nome": "Vitesse",
-    "posicao": 18,
-    "total": 20,
-    "pontos": 21,
-    "jogos": 19,
-    "forma": "VDDDD",
-    "serie_derrotas": 0
-   },
-   "criterios": [
-    {
-     "tipo": "top_vs_bottom",
-     "favorito": "casa",
-     "texto": "3 primeiros vs 3 últimos"
-    }
-   ],
-   "liga": "Eerste Divisie",
-   "pais": "Países Baixos",
-   "liga_id": "ned.2"
-  },
-  {
    "id": "401878308",
    "data": "2026-12-20T12:00Z",
    "casa": {
@@ -452,7 +375,8 @@
      },
      "atualizado": "2026-12-19T17:03:35Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401888214",
@@ -497,57 +421,15 @@
      },
      "atualizado": "2026-12-19T17:01:51Z"
     }
-   }
-  },
-  {
-   "id": "401878739",
-   "data": "2026-12-20T14:00Z",
-   "casa": {
-    "nome": "Brighton & Hove Albion",
-    "posicao": 3,
-    "total": 20,
-    "pontos": 27,
-    "jogos": 15,
-    "forma": "VEEDD",
-    "serie_derrotas": 0
    },
-   "fora": {
-    "nome": "Ipswich Town",
-    "posicao": 18,
-    "total": 20,
-    "pontos": 12,
-    "jogos": 15,
-    "forma": "DDDED",
-    "serie_derrotas": 3
-   },
-   "criterios": [
-    {
-     "tipo": "top_vs_bottom",
-     "favorito": "casa",
-     "texto": "3 primeiros vs 3 últimos"
-    }
-   ],
-   "liga": "Premier League",
-   "pais": "Inglaterra",
-   "liga_id": "eng.1",
-   "cotas": {
-    "betclic_fr": {
-     "titulo": "Betclic (FR)",
-     "cotas": {
-      "1": 1.28,
-      "2": 8.5,
-      "X": 5.5
-     },
-     "atualizado": "2026-12-19T17:03:23Z"
-    }
-   }
+   "cotas_antigas": true
   },
   {
    "id": "401899480",
    "data": "2026-12-20T16:15Z",
    "casa": {
     "nome": "Palermo",
-    "posicao": 1,
+    "posicao": 2,
     "total": 20,
     "pontos": 38,
     "jogos": 17,
@@ -583,7 +465,8 @@
      },
      "atualizado": "2026-12-19T17:02:55Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401884694",
@@ -628,7 +511,8 @@
      },
      "atualizado": "2026-12-19T17:03:51Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401879204",
@@ -671,7 +555,8 @@
      },
      "atualizado": "2026-12-19T17:03:23Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401885365",
@@ -756,14 +641,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 2.13,
-      "1": 2.83,
-      "X": 3.35
+      "2": 2.15,
+      "1": 2.77,
+      "X": 3.4
      },
-     "atualizado": "2026-12-19T12:03:28Z"
+     "atualizado": "2026-12-19T21:14:53Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401885358",
@@ -818,7 +702,7 @@
     "total": 10,
     "pontos": 41,
     "jogos": 19,
-    "forma": "VEVVV",
+    "forma": "VVEVV",
     "serie_derrotas": 0
    },
    "fora": {
@@ -884,7 +768,8 @@
      },
      "atualizado": "2026-12-19T17:00:30Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401880046",
@@ -904,8 +789,8 @@
     "total": 24,
     "pontos": 14,
     "jogos": 19,
-    "forma": "DDEED",
-    "serie_derrotas": 2
+    "forma": "DDDEE",
+    "serie_derrotas": 3
    },
    "criterios": [
     {
@@ -917,6 +802,72 @@
    "liga": "League One",
    "pais": "Inglaterra",
    "liga_id": "eng.3"
+  },
+  {
+   "id": "401878902",
+   "data": "2026-12-26T17:15Z",
+   "casa": {
+    "nome": "OH Leuven",
+    "posicao": 11,
+    "total": 18,
+    "pontos": 16,
+    "jogos": 15,
+    "forma": "DVEDV",
+    "serie_derrotas": 1
+   },
+   "fora": {
+    "nome": "KVC Westerlo",
+    "posicao": 14,
+    "total": 18,
+    "pontos": 14,
+    "jogos": 14,
+    "forma": "DDDDD",
+    "serie_derrotas": 5
+   },
+   "criterios": [
+    {
+     "tipo": "serie_derrotas",
+     "equipa": "fora",
+     "derrotas": 5,
+     "favorito": "casa",
+     "texto": "KVC Westerlo com 5 derrotas seguidas vs melhor classificado"
+    }
+   ],
+   "liga": "Pro League",
+   "pais": "Bélgica",
+   "liga_id": "bel.1"
+  },
+  {
+   "id": "401878298",
+   "data": "2026-12-26T17:45Z",
+   "casa": {
+    "nome": "Kilmarnock",
+    "posicao": 12,
+    "total": 12,
+    "pontos": 18,
+    "jogos": 19,
+    "forma": "DVVDV",
+    "serie_derrotas": 1
+   },
+   "fora": {
+    "nome": "Rangers",
+    "posicao": 1,
+    "total": 12,
+    "pontos": 42,
+    "jogos": 17,
+    "forma": "VVVVV",
+    "serie_derrotas": 0
+   },
+   "criterios": [
+    {
+     "tipo": "top_vs_bottom",
+     "favorito": "fora",
+     "texto": "3 primeiros vs 3 últimos"
+    }
+   ],
+   "liga": "Premiership",
+   "pais": "Escócia",
+   "liga_id": "sco.1"
   }
  ]
 }

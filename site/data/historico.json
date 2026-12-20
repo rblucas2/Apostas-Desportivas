@@ -1,6 +1,36 @@
 {
- "atualizado_em": "2026-12-20T17:22:22+00:00",
+ "atualizado_em": "2026-12-20T21:35:55+00:00",
  "jogos": [
+  {
+   "id": "401878735",
+   "selecionado_em": "2026-12-20T21:35:55+00:00",
+   "estado": "pendente",
+   "data": "2026-12-27T19:00Z",
+   "liga": "Premier League",
+   "pais": "Inglaterra",
+   "liga_id": "eng.1",
+   "casa": {
+    "nome": "Crystal Palace",
+    "posicao": 18,
+    "total": 20
+   },
+   "fora": {
+    "nome": "Arsenal",
+    "posicao": 1,
+    "total": 20
+   },
+   "criterios": [
+    "top_vs_bottom"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
+   "cotas": {
+    "2": 1.41,
+    "1": 5.9,
+    "X": 4.5
+   },
+   "cota": 1.41
+  },
   {
    "id": "401899476",
    "selecionado_em": "2026-12-20T17:22:22+00:00",
@@ -79,31 +109,6 @@
    ],
    "favorito": "fora",
    "aposta": "2",
-   "cota": null
-  },
-  {
-   "id": "401878902",
-   "selecionado_em": "2026-12-19T21:16:48+00:00",
-   "estado": "pendente",
-   "data": "2026-12-26T17:15Z",
-   "liga": "Pro League",
-   "pais": "Bélgica",
-   "liga_id": "bel.1",
-   "casa": {
-    "nome": "OH Leuven",
-    "posicao": 12,
-    "total": 18
-   },
-   "fora": {
-    "nome": "KVC Westerlo",
-    "posicao": 15,
-    "total": 18
-   },
-   "criterios": [
-    "serie_derrotas"
-   ],
-   "favorito": "casa",
-   "aposta": "1",
    "cota": null
   },
   {
@@ -210,11 +215,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "2": 1.71,
+    "2": 1.7,
     "1": 4.0,
-    "X": 3.8
+    "X": 3.83
    },
-   "cota": 1.71
+   "cota": 1.7
   },
   {
    "id": "401885358",
@@ -249,7 +254,7 @@
   {
    "id": "401878907",
    "selecionado_em": "2026-12-13T21:33:30+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-12-20T18:15Z",
    "liga": "Pro League",
    "pais": "Bélgica",
@@ -274,12 +279,18 @@
     "1": 2.82,
     "X": 3.45
    },
-   "cota": 2.2
+   "cota": 2.2,
+   "golos_casa": 3,
+   "golos_fora": 2,
+   "resultado": "1",
+   "acertou": false,
+   "resolvido_em": "2026-12-20T21:35:55+00:00",
+   "lucro": -1.0
   },
   {
    "id": "401885365",
    "selecionado_em": "2026-12-13T21:33:30+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-12-20T18:00Z",
    "liga": "Liga Portugal Betclic",
    "pais": "Portugal",
@@ -304,12 +315,18 @@
     "2": 3.28,
     "X": 3.27
    },
-   "cota": 2.13
+   "cota": 2.13,
+   "golos_casa": 1,
+   "golos_fora": 1,
+   "resultado": "X",
+   "acertou": false,
+   "resolvido_em": "2026-12-20T21:35:55+00:00",
+   "lucro": -1.0
   },
   {
    "id": "401884694",
    "selecionado_em": "2026-12-13T21:33:30+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-12-20T16:30Z",
    "liga": "Bundesliga",
    "pais": "Alemanha",
@@ -334,12 +351,18 @@
     "1": 3.73,
     "X": 4.35
    },
-   "cota": 1.78
+   "cota": 1.78,
+   "golos_casa": 1,
+   "golos_fora": 5,
+   "resultado": "2",
+   "acertou": true,
+   "resolvido_em": "2026-12-20T21:35:55+00:00",
+   "lucro": 0.78
   },
   {
    "id": "401879204",
    "selecionado_em": "2026-12-13T21:33:30+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-12-20T16:30Z",
    "liga": "Premier League",
    "pais": "Inglaterra",
@@ -364,12 +387,18 @@
     "2": 6.6,
     "X": 5.4
    },
-   "cota": 1.38
+   "cota": 1.38,
+   "golos_casa": 3,
+   "golos_fora": 2,
+   "resultado": "1",
+   "acertou": true,
+   "resolvido_em": "2026-12-20T21:35:55+00:00",
+   "lucro": 0.38
   },
   {
    "id": "401899480",
    "selecionado_em": "2026-12-13T21:33:30+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-12-20T16:15Z",
    "liga": "Serie B",
    "pais": "Itália",
@@ -394,7 +423,13 @@
     "2": 6.75,
     "X": 4.75
    },
-   "cota": 1.31
+   "cota": 1.31,
+   "golos_casa": 5,
+   "golos_fora": 0,
+   "resultado": "1",
+   "acertou": true,
+   "resolvido_em": "2026-12-20T21:35:55+00:00",
+   "lucro": 0.31
   },
   {
    "id": "401882759",

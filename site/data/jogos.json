@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T17:22:22+00:00",
+ "gerado_em": "2026-12-20T21:35:55+00:00",
  "cotas_atualizadas": true,
  "parametros": {
   "top_n": 3,
@@ -13,8 +13,8 @@
    "pais": "Portugal",
    "ok": true,
    "equipas": 18,
-   "jogos_agendados": 7,
-   "selecionados": 2,
+   "jogos_agendados": 5,
+   "selecionados": 1,
    "com_resultados": 18,
    "resultados_em_falta": 0
   },
@@ -23,8 +23,8 @@
    "pais": "Inglaterra",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 10,
-   "selecionados": 1,
+   "jogos_agendados": 11,
+   "selecionados": 2,
    "com_resultados": 20,
    "resultados_em_falta": 0
   },
@@ -63,7 +63,7 @@
    "pais": "Espanha",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 4,
+   "jogos_agendados": 1,
    "selecionados": 0,
    "com_resultados": 20,
    "resultados_em_falta": 0
@@ -73,7 +73,7 @@
    "pais": "Espanha",
    "ok": true,
    "equipas": 22,
-   "jogos_agendados": 4,
+   "jogos_agendados": 1,
    "selecionados": 0,
    "com_resultados": 22,
    "resultados_em_falta": 0
@@ -83,7 +83,7 @@
    "pais": "Alemanha",
    "ok": true,
    "equipas": 18,
-   "jogos_agendados": 1,
+   "jogos_agendados": 0,
    "selecionados": 0,
    "com_resultados": 18,
    "resultados_em_falta": 0
@@ -103,7 +103,7 @@
    "pais": "Itália",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 1,
+   "jogos_agendados": 0,
    "selecionados": 0,
    "com_resultados": 20,
    "resultados_em_falta": 0
@@ -113,7 +113,7 @@
    "pais": "Itália",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 9,
+   "jogos_agendados": 10,
    "selecionados": 1,
    "com_resultados": 20,
    "resultados_em_falta": 0
@@ -143,7 +143,7 @@
    "pais": "Países Baixos",
    "ok": true,
    "equipas": 18,
-   "jogos_agendados": 1,
+   "jogos_agendados": 0,
    "selecionados": 0,
    "com_resultados": 18,
    "resultados_em_falta": 0
@@ -164,7 +164,7 @@
    "ok": true,
    "equipas": 18,
    "jogos_agendados": 9,
-   "selecionados": 2,
+   "selecionados": 0,
    "com_resultados": 18,
    "resultados_em_falta": 0
   },
@@ -203,7 +203,7 @@
    "pais": "Grécia",
    "ok": true,
    "equipas": 14,
-   "jogos_agendados": 2,
+   "jogos_agendados": 1,
    "selecionados": 0,
    "com_resultados": 14,
    "resultados_em_falta": 0
@@ -301,96 +301,6 @@
  ],
  "jogos": [
   {
-   "id": "401885365",
-   "data": "2026-12-20T18:00Z",
-   "casa": {
-    "nome": "Estrela",
-    "posicao": 14,
-    "total": 18,
-    "pontos": 14,
-    "jogos": 14,
-    "forma": "DVEDD",
-    "serie_derrotas": 1
-   },
-   "fora": {
-    "nome": "Maritimo",
-    "posicao": 17,
-    "total": 18,
-    "pontos": 8,
-    "jogos": 13,
-    "forma": "DDDDD",
-    "serie_derrotas": 6
-   },
-   "criterios": [
-    {
-     "tipo": "serie_derrotas",
-     "equipa": "fora",
-     "derrotas": 6,
-     "favorito": "casa",
-     "texto": "Maritimo com 6 derrotas seguidas vs melhor classificado"
-    }
-   ],
-   "liga": "Liga Portugal Betclic",
-   "pais": "Portugal",
-   "liga_id": "por.1",
-   "cotas": {
-    "betclic_fr": {
-     "titulo": "Betclic (FR)",
-     "cotas": {
-      "1": 2.13,
-      "2": 3.28,
-      "X": 3.27
-     },
-     "atualizado": "2026-12-20T17:22:57Z"
-    }
-   }
-  },
-  {
-   "id": "401878907",
-   "data": "2026-12-20T18:15Z",
-   "casa": {
-    "nome": "KVC Westerlo",
-    "posicao": 15,
-    "total": 18,
-    "pontos": 14,
-    "jogos": 14,
-    "forma": "DDDDD",
-    "serie_derrotas": 5
-   },
-   "fora": {
-    "nome": "KAA Gent",
-    "posicao": 4,
-    "total": 18,
-    "pontos": 29,
-    "jogos": 14,
-    "forma": "EDDVD",
-    "serie_derrotas": 0
-   },
-   "criterios": [
-    {
-     "tipo": "serie_derrotas",
-     "equipa": "casa",
-     "derrotas": 5,
-     "favorito": "fora",
-     "texto": "KVC Westerlo com 5 derrotas seguidas vs melhor classificado"
-    }
-   ],
-   "liga": "Pro League",
-   "pais": "Bélgica",
-   "liga_id": "bel.1",
-   "cotas": {
-    "betclic_fr": {
-     "titulo": "Betclic (FR)",
-     "cotas": {
-      "2": 2.2,
-      "1": 2.82,
-      "X": 3.45
-     },
-     "atualizado": "2026-12-20T17:24:29Z"
-    }
-   }
-  },
-  {
    "id": "401885358",
    "data": "2026-12-22T20:45Z",
    "casa": {
@@ -431,7 +341,8 @@
      },
      "atualizado": "2026-12-20T17:22:57Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401878497",
@@ -580,47 +491,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 1.71,
+      "2": 1.7,
       "1": 4.0,
-      "X": 3.8
+      "X": 3.83
      },
-     "atualizado": "2026-12-20T17:21:39Z"
+     "atualizado": "2026-12-20T21:31:30Z"
     }
    }
-  },
-  {
-   "id": "401878902",
-   "data": "2026-12-26T17:15Z",
-   "casa": {
-    "nome": "OH Leuven",
-    "posicao": 12,
-    "total": 18,
-    "pontos": 16,
-    "jogos": 15,
-    "forma": "DVEDV",
-    "serie_derrotas": 1
-   },
-   "fora": {
-    "nome": "KVC Westerlo",
-    "posicao": 15,
-    "total": 18,
-    "pontos": 14,
-    "jogos": 14,
-    "forma": "DDDDD",
-    "serie_derrotas": 5
-   },
-   "criterios": [
-    {
-     "tipo": "serie_derrotas",
-     "equipa": "fora",
-     "derrotas": 5,
-     "favorito": "casa",
-     "texto": "KVC Westerlo com 5 derrotas seguidas vs melhor classificado"
-    }
-   ],
-   "liga": "Pro League",
-   "pais": "Bélgica",
-   "liga_id": "bel.1"
   },
   {
    "id": "401878298",
@@ -728,6 +605,50 @@
       "X": 3.1
      },
      "atualizado": "2026-12-20T17:23:54Z"
+    }
+   },
+   "cotas_antigas": true
+  },
+  {
+   "id": "401878735",
+   "data": "2026-12-27T19:00Z",
+   "casa": {
+    "nome": "Crystal Palace",
+    "posicao": 18,
+    "total": 20,
+    "pontos": 12,
+    "jogos": 16,
+    "forma": "EVEDD",
+    "serie_derrotas": 0
+   },
+   "fora": {
+    "nome": "Arsenal",
+    "posicao": 1,
+    "total": 20,
+    "pontos": 37,
+    "jogos": 16,
+    "forma": "VVEEE",
+    "serie_derrotas": 0
+   },
+   "criterios": [
+    {
+     "tipo": "top_vs_bottom",
+     "favorito": "fora",
+     "texto": "3 primeiros vs 3 últimos"
+    }
+   ],
+   "liga": "Premier League",
+   "pais": "Inglaterra",
+   "liga_id": "eng.1",
+   "cotas": {
+    "betclic_fr": {
+     "titulo": "Betclic (FR)",
+     "cotas": {
+      "2": 1.41,
+      "1": 5.9,
+      "X": 4.5
+     },
+     "atualizado": "2026-12-20T21:31:30Z"
     }
    }
   }

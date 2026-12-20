@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T04:58:19+00:00",
+ "gerado_em": "2026-12-20T12:13:36+00:00",
  "cotas_atualizadas": true,
  "parametros": {
   "top_n": 3,
@@ -103,7 +103,7 @@
    "pais": "Itália",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 5,
+   "jogos_agendados": 4,
    "selecionados": 0,
    "com_resultados": 20,
    "resultados_em_falta": 0
@@ -113,7 +113,7 @@
    "pais": "Itália",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 3,
+   "jogos_agendados": 4,
    "selecionados": 1,
    "com_resultados": 20,
    "resultados_em_falta": 0
@@ -143,7 +143,7 @@
    "pais": "Países Baixos",
    "ok": true,
    "equipas": 18,
-   "jogos_agendados": 5,
+   "jogos_agendados": 4,
    "selecionados": 0,
    "com_resultados": 18,
    "resultados_em_falta": 0
@@ -173,7 +173,7 @@
    "pais": "Turquia",
    "ok": true,
    "equipas": 18,
-   "jogos_agendados": 4,
+   "jogos_agendados": 3,
    "selecionados": 1,
    "com_resultados": 18,
    "resultados_em_falta": 0
@@ -301,38 +301,6 @@
  ],
  "jogos": [
   {
-   "id": "401878308",
-   "data": "2026-12-20T12:00Z",
-   "casa": {
-    "nome": "Aberdeen",
-    "posicao": 10,
-    "total": 12,
-    "pontos": 18,
-    "jogos": 18,
-    "forma": "EDDVD",
-    "serie_derrotas": 0
-   },
-   "fora": {
-    "nome": "Celtic",
-    "posicao": 2,
-    "total": 12,
-    "pontos": 40,
-    "jogos": 17,
-    "forma": "VVDVV",
-    "serie_derrotas": 0
-   },
-   "criterios": [
-    {
-     "tipo": "top_vs_bottom",
-     "favorito": "fora",
-     "texto": "3 primeiros vs 3 últimos"
-    }
-   ],
-   "liga": "Premiership",
-   "pais": "Escócia",
-   "liga_id": "sco.1"
-  },
-  {
    "id": "401882759",
    "data": "2026-12-20T13:00Z",
    "casa": {
@@ -375,7 +343,8 @@
      },
      "atualizado": "2026-12-20T04:58:51Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401888214",
@@ -420,7 +389,8 @@
      },
      "atualizado": "2026-12-20T04:58:33Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401899480",
@@ -463,7 +433,8 @@
      },
      "atualizado": "2026-12-20T04:58:11Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401884694",
@@ -508,7 +479,8 @@
      },
      "atualizado": "2026-12-20T04:58:39Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401879204",
@@ -551,7 +523,8 @@
      },
      "atualizado": "2026-12-20T04:57:05Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401885365",
@@ -596,7 +569,8 @@
      },
      "atualizado": "2026-12-20T04:58:56Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401878907",
@@ -635,11 +609,11 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 2.15,
-      "1": 2.77,
-      "X": 3.4
+      "2": 2.1,
+      "1": 2.97,
+      "X": 3.47
      },
-     "atualizado": "2026-12-20T04:59:43Z"
+     "atualizado": "2026-12-20T12:14:02Z"
     }
    }
   },
@@ -684,7 +658,8 @@
      },
      "atualizado": "2026-12-20T04:58:56Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401878497",
@@ -855,6 +830,38 @@
     {
      "tipo": "top_vs_bottom",
      "favorito": "fora",
+     "texto": "3 primeiros vs 3 últimos"
+    }
+   ],
+   "liga": "Premiership",
+   "pais": "Escócia",
+   "liga_id": "sco.1"
+  },
+  {
+   "id": "401878299",
+   "data": "2026-12-27T12:00Z",
+   "casa": {
+    "nome": "Heart of Midlothian",
+    "posicao": 3,
+    "total": 12,
+    "pontos": 35,
+    "jogos": 17,
+    "forma": "VVVVV",
+    "serie_derrotas": 0
+   },
+   "fora": {
+    "nome": "Hibernian",
+    "posicao": 11,
+    "total": 12,
+    "pontos": 18,
+    "jogos": 18,
+    "forma": "EDVDV",
+    "serie_derrotas": 0
+   },
+   "criterios": [
+    {
+     "tipo": "top_vs_bottom",
+     "favorito": "casa",
      "texto": "3 primeiros vs 3 últimos"
     }
    ],

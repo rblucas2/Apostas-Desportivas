@@ -1,6 +1,91 @@
 {
- "atualizado_em": "2026-12-22T13:59:07+00:00",
+ "atualizado_em": "2026-12-22T23:05:36+00:00",
  "jogos": [
+  {
+   "id": "401879676",
+   "selecionado_em": "2026-12-22T23:05:36+00:00",
+   "estado": "pendente",
+   "data": "2026-12-29T19:45Z",
+   "liga": "Championship",
+   "pais": "Inglaterra",
+   "liga_id": "eng.2",
+   "casa": {
+    "nome": "Bristol City",
+    "posicao": 22,
+    "total": 24
+   },
+   "fora": {
+    "nome": "Stoke City",
+    "posicao": 4,
+    "total": 24
+   },
+   "criterios": [
+    "serie_derrotas"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
+   "cotas": {
+    "1": 2.32,
+    "2": 2.62,
+    "X": 3.07
+   },
+   "cota": 2.62
+  },
+  {
+   "id": "401879667",
+   "selecionado_em": "2026-12-22T23:05:36+00:00",
+   "estado": "pendente",
+   "data": "2026-12-29T19:45Z",
+   "liga": "Championship",
+   "pais": "Inglaterra",
+   "liga_id": "eng.2",
+   "casa": {
+    "nome": "West Bromwich Albion",
+    "posicao": 3,
+    "total": 24
+   },
+   "fora": {
+    "nome": "Preston North End",
+    "posicao": 24,
+    "total": 24
+   },
+   "criterios": [
+    "top_vs_bottom"
+   ],
+   "favorito": "casa",
+   "aposta": "1",
+   "cotas": {
+    "2": 6.1,
+    "1": 1.37,
+    "X": 4.05
+   },
+   "cota": 1.37
+  },
+  {
+   "id": "401880034",
+   "selecionado_em": "2026-12-22T23:05:36+00:00",
+   "estado": "pendente",
+   "data": "2026-12-29T19:45Z",
+   "liga": "League One",
+   "pais": "Inglaterra",
+   "liga_id": "eng.3",
+   "casa": {
+    "nome": "Bromley",
+    "posicao": 22,
+    "total": 24
+   },
+   "fora": {
+    "nome": "Oxford United",
+    "posicao": 2,
+    "total": 24
+   },
+   "criterios": [
+    "top_vs_bottom"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
+   "cota": null
+  },
   {
    "id": "401878735",
    "selecionado_em": "2026-12-20T21:35:55+00:00",
@@ -160,11 +245,11 @@
    "favorito": "casa",
    "aposta": "1",
    "cotas": {
-    "2": 3.95,
-    "1": 1.67,
-    "X": 3.5
+    "2": 4.45,
+    "1": 1.55,
+    "X": 3.68
    },
-   "cota": 1.67
+   "cota": 1.55
   },
   {
    "id": "401880046",
@@ -224,7 +309,7 @@
   {
    "id": "401885358",
    "selecionado_em": "2026-12-16T08:32:58+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-12-22T20:45Z",
    "liga": "Liga Portugal Betclic",
    "pais": "Portugal",
@@ -249,7 +334,13 @@
     "1": 1.18,
     "X": 6.75
    },
-   "cota": 1.18
+   "cota": 1.18,
+   "golos_casa": 3,
+   "golos_fora": 1,
+   "resultado": "1",
+   "acertou": true,
+   "resolvido_em": "2026-12-22T23:05:36+00:00",
+   "lucro": 0.18
   },
   {
    "id": "401878907",

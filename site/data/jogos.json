@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T23:05:36+00:00",
+ "gerado_em": "2026-12-23T05:59:24+00:00",
  "cotas_atualizadas": true,
  "parametros": {
   "top_n": 3,
@@ -375,7 +375,8 @@
      },
      "atualizado": "2026-12-22T23:05:38Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401880046",
@@ -652,7 +653,8 @@
      },
      "atualizado": "2026-12-22T23:05:38Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401879667",
@@ -695,7 +697,8 @@
      },
      "atualizado": "2026-12-22T23:05:38Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401880034",

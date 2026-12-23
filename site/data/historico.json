@@ -1,6 +1,36 @@
 {
- "atualizado_em": "2026-12-23T13:47:06+00:00",
+ "atualizado_em": "2026-12-23T22:55:16+00:00",
  "jogos": [
+  {
+   "id": "401879189",
+   "selecionado_em": "2026-12-23T22:55:16+00:00",
+   "estado": "pendente",
+   "data": "2026-12-30T20:15Z",
+   "liga": "Premier League",
+   "pais": "Inglaterra",
+   "liga_id": "eng.1",
+   "casa": {
+    "nome": "Ipswich Town",
+    "posicao": 19,
+    "total": 20
+   },
+   "fora": {
+    "nome": "Chelsea",
+    "posicao": 10,
+    "total": 20
+   },
+   "criterios": [
+    "serie_derrotas"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
+   "cotas": {
+    "2": 1.6,
+    "1": 4.4,
+    "X": 4.05
+   },
+   "cota": 1.6
+  },
   {
    "id": "401879676",
    "selecionado_em": "2026-12-22T23:05:36+00:00",
@@ -110,11 +140,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "2": 1.41,
-    "1": 5.9,
-    "X": 4.5
+    "2": 1.38,
+    "1": 6.25,
+    "X": 4.65
    },
-   "cota": 1.41
+   "cota": 1.38
   },
   {
    "id": "401899476",
@@ -300,11 +330,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "2": 1.7,
-    "1": 4.0,
-    "X": 3.83
+    "2": 1.59,
+    "1": 4.5,
+    "X": 4.05
    },
-   "cota": 1.7
+   "cota": 1.59
   },
   {
    "id": "401885358",

@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T13:45:10+00:00",
+ "gerado_em": "2026-12-25T22:53:48+00:00",
  "cotas_atualizadas": true,
  "parametros": {
   "top_n": 3,
@@ -23,7 +23,7 @@
    "pais": "Inglaterra",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 20,
+   "jogos_agendados": 21,
    "selecionados": 3,
    "com_resultados": 20,
    "resultados_em_falta": 0
@@ -33,8 +33,8 @@
    "pais": "Inglaterra",
    "ok": true,
    "equipas": 24,
-   "jogos_agendados": 25,
-   "selecionados": 3,
+   "jogos_agendados": 36,
+   "selecionados": 5,
    "com_resultados": 24,
    "resultados_em_falta": 0
   },
@@ -43,7 +43,7 @@
    "pais": "Inglaterra",
    "ok": true,
    "equipas": 24,
-   "jogos_agendados": 24,
+   "jogos_agendados": 33,
    "selecionados": 2,
    "com_resultados": 24,
    "resultados_em_falta": 0
@@ -53,7 +53,7 @@
    "pais": "Inglaterra",
    "ok": true,
    "equipas": 24,
-   "jogos_agendados": 24,
+   "jogos_agendados": 34,
    "selecionados": 0,
    "com_resultados": 24,
    "resultados_em_falta": 0
@@ -373,10 +373,9 @@
       "1": 1.57,
       "X": 3.78
      },
-     "atualizado": "2026-12-25T06:00:33Z"
+     "atualizado": "2026-12-25T22:52:28Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401880046",
@@ -447,14 +446,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 1.59,
-      "1": 4.65,
-      "X": 4.25
+      "2": 1.58,
+      "1": 4.8,
+      "X": 4.15
      },
-     "atualizado": "2026-12-25T06:00:45Z"
+     "atualizado": "2026-12-25T22:53:57Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401878298",
@@ -601,14 +599,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 1.35,
-      "1": 6.6,
-      "X": 4.75
+      "2": 1.36,
+      "1": 6.9,
+      "X": 4.95
      },
-     "atualizado": "2026-12-25T06:00:45Z"
+     "atualizado": "2026-12-25T22:53:57Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401879676",
@@ -651,10 +648,9 @@
       "2": 2.62,
       "X": 3.07
      },
-     "atualizado": "2026-12-25T06:00:33Z"
+     "atualizado": "2026-12-25T22:52:28Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401879667",
@@ -695,10 +691,9 @@
       "1": 1.37,
       "X": 4.05
      },
-     "atualizado": "2026-12-25T06:00:33Z"
+     "atualizado": "2026-12-25T22:52:28Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401880034",
@@ -769,14 +764,101 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 1.62,
-      "1": 4.3,
-      "X": 4.0
+      "2": 1.6,
+      "1": 4.4,
+      "X": 4.05
      },
-     "atualizado": "2026-12-25T06:00:45Z"
+     "atualizado": "2026-12-25T22:53:57Z"
     }
+   }
+  },
+  {
+   "id": "401879664",
+   "data": "2027-01-01T15:00Z",
+   "casa": {
+    "nome": "Bristol City",
+    "posicao": 22,
+    "total": 24,
+    "pontos": 19,
+    "jogos": 22,
+    "forma": "DDDDD",
+    "serie_derrotas": 5
    },
-   "cotas_antigas": true
+   "fora": {
+    "nome": "West Ham United",
+    "posicao": 8,
+    "total": 24,
+    "pontos": 34,
+    "jogos": 22,
+    "forma": "VVDEV",
+    "serie_derrotas": 0
+   },
+   "criterios": [
+    {
+     "tipo": "serie_derrotas",
+     "equipa": "casa",
+     "derrotas": 5,
+     "favorito": "fora",
+     "texto": "Bristol City com 5 derrotas seguidas vs melhor classificado"
+    }
+   ],
+   "liga": "Championship",
+   "pais": "Inglaterra",
+   "liga_id": "eng.2",
+   "cotas": {
+    "betclic_fr": {
+     "titulo": "Betclic (FR)",
+     "cotas": {
+      "1": 3.73,
+      "2": 1.7,
+      "X": 3.53
+     },
+     "atualizado": "2026-12-25T22:52:28Z"
+    }
+   }
+  },
+  {
+   "id": "401879661",
+   "data": "2027-01-01T15:00Z",
+   "casa": {
+    "nome": "Middlesbrough",
+    "posicao": 1,
+    "total": 24,
+    "pontos": 45,
+    "jogos": 22,
+    "forma": "VVVED",
+    "serie_derrotas": 0
+   },
+   "fora": {
+    "nome": "Preston North End",
+    "posicao": 24,
+    "total": 24,
+    "pontos": 15,
+    "jogos": 22,
+    "forma": "EDDEE",
+    "serie_derrotas": 0
+   },
+   "criterios": [
+    {
+     "tipo": "top_vs_bottom",
+     "favorito": "casa",
+     "texto": "3 primeiros vs 3 últimos"
+    }
+   ],
+   "liga": "Championship",
+   "pais": "Inglaterra",
+   "liga_id": "eng.2",
+   "cotas": {
+    "betclic_fr": {
+     "titulo": "Betclic (FR)",
+     "cotas": {
+      "1": 1.15,
+      "2": 10.0,
+      "X": 5.75
+     },
+     "atualizado": "2026-12-25T22:52:28Z"
+    }
+   }
   }
  ]
 }

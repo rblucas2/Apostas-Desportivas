@@ -1,6 +1,66 @@
 {
- "atualizado_em": "2026-12-25T13:45:10+00:00",
+ "atualizado_em": "2026-12-25T22:53:48+00:00",
  "jogos": [
+  {
+   "id": "401879664",
+   "selecionado_em": "2026-12-25T22:53:48+00:00",
+   "estado": "pendente",
+   "data": "2027-01-01T15:00Z",
+   "liga": "Championship",
+   "pais": "Inglaterra",
+   "liga_id": "eng.2",
+   "casa": {
+    "nome": "Bristol City",
+    "posicao": 22,
+    "total": 24
+   },
+   "fora": {
+    "nome": "West Ham United",
+    "posicao": 8,
+    "total": 24
+   },
+   "criterios": [
+    "serie_derrotas"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
+   "cotas": {
+    "1": 3.73,
+    "2": 1.7,
+    "X": 3.53
+   },
+   "cota": 1.7
+  },
+  {
+   "id": "401879661",
+   "selecionado_em": "2026-12-25T22:53:48+00:00",
+   "estado": "pendente",
+   "data": "2027-01-01T15:00Z",
+   "liga": "Championship",
+   "pais": "Inglaterra",
+   "liga_id": "eng.2",
+   "casa": {
+    "nome": "Middlesbrough",
+    "posicao": 1,
+    "total": 24
+   },
+   "fora": {
+    "nome": "Preston North End",
+    "posicao": 24,
+    "total": 24
+   },
+   "criterios": [
+    "top_vs_bottom"
+   ],
+   "favorito": "casa",
+   "aposta": "1",
+   "cotas": {
+    "1": 1.15,
+    "2": 10.0,
+    "X": 5.75
+   },
+   "cota": 1.15
+  },
   {
    "id": "401879189",
    "selecionado_em": "2026-12-23T22:55:16+00:00",
@@ -25,11 +85,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "2": 1.62,
-    "1": 4.3,
-    "X": 4.0
+    "2": 1.6,
+    "1": 4.4,
+    "X": 4.05
    },
-   "cota": 1.62
+   "cota": 1.6
   },
   {
    "id": "401879676",
@@ -140,11 +200,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "2": 1.35,
-    "1": 6.6,
-    "X": 4.75
+    "2": 1.36,
+    "1": 6.9,
+    "X": 4.95
    },
-   "cota": 1.35
+   "cota": 1.36
   },
   {
    "id": "401899476",
@@ -330,11 +390,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "2": 1.59,
-    "1": 4.65,
-    "X": 4.25
+    "2": 1.58,
+    "1": 4.8,
+    "X": 4.15
    },
-   "cota": 1.59
+   "cota": 1.58
   },
   {
    "id": "401885358",

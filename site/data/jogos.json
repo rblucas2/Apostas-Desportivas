@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T22:53:23+00:00",
+ "gerado_em": "2026-12-25T05:58:32+00:00",
  "cotas_atualizadas": true,
  "parametros": {
   "top_n": 3,
@@ -369,14 +369,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 4.45,
-      "1": 1.55,
-      "X": 3.68
+      "2": 4.55,
+      "1": 1.57,
+      "X": 3.78
      },
-     "atualizado": "2026-12-22T23:05:38Z"
+     "atualizado": "2026-12-25T06:00:33Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401880046",
@@ -448,13 +447,12 @@
      "titulo": "Betclic (FR)",
      "cotas": {
       "2": 1.59,
-      "1": 4.5,
-      "X": 4.05
+      "1": 4.65,
+      "X": 4.25
      },
-     "atualizado": "2026-12-23T22:54:57Z"
+     "atualizado": "2026-12-25T06:00:45Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401878298",
@@ -601,14 +599,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 1.38,
-      "1": 6.25,
-      "X": 4.65
+      "2": 1.35,
+      "1": 6.6,
+      "X": 4.75
      },
-     "atualizado": "2026-12-23T22:54:57Z"
+     "atualizado": "2026-12-25T06:00:45Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401879676",
@@ -651,10 +648,9 @@
       "2": 2.62,
       "X": 3.07
      },
-     "atualizado": "2026-12-22T23:05:38Z"
+     "atualizado": "2026-12-25T06:00:33Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401879667",
@@ -695,10 +691,9 @@
       "1": 1.37,
       "X": 4.05
      },
-     "atualizado": "2026-12-22T23:05:38Z"
+     "atualizado": "2026-12-25T06:00:33Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401880034",
@@ -769,14 +764,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 1.6,
-      "1": 4.4,
-      "X": 4.05
+      "2": 1.62,
+      "1": 4.3,
+      "X": 4.0
      },
-     "atualizado": "2026-12-23T22:54:57Z"
+     "atualizado": "2026-12-25T06:00:45Z"
     }
-   },
-   "cotas_antigas": true
+   }
   }
  ]
 }

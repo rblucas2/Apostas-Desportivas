@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T05:58:32+00:00",
+ "gerado_em": "2026-12-25T13:45:10+00:00",
  "cotas_atualizadas": true,
  "parametros": {
   "top_n": 3,
@@ -33,7 +33,7 @@
    "pais": "Inglaterra",
    "ok": true,
    "equipas": 24,
-   "jogos_agendados": 24,
+   "jogos_agendados": 25,
    "selecionados": 3,
    "com_resultados": 24,
    "resultados_em_falta": 0
@@ -375,7 +375,8 @@
      },
      "atualizado": "2026-12-25T06:00:33Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401880046",
@@ -452,7 +453,8 @@
      },
      "atualizado": "2026-12-25T06:00:45Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401878298",
@@ -605,7 +607,8 @@
      },
      "atualizado": "2026-12-25T06:00:45Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401879676",
@@ -650,7 +653,8 @@
      },
      "atualizado": "2026-12-25T06:00:33Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401879667",
@@ -693,7 +697,8 @@
      },
      "atualizado": "2026-12-25T06:00:33Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401880034",
@@ -770,7 +775,8 @@
      },
      "atualizado": "2026-12-25T06:00:45Z"
     }
-   }
+   },
+   "cotas_antigas": true
   }
  ]
 }

@@ -1,6 +1,31 @@
 {
- "atualizado_em": "2026-12-26T05:51:44+00:00",
+ "atualizado_em": "2026-12-26T13:00:18+00:00",
  "jogos": [
+  {
+   "id": "401878728",
+   "selecionado_em": "2026-12-26T13:00:18+00:00",
+   "estado": "pendente",
+   "data": "2027-01-02T12:30Z",
+   "liga": "Premier League",
+   "pais": "Inglaterra",
+   "liga_id": "eng.1",
+   "casa": {
+    "nome": "Brighton & Hove Albion",
+    "posicao": 3,
+    "total": 20
+   },
+   "fora": {
+    "nome": "Manchester United",
+    "posicao": 20,
+    "total": 20
+   },
+   "criterios": [
+    "top_vs_bottom"
+   ],
+   "favorito": "casa",
+   "aposta": "1",
+   "cota": null
+  },
   {
    "id": "401879664",
    "selecionado_em": "2026-12-25T22:53:48+00:00",
@@ -200,11 +225,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "2": 1.36,
-    "1": 6.9,
-    "X": 4.95
+    "2": 1.34,
+    "1": 7.25,
+    "X": 5.0
    },
-   "cota": 1.36
+   "cota": 1.34
   },
   {
    "id": "401899476",
@@ -335,11 +360,11 @@
    "favorito": "casa",
    "aposta": "1",
    "cotas": {
-    "2": 4.55,
-    "1": 1.57,
-    "X": 3.78
+    "2": 4.7,
+    "1": 1.58,
+    "X": 3.9
    },
-   "cota": 1.57
+   "cota": 1.58
   },
   {
    "id": "401880046",
@@ -390,11 +415,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "2": 1.58,
-    "1": 4.8,
-    "X": 4.15
+    "2": 1.67,
+    "1": 4.45,
+    "X": 4.2
    },
-   "cota": 1.58
+   "cota": 1.67
   },
   {
    "id": "401885358",

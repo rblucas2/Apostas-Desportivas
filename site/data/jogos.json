@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T05:51:44+00:00",
+ "gerado_em": "2026-12-26T13:00:18+00:00",
  "cotas_atualizadas": true,
  "parametros": {
   "top_n": 3,
@@ -24,7 +24,7 @@
    "ok": true,
    "equipas": 20,
    "jogos_agendados": 21,
-   "selecionados": 3,
+   "selecionados": 4,
    "com_resultados": 20,
    "resultados_em_falta": 0
   },
@@ -33,7 +33,7 @@
    "pais": "Inglaterra",
    "ok": true,
    "equipas": 24,
-   "jogos_agendados": 36,
+   "jogos_agendados": 34,
    "selecionados": 5,
    "com_resultados": 24,
    "resultados_em_falta": 0
@@ -63,7 +63,7 @@
    "pais": "Espanha",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 0,
+   "jogos_agendados": 1,
    "selecionados": 0,
    "com_resultados": 20,
    "resultados_em_falta": 0
@@ -73,7 +73,7 @@
    "pais": "Espanha",
    "ok": true,
    "equipas": 22,
-   "jogos_agendados": 0,
+   "jogos_agendados": 1,
    "selecionados": 0,
    "com_resultados": 22,
    "resultados_em_falta": 0
@@ -103,7 +103,7 @@
    "pais": "Itália",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 0,
+   "jogos_agendados": 1,
    "selecionados": 0,
    "com_resultados": 20,
    "resultados_em_falta": 0
@@ -163,7 +163,7 @@
    "pais": "Bélgica",
    "ok": true,
    "equipas": 18,
-   "jogos_agendados": 9,
+   "jogos_agendados": 8,
    "selecionados": 0,
    "com_resultados": 18,
    "resultados_em_falta": 0
@@ -183,7 +183,7 @@
    "pais": "Escócia",
    "ok": true,
    "equipas": 12,
-   "jogos_agendados": 12,
+   "jogos_agendados": 13,
    "selecionados": 2,
    "com_resultados": 12,
    "resultados_em_falta": 0
@@ -369,14 +369,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 4.55,
-      "1": 1.57,
-      "X": 3.78
+      "2": 4.7,
+      "1": 1.58,
+      "X": 3.9
      },
-     "atualizado": "2026-12-25T22:52:28Z"
+     "atualizado": "2026-12-26T13:02:39Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401880046",
@@ -447,14 +446,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 1.58,
-      "1": 4.8,
-      "X": 4.15
+      "2": 1.67,
+      "1": 4.45,
+      "X": 4.2
      },
-     "atualizado": "2026-12-25T22:53:57Z"
+     "atualizado": "2026-12-26T13:01:23Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401878298",
@@ -563,7 +561,8 @@
      },
      "atualizado": "2026-12-26T05:52:07Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401878735",
@@ -600,14 +599,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 1.36,
-      "1": 6.9,
-      "X": 4.95
+      "2": 1.34,
+      "1": 7.25,
+      "X": 5.0
      },
-     "atualizado": "2026-12-25T22:53:57Z"
+     "atualizado": "2026-12-26T13:01:23Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401879676",
@@ -650,10 +648,9 @@
       "2": 2.62,
       "X": 3.07
      },
-     "atualizado": "2026-12-25T22:52:28Z"
+     "atualizado": "2026-12-26T13:02:39Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401879667",
@@ -694,10 +691,9 @@
       "1": 1.37,
       "X": 4.05
      },
-     "atualizado": "2026-12-25T22:52:28Z"
+     "atualizado": "2026-12-26T13:02:39Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401880034",
@@ -772,10 +768,9 @@
       "1": 4.4,
       "X": 4.05
      },
-     "atualizado": "2026-12-25T22:53:57Z"
+     "atualizado": "2026-12-26T13:01:23Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401879664",
@@ -818,10 +813,9 @@
       "2": 1.7,
       "X": 3.53
      },
-     "atualizado": "2026-12-25T22:52:28Z"
+     "atualizado": "2026-12-26T13:02:39Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401879661",
@@ -862,10 +856,41 @@
       "2": 10.0,
       "X": 5.75
      },
-     "atualizado": "2026-12-25T22:52:28Z"
+     "atualizado": "2026-12-26T13:02:39Z"
     }
+   }
+  },
+  {
+   "id": "401878728",
+   "data": "2027-01-02T12:30Z",
+   "casa": {
+    "nome": "Brighton & Hove Albion",
+    "posicao": 3,
+    "total": 20,
+    "pontos": 30,
+    "jogos": 16,
+    "forma": "VVEED",
+    "serie_derrotas": 0
    },
-   "cotas_antigas": true
+   "fora": {
+    "nome": "Manchester United",
+    "posicao": 20,
+    "total": 20,
+    "pontos": 11,
+    "jogos": 16,
+    "forma": "DDVDD",
+    "serie_derrotas": 2
+   },
+   "criterios": [
+    {
+     "tipo": "top_vs_bottom",
+     "favorito": "casa",
+     "texto": "3 primeiros vs 3 últimos"
+    }
+   ],
+   "liga": "Premier League",
+   "pais": "Inglaterra",
+   "liga_id": "eng.1"
   }
  ]
 }

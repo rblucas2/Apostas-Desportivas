@@ -1,6 +1,81 @@
 {
- "atualizado_em": "2026-12-26T13:00:18+00:00",
+ "atualizado_em": "2026-12-26T21:48:52+00:00",
  "jogos": [
+  {
+   "id": "401878496",
+   "selecionado_em": "2026-12-26T21:48:52+00:00",
+   "estado": "pendente",
+   "data": "2027-01-02T15:00Z",
+   "liga": "Championship",
+   "pais": "Escócia",
+   "liga_id": "sco.2",
+   "casa": {
+    "nome": "Greenock Morton",
+    "posicao": 9,
+    "total": 10
+   },
+   "fora": {
+    "nome": "Livingston",
+    "posicao": 3,
+    "total": 10
+   },
+   "criterios": [
+    "top_vs_bottom"
+   ],
+   "favorito": "fora",
+   "aposta": "2",
+   "cota": null
+  },
+  {
+   "id": "401878288",
+   "selecionado_em": "2026-12-26T21:48:52+00:00",
+   "estado": "pendente",
+   "data": "2027-01-02T15:00Z",
+   "liga": "Premiership",
+   "pais": "Escócia",
+   "liga_id": "sco.1",
+   "casa": {
+    "nome": "Heart of Midlothian",
+    "posicao": 3,
+    "total": 12
+   },
+   "fora": {
+    "nome": "Kilmarnock",
+    "posicao": 12,
+    "total": 12
+   },
+   "criterios": [
+    "top_vs_bottom"
+   ],
+   "favorito": "casa",
+   "aposta": "1",
+   "cota": null
+  },
+  {
+   "id": "401879185",
+   "selecionado_em": "2026-12-26T21:48:52+00:00",
+   "estado": "pendente",
+   "data": "2027-01-02T15:00Z",
+   "liga": "Premier League",
+   "pais": "Inglaterra",
+   "liga_id": "eng.1",
+   "casa": {
+    "nome": "Arsenal",
+    "posicao": 1,
+    "total": 20
+   },
+   "fora": {
+    "nome": "Ipswich Town",
+    "posicao": 18,
+    "total": 20
+   },
+   "criterios": [
+    "top_vs_bottom"
+   ],
+   "favorito": "casa",
+   "aposta": "1",
+   "cota": null
+  },
   {
    "id": "401878728",
    "selecionado_em": "2026-12-26T13:00:18+00:00",
@@ -11,7 +86,7 @@
    "liga_id": "eng.1",
    "casa": {
     "nome": "Brighton & Hove Albion",
-    "posicao": 3,
+    "posicao": 2,
     "total": 20
    },
    "fora": {
@@ -25,36 +100,6 @@
    "favorito": "casa",
    "aposta": "1",
    "cota": null
-  },
-  {
-   "id": "401879664",
-   "selecionado_em": "2026-12-25T22:53:48+00:00",
-   "estado": "pendente",
-   "data": "2027-01-01T15:00Z",
-   "liga": "Championship",
-   "pais": "Inglaterra",
-   "liga_id": "eng.2",
-   "casa": {
-    "nome": "Bristol City",
-    "posicao": 22,
-    "total": 24
-   },
-   "fora": {
-    "nome": "West Ham United",
-    "posicao": 8,
-    "total": 24
-   },
-   "criterios": [
-    "serie_derrotas"
-   ],
-   "favorito": "fora",
-   "aposta": "2",
-   "cotas": {
-    "1": 3.73,
-    "2": 1.7,
-    "X": 3.53
-   },
-   "cota": 1.7
   },
   {
    "id": "401879661",
@@ -87,64 +132,29 @@
    "cota": 1.15
   },
   {
-   "id": "401879189",
-   "selecionado_em": "2026-12-23T22:55:16+00:00",
+   "id": "401880675",
+   "selecionado_em": "2026-12-26T21:48:52+00:00",
    "estado": "pendente",
-   "data": "2026-12-30T20:15Z",
-   "liga": "Premier League",
+   "data": "2027-01-01T15:00Z",
+   "liga": "League Two",
    "pais": "Inglaterra",
-   "liga_id": "eng.1",
+   "liga_id": "eng.4",
    "casa": {
-    "nome": "Ipswich Town",
-    "posicao": 19,
-    "total": 20
-   },
-   "fora": {
-    "nome": "Chelsea",
-    "posicao": 10,
-    "total": 20
-   },
-   "criterios": [
-    "serie_derrotas"
-   ],
-   "favorito": "fora",
-   "aposta": "2",
-   "cotas": {
-    "2": 1.6,
-    "1": 4.4,
-    "X": 4.05
-   },
-   "cota": 1.6
-  },
-  {
-   "id": "401879676",
-   "selecionado_em": "2026-12-22T23:05:36+00:00",
-   "estado": "pendente",
-   "data": "2026-12-29T19:45Z",
-   "liga": "Championship",
-   "pais": "Inglaterra",
-   "liga_id": "eng.2",
-   "casa": {
-    "nome": "Bristol City",
-    "posicao": 22,
+    "nome": "Colchester United",
+    "posicao": 20,
     "total": 24
    },
    "fora": {
-    "nome": "Stoke City",
-    "posicao": 4,
+    "nome": "Rotherham United",
+    "posicao": 24,
     "total": 24
    },
    "criterios": [
     "serie_derrotas"
    ],
-   "favorito": "fora",
-   "aposta": "2",
-   "cotas": {
-    "1": 2.32,
-    "2": 2.62,
-    "X": 3.07
-   },
-   "cota": 2.62
+   "favorito": "casa",
+   "aposta": "1",
+   "cota": null
   },
   {
    "id": "401879667",
@@ -186,12 +196,12 @@
    "liga_id": "eng.3",
    "casa": {
     "nome": "Bromley",
-    "posicao": 22,
+    "posicao": 24,
     "total": 24
    },
    "fora": {
     "nome": "Oxford United",
-    "posicao": 2,
+    "posicao": 3,
     "total": 24
    },
    "criterios": [
@@ -199,6 +209,31 @@
    ],
    "favorito": "fora",
    "aposta": "2",
+   "cota": null
+  },
+  {
+   "id": "401880688",
+   "selecionado_em": "2026-12-26T21:48:52+00:00",
+   "estado": "pendente",
+   "data": "2026-12-29T19:45Z",
+   "liga": "League Two",
+   "pais": "Inglaterra",
+   "liga_id": "eng.4",
+   "casa": {
+    "nome": "Accrington Stanley",
+    "posicao": 15,
+    "total": 24
+   },
+   "fora": {
+    "nome": "Rotherham United",
+    "posicao": 24,
+    "total": 24
+   },
+   "criterios": [
+    "serie_derrotas"
+   ],
+   "favorito": "casa",
+   "aposta": "1",
    "cota": null
   },
   {
@@ -211,7 +246,7 @@
    "liga_id": "eng.1",
    "casa": {
     "nome": "Crystal Palace",
-    "posicao": 18,
+    "posicao": 19,
     "total": 20
    },
    "fora": {
@@ -225,11 +260,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "2": 1.34,
-    "1": 7.25,
+    "2": 1.35,
+    "1": 7.0,
     "X": 5.0
    },
-   "cota": 1.34
+   "cota": 1.35
   },
   {
    "id": "401899476",
@@ -276,7 +311,7 @@
    },
    "fora": {
     "nome": "Hibernian",
-    "posicao": 10,
+    "posicao": 11,
     "total": 12
    },
    "criterios": [
@@ -289,7 +324,7 @@
   {
    "id": "401878298",
    "selecionado_em": "2026-12-19T21:16:48+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-12-26T17:45Z",
    "liga": "Premiership",
    "pais": "Escócia",
@@ -309,12 +344,18 @@
    ],
    "favorito": "fora",
    "aposta": "2",
-   "cota": null
+   "cota": null,
+   "golos_casa": 1,
+   "golos_fora": 4,
+   "resultado": "2",
+   "acertou": true,
+   "resolvido_em": "2026-12-26T21:48:52+00:00",
+   "lucro": null
   },
   {
    "id": "401878497",
    "selecionado_em": "2026-12-19T17:02:59+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-12-26T15:00Z",
    "liga": "Championship",
    "pais": "Escócia",
@@ -334,12 +375,18 @@
    ],
    "favorito": "casa",
    "aposta": "1",
-   "cota": null
+   "cota": null,
+   "golos_casa": 3,
+   "golos_fora": 1,
+   "resultado": "1",
+   "acertou": true,
+   "resolvido_em": "2026-12-26T21:48:52+00:00",
+   "lucro": null
   },
   {
    "id": "401880069",
    "selecionado_em": "2026-12-19T17:02:59+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-12-26T15:00Z",
    "liga": "Championship",
    "pais": "Inglaterra",
@@ -364,12 +411,18 @@
     "1": 1.58,
     "X": 3.9
    },
-   "cota": 1.58
+   "cota": 1.58,
+   "golos_casa": 1,
+   "golos_fora": 1,
+   "resultado": "X",
+   "acertou": false,
+   "resolvido_em": "2026-12-26T21:48:52+00:00",
+   "lucro": -1.0
   },
   {
    "id": "401880046",
    "selecionado_em": "2026-12-19T17:02:59+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-12-26T15:00Z",
    "liga": "League One",
    "pais": "Inglaterra",
@@ -389,12 +442,18 @@
    ],
    "favorito": "casa",
    "aposta": "1",
-   "cota": null
+   "cota": null,
+   "golos_casa": 1,
+   "golos_fora": 1,
+   "resultado": "X",
+   "acertou": false,
+   "resolvido_em": "2026-12-26T21:48:52+00:00",
+   "lucro": null
   },
   {
    "id": "401879196",
    "selecionado_em": "2026-12-20T17:22:22+00:00",
-   "estado": "pendente",
+   "estado": "terminado",
    "data": "2026-12-26T15:00Z",
    "liga": "Premier League",
    "pais": "Inglaterra",
@@ -419,7 +478,13 @@
     "1": 4.45,
     "X": 4.2
    },
-   "cota": 1.67
+   "cota": 1.67,
+   "golos_casa": 0,
+   "golos_fora": 0,
+   "resultado": "X",
+   "acertou": false,
+   "resolvido_em": "2026-12-26T21:48:52+00:00",
+   "lucro": -1.0
   },
   {
    "id": "401885358",

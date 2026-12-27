@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26T21:48:52+00:00",
+ "atualizado_em": "2026-12-27T05:43:31+00:00",
  "jogos": [
   {
    "id": "401878496",
@@ -86,7 +86,7 @@
    "liga_id": "eng.1",
    "casa": {
     "nome": "Brighton & Hove Albion",
-    "posicao": 2,
+    "posicao": 3,
     "total": 20
    },
    "fora": {
@@ -260,11 +260,11 @@
    "favorito": "fora",
    "aposta": "2",
    "cotas": {
-    "2": 1.35,
-    "1": 7.0,
-    "X": 5.0
+    "2": 1.36,
+    "1": 6.9,
+    "X": 4.9
    },
-   "cota": 1.35
+   "cota": 1.36
   },
   {
    "id": "401899476",

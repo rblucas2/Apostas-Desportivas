@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28T06:29:34+00:00",
+ "gerado_em": "2026-12-28T22:26:56+00:00",
  "cotas_atualizadas": true,
  "parametros": {
   "top_n": 3,
@@ -13,7 +13,7 @@
    "pais": "Portugal",
    "ok": true,
    "equipas": 18,
-   "jogos_agendados": 9,
+   "jogos_agendados": 7,
    "selecionados": 0,
    "com_resultados": 18,
    "resultados_em_falta": 0
@@ -63,7 +63,7 @@
    "pais": "Espanha",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 9,
+   "jogos_agendados": 10,
    "selecionados": 1,
    "com_resultados": 20,
    "resultados_em_falta": 0
@@ -73,7 +73,7 @@
    "pais": "Espanha",
    "ok": true,
    "equipas": 22,
-   "jogos_agendados": 9,
+   "jogos_agendados": 11,
    "selecionados": 0,
    "com_resultados": 22,
    "resultados_em_falta": 0
@@ -133,8 +133,8 @@
    "pais": "França",
    "ok": true,
    "equipas": 18,
-   "jogos_agendados": 6,
-   "selecionados": 0,
+   "jogos_agendados": 9,
+   "selecionados": 1,
    "com_resultados": 18,
    "resultados_em_falta": 0
   },
@@ -335,14 +335,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 6.1,
-      "1": 1.37,
-      "X": 4.05
+      "2": 6.6,
+      "1": 1.36,
+      "X": 4.3
      },
-     "atualizado": "2026-12-26T13:02:39Z"
+     "atualizado": "2026-12-28T22:26:01Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401880034",
@@ -489,14 +488,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "1": 1.15,
-      "2": 10.0,
-      "X": 5.75
+      "1": 1.17,
+      "2": 9.25,
+      "X": 5.6
      },
-     "atualizado": "2026-12-26T13:02:39Z"
+     "atualizado": "2026-12-28T22:26:01Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401880675",
@@ -729,6 +727,38 @@
     }
    },
    "cotas_antigas": true
+  },
+  {
+   "id": "401876657",
+   "data": "2027-01-04T19:45Z",
+   "casa": {
+    "nome": "Stade de Reims",
+    "posicao": 3,
+    "total": 18,
+    "pontos": 27,
+    "jogos": 15,
+    "forma": "VVDDV",
+    "serie_derrotas": 0
+   },
+   "fora": {
+    "nome": "Stade Laval",
+    "posicao": 16,
+    "total": 18,
+    "pontos": 13,
+    "jogos": 15,
+    "forma": "DEVDV",
+    "serie_derrotas": 1
+   },
+   "criterios": [
+    {
+     "tipo": "top_vs_bottom",
+     "favorito": "casa",
+     "texto": "3 primeiros vs 3 últimos"
+    }
+   ],
+   "liga": "Ligue 2",
+   "pais": "França",
+   "liga_id": "fra.2"
   }
  ]
 }

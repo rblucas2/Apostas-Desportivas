@@ -1,6 +1,31 @@
 {
- "atualizado_em": "2026-12-28T06:29:34+00:00",
+ "atualizado_em": "2026-12-28T22:26:56+00:00",
  "jogos": [
+  {
+   "id": "401876657",
+   "selecionado_em": "2026-12-28T22:26:56+00:00",
+   "estado": "pendente",
+   "data": "2027-01-04T19:45Z",
+   "liga": "Ligue 2",
+   "pais": "França",
+   "liga_id": "fra.2",
+   "casa": {
+    "nome": "Stade de Reims",
+    "posicao": 3,
+    "total": 18
+   },
+   "fora": {
+    "nome": "Stade Laval",
+    "posicao": 16,
+    "total": 18
+   },
+   "criterios": [
+    "top_vs_bottom"
+   ],
+   "favorito": "casa",
+   "aposta": "1",
+   "cota": null
+  },
   {
    "id": "401882752",
    "selecionado_em": "2026-12-27T22:15:19+00:00",
@@ -165,11 +190,11 @@
    "favorito": "casa",
    "aposta": "1",
    "cotas": {
-    "1": 1.15,
-    "2": 10.0,
-    "X": 5.75
+    "1": 1.17,
+    "2": 9.25,
+    "X": 5.6
    },
-   "cota": 1.15
+   "cota": 1.17
   },
   {
    "id": "401880675",
@@ -250,11 +275,11 @@
    "favorito": "casa",
    "aposta": "1",
    "cotas": {
-    "2": 6.1,
-    "1": 1.37,
-    "X": 4.05
+    "2": 6.6,
+    "1": 1.36,
+    "X": 4.3
    },
-   "cota": 1.37
+   "cota": 1.36
   },
   {
    "id": "401880034",

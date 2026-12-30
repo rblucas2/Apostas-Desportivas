@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T19:56:52+00:00",
+ "gerado_em": "2026-12-30T06:24:05+00:00",
  "cotas_atualizadas": true,
  "parametros": {
   "top_n": 3,
@@ -13,7 +13,7 @@
    "pais": "Portugal",
    "ok": true,
    "equipas": 18,
-   "jogos_agendados": 6,
+   "jogos_agendados": 5,
    "selecionados": 0,
    "com_resultados": 18,
    "resultados_em_falta": 0
@@ -33,7 +33,7 @@
    "pais": "Inglaterra",
    "ok": true,
    "equipas": 24,
-   "jogos_agendados": 14,
+   "jogos_agendados": 12,
    "selecionados": 1,
    "com_resultados": 24,
    "resultados_em_falta": 0
@@ -43,8 +43,8 @@
    "pais": "Inglaterra",
    "ok": true,
    "equipas": 24,
-   "jogos_agendados": 13,
-   "selecionados": 0,
+   "jogos_agendados": 12,
+   "selecionados": 1,
    "com_resultados": 24,
    "resultados_em_falta": 0
   },
@@ -335,11 +335,11 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 1.47,
-      "1": 6.0,
-      "X": 4.3
+      "2": 1.51,
+      "1": 5.75,
+      "X": 4.05
      },
-     "atualizado": "2026-12-29T19:56:55Z"
+     "atualizado": "2026-12-30T06:25:41Z"
     }
    }
   },
@@ -350,18 +350,18 @@
     "nome": "Middlesbrough",
     "posicao": 1,
     "total": 24,
-    "pontos": 45,
-    "jogos": 23,
-    "forma": "DVVVE",
-    "serie_derrotas": 1
+    "pontos": 48,
+    "jogos": 24,
+    "forma": "VDVVV",
+    "serie_derrotas": 0
    },
    "fora": {
     "nome": "Preston North End",
     "posicao": 24,
     "total": 24,
-    "pontos": 16,
-    "jogos": 23,
-    "forma": "EEDDE",
+    "pontos": 19,
+    "jogos": 24,
+    "forma": "VEEDD",
     "serie_derrotas": 0
    },
    "criterios": [
@@ -388,38 +388,38 @@
    "cotas_antigas": true
   },
   {
-   "id": "401880675",
+   "id": "401880025",
    "data": "2027-01-01T15:00Z",
    "casa": {
-    "nome": "Colchester United",
-    "posicao": 20,
+    "nome": "AFC Wimbledon",
+    "posicao": 21,
     "total": 24,
-    "pontos": 21,
+    "pontos": 20,
     "jogos": 21,
-    "forma": "DDVDD",
-    "serie_derrotas": 2
+    "forma": "DDDDE",
+    "serie_derrotas": 4
    },
    "fora": {
-    "nome": "Rotherham United",
-    "posicao": 24,
+    "nome": "Peterborough United",
+    "posicao": 20,
     "total": 24,
-    "pontos": 16,
-    "jogos": 20,
-    "forma": "DDDDV",
-    "serie_derrotas": 4
+    "pontos": 22,
+    "jogos": 22,
+    "forma": "VVEDE",
+    "serie_derrotas": 0
    },
    "criterios": [
     {
      "tipo": "serie_derrotas",
-     "equipa": "fora",
+     "equipa": "casa",
      "derrotas": 4,
-     "favorito": "casa",
-     "texto": "Rotherham United com 4 derrotas seguidas vs melhor classificado"
+     "favorito": "fora",
+     "texto": "AFC Wimbledon com 4 derrotas seguidas vs melhor classificado"
     }
    ],
-   "liga": "League Two",
+   "liga": "League One",
    "pais": "Inglaterra",
-   "liga_id": "eng.4"
+   "liga_id": "eng.3"
   },
   {
    "id": "401878496",
@@ -486,6 +486,40 @@
    "liga_id": "sco.1"
   },
   {
+   "id": "401880670",
+   "data": "2027-01-02T15:00Z",
+   "casa": {
+    "nome": "Northampton Town",
+    "posicao": 20,
+    "total": 24,
+    "pontos": 23,
+    "jogos": 22,
+    "forma": "VDEDD",
+    "serie_derrotas": 0
+   },
+   "fora": {
+    "nome": "Bristol Rovers",
+    "posicao": 22,
+    "total": 24,
+    "pontos": 20,
+    "jogos": 22,
+    "forma": "DDDDE",
+    "serie_derrotas": 4
+   },
+   "criterios": [
+    {
+     "tipo": "serie_derrotas",
+     "equipa": "fora",
+     "derrotas": 4,
+     "favorito": "casa",
+     "texto": "Bristol Rovers com 4 derrotas seguidas vs melhor classificado"
+    }
+   ],
+   "liga": "League Two",
+   "pais": "Inglaterra",
+   "liga_id": "eng.4"
+  },
+  {
    "id": "401879185",
    "data": "2027-01-02T15:00Z",
    "casa": {
@@ -524,7 +558,7 @@
       "2": 11.75,
       "X": 6.6
      },
-     "atualizado": "2026-12-29T19:56:55Z"
+     "atualizado": "2026-12-30T06:25:41Z"
     }
    }
   },

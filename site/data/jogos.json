@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T06:24:05+00:00",
+ "gerado_em": "2026-12-30T23:35:56+00:00",
  "cotas_atualizadas": true,
  "parametros": {
   "top_n": 3,
@@ -13,7 +13,7 @@
    "pais": "Portugal",
    "ok": true,
    "equipas": 18,
-   "jogos_agendados": 5,
+   "jogos_agendados": 4,
    "selecionados": 0,
    "com_resultados": 18,
    "resultados_em_falta": 0
@@ -23,8 +23,8 @@
    "pais": "Inglaterra",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 22,
-   "selecionados": 2,
+   "jogos_agendados": 19,
+   "selecionados": 3,
    "com_resultados": 20,
    "resultados_em_falta": 0
   },
@@ -103,7 +103,7 @@
    "pais": "Itália",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 13,
+   "jogos_agendados": 18,
    "selecionados": 0,
    "com_resultados": 20,
    "resultados_em_falta": 0
@@ -183,7 +183,7 @@
    "pais": "Escócia",
    "ok": true,
    "equipas": 12,
-   "jogos_agendados": 12,
+   "jogos_agendados": 6,
    "selecionados": 1,
    "com_resultados": 12,
    "resultados_em_falta": 0
@@ -301,49 +301,6 @@
  ],
  "jogos": [
   {
-   "id": "401879191",
-   "data": "2026-12-30T19:30Z",
-   "casa": {
-    "nome": "Fulham",
-    "posicao": 18,
-    "total": 20,
-    "pontos": 13,
-    "jogos": 17,
-    "forma": "DDDEE",
-    "serie_derrotas": 3
-   },
-   "fora": {
-    "nome": "Arsenal",
-    "posicao": 1,
-    "total": 20,
-    "pontos": 38,
-    "jogos": 17,
-    "forma": "EVVEE",
-    "serie_derrotas": 0
-   },
-   "criterios": [
-    {
-     "tipo": "top_vs_bottom",
-     "favorito": "fora",
-     "texto": "3 primeiros vs 3 últimos"
-    }
-   ],
-   "liga": "Premier League",
-   "pais": "Inglaterra",
-   "liga_id": "eng.1",
-   "cotas": {
-    "betclic_fr": {
-     "titulo": "Betclic (FR)",
-     "cotas": {
-      "2": 1.51,
-      "1": 5.75,
-      "X": 4.05
-     },
-     "atualizado": "2026-12-30T06:25:41Z"
-    }
-   }
-  },
-  {
    "id": "401879661",
    "data": "2027-01-01T15:00Z",
    "casa": {
@@ -460,19 +417,19 @@
     "nome": "Heart of Midlothian",
     "posicao": 3,
     "total": 12,
-    "pontos": 38,
-    "jogos": 19,
-    "forma": "VDVVV",
+    "pontos": 39,
+    "jogos": 20,
+    "forma": "EVDVV",
     "serie_derrotas": 0
    },
    "fora": {
     "nome": "Kilmarnock",
-    "posicao": 12,
+    "posicao": 11,
     "total": 12,
-    "pontos": 18,
-    "jogos": 20,
-    "forma": "DDVVD",
-    "serie_derrotas": 2
+    "pontos": 21,
+    "jogos": 21,
+    "forma": "VDDVV",
+    "serie_derrotas": 0
    },
    "criterios": [
     {
@@ -526,9 +483,9 @@
     "nome": "Arsenal",
     "posicao": 1,
     "total": 20,
-    "pontos": 38,
-    "jogos": 17,
-    "forma": "EVVEE",
+    "pontos": 41,
+    "jogos": 18,
+    "forma": "VEVVE",
     "serie_derrotas": 0
    },
    "fora": {
@@ -536,9 +493,9 @@
     "posicao": 20,
     "total": 20,
     "pontos": 13,
-    "jogos": 17,
-    "forma": "EDDDD",
-    "serie_derrotas": 0
+    "jogos": 18,
+    "forma": "DEDDD",
+    "serie_derrotas": 1
    },
    "criterios": [
     {
@@ -554,11 +511,56 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "1": 1.16,
-      "2": 11.75,
-      "X": 6.6
+      "1": 1.13,
+      "2": 13.5,
+      "X": 6.9
      },
-     "atualizado": "2026-12-30T06:25:41Z"
+     "atualizado": "2026-12-30T23:38:10Z"
+    }
+   }
+  },
+  {
+   "id": "401879179",
+   "data": "2027-01-02T15:00Z",
+   "casa": {
+    "nome": "Nottingham Forest",
+    "posicao": 13,
+    "total": 20,
+    "pontos": 19,
+    "jogos": 18,
+    "forma": "EDVEE",
+    "serie_derrotas": 0
+   },
+   "fora": {
+    "nome": "Fulham",
+    "posicao": 18,
+    "total": 20,
+    "pontos": 13,
+    "jogos": 18,
+    "forma": "DDDDE",
+    "serie_derrotas": 4
+   },
+   "criterios": [
+    {
+     "tipo": "serie_derrotas",
+     "equipa": "fora",
+     "derrotas": 4,
+     "favorito": "casa",
+     "texto": "Fulham com 4 derrotas seguidas vs melhor classificado"
+    }
+   ],
+   "liga": "Premier League",
+   "pais": "Inglaterra",
+   "liga_id": "eng.1",
+   "cotas": {
+    "betclic_fr": {
+     "titulo": "Betclic (FR)",
+     "cotas": {
+      "2": 3.93,
+      "1": 1.84,
+      "X": 3.32
+     },
+     "atualizado": "2026-12-30T23:38:10Z"
     }
    }
   },
@@ -683,6 +685,51 @@
    "liga": "Ligue 2",
    "pais": "França",
    "liga_id": "fra.2"
+  },
+  {
+   "id": "401879173",
+   "data": "2027-01-06T19:30Z",
+   "casa": {
+    "nome": "Fulham",
+    "posicao": 18,
+    "total": 20,
+    "pontos": 13,
+    "jogos": 18,
+    "forma": "DDDDE",
+    "serie_derrotas": 4
+   },
+   "fora": {
+    "nome": "Tottenham Hotspur",
+    "posicao": 12,
+    "total": 20,
+    "pontos": 24,
+    "jogos": 18,
+    "forma": "EVDDE",
+    "serie_derrotas": 0
+   },
+   "criterios": [
+    {
+     "tipo": "serie_derrotas",
+     "equipa": "casa",
+     "derrotas": 4,
+     "favorito": "fora",
+     "texto": "Fulham com 4 derrotas seguidas vs melhor classificado"
+    }
+   ],
+   "liga": "Premier League",
+   "pais": "Inglaterra",
+   "liga_id": "eng.1",
+   "cotas": {
+    "betclic_fr": {
+     "titulo": "Betclic (FR)",
+     "cotas": {
+      "1": 3.27,
+      "2": 1.98,
+      "X": 3.47
+     },
+     "atualizado": "2026-12-30T23:38:10Z"
+    }
+   }
   }
  ]
 }

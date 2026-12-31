@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T06:19:30+00:00",
+ "gerado_em": "2026-12-31T19:50:02+00:00",
  "cotas_atualizadas": true,
  "parametros": {
   "top_n": 3,
@@ -103,7 +103,7 @@
    "pais": "Itália",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 18,
+   "jogos_agendados": 20,
    "selecionados": 0,
    "com_resultados": 20,
    "resultados_em_falta": 0
@@ -335,14 +335,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "1": 1.17,
-      "2": 9.25,
-      "X": 5.6
+      "1": 1.24,
+      "2": 8.0,
+      "X": 5.25
      },
-     "atualizado": "2026-12-28T22:26:01Z"
+     "atualizado": "2026-12-31T19:50:38Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401880025",

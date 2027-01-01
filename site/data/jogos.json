@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T19:50:02+00:00",
+ "gerado_em": "2027-01-01T06:52:50+00:00",
  "cotas_atualizadas": true,
  "parametros": {
   "top_n": 3,
@@ -23,7 +23,7 @@
    "pais": "Inglaterra",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 19,
+   "jogos_agendados": 20,
    "selecionados": 3,
    "com_resultados": 20,
    "resultados_em_falta": 0
@@ -335,11 +335,11 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "1": 1.24,
+      "1": 1.27,
       "2": 8.0,
-      "X": 5.25
+      "X": 5.4
      },
-     "atualizado": "2026-12-31T19:50:38Z"
+     "atualizado": "2027-01-01T06:52:40Z"
     }
    }
   },
@@ -510,14 +510,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "1": 1.13,
-      "2": 13.5,
-      "X": 6.9
+      "1": 1.14,
+      "2": 15.0,
+      "X": 7.5
      },
-     "atualizado": "2026-12-30T23:38:10Z"
+     "atualizado": "2027-01-01T06:53:55Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401879179",
@@ -556,14 +555,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 3.93,
+      "2": 4.05,
       "1": 1.84,
-      "X": 3.32
+      "X": 3.45
      },
-     "atualizado": "2026-12-30T23:38:10Z"
+     "atualizado": "2027-01-01T06:53:55Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401876362",
@@ -724,14 +722,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "1": 3.27,
-      "2": 1.98,
-      "X": 3.47
+      "1": 3.32,
+      "2": 1.97,
+      "X": 3.45
      },
-     "atualizado": "2026-12-30T23:38:10Z"
+     "atualizado": "2027-01-01T06:53:55Z"
     }
-   },
-   "cotas_antigas": true
+   }
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T19:51:42+00:00",
+ "gerado_em": "2027-01-02T06:11:02+00:00",
  "cotas_atualizadas": true,
  "parametros": {
   "top_n": 3,
@@ -23,7 +23,7 @@
    "pais": "Inglaterra",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 20,
+   "jogos_agendados": 19,
    "selecionados": 3,
    "com_resultados": 20,
    "resultados_em_falta": 0
@@ -63,7 +63,7 @@
    "pais": "Espanha",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 10,
+   "jogos_agendados": 11,
    "selecionados": 1,
    "com_resultados": 20,
    "resultados_em_falta": 0
@@ -433,11 +433,11 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "1": 1.12,
-      "2": 16.0,
+      "1": 1.14,
+      "2": 17.0,
       "X": 8.0
      },
-     "atualizado": "2027-01-01T19:51:46Z"
+     "atualizado": "2027-01-02T06:11:41Z"
     }
    }
   },
@@ -478,11 +478,11 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 4.1,
-      "1": 1.83,
-      "X": 3.45
+      "2": 4.35,
+      "1": 1.82,
+      "X": 3.55
      },
-     "atualizado": "2027-01-01T19:51:46Z"
+     "atualizado": "2027-01-02T06:11:41Z"
     }
    }
   },
@@ -521,14 +521,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 7.25,
-      "1": 1.31,
-      "X": 5.0
+      "2": 7.5,
+      "1": 1.33,
+      "X": 5.1
      },
-     "atualizado": "2026-12-27T22:16:30Z"
+     "atualizado": "2027-01-02T06:13:15Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401882752",
@@ -567,14 +566,13 @@
     "betclic_fr": {
      "titulo": "Betclic (FR)",
      "cotas": {
-      "2": 2.53,
+      "2": 2.67,
       "1": 2.42,
-      "X": 3.43
+      "X": 3.42
      },
-     "atualizado": "2026-12-27T22:15:16Z"
+     "atualizado": "2027-01-02T06:12:29Z"
     }
-   },
-   "cotas_antigas": true
+   }
   },
   {
    "id": "401876657",
@@ -649,7 +647,7 @@
       "2": 1.97,
       "X": 3.43
      },
-     "atualizado": "2027-01-01T19:51:46Z"
+     "atualizado": "2027-01-02T06:11:41Z"
     }
    }
   }

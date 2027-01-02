@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-02T06:11:02+00:00",
+ "gerado_em": "2027-01-02T13:44:22+00:00",
  "cotas_atualizadas": true,
  "parametros": {
   "top_n": 3,
@@ -23,7 +23,7 @@
    "pais": "Inglaterra",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 19,
+   "jogos_agendados": 18,
    "selecionados": 3,
    "com_resultados": 20,
    "resultados_em_falta": 0
@@ -43,8 +43,8 @@
    "pais": "Inglaterra",
    "ok": true,
    "equipas": 24,
-   "jogos_agendados": 3,
-   "selecionados": 0,
+   "jogos_agendados": 5,
+   "selecionados": 1,
    "com_resultados": 24,
    "resultados_em_falta": 0
   },
@@ -103,7 +103,7 @@
    "pais": "Itália",
    "ok": true,
    "equipas": 20,
-   "jogos_agendados": 20,
+   "jogos_agendados": 19,
    "selecionados": 0,
    "com_resultados": 20,
    "resultados_em_falta": 0
@@ -183,7 +183,7 @@
    "pais": "Escócia",
    "ok": true,
    "equipas": 12,
-   "jogos_agendados": 6,
+   "jogos_agendados": 5,
    "selecionados": 1,
    "com_resultados": 12,
    "resultados_em_falta": 0
@@ -439,7 +439,8 @@
      },
      "atualizado": "2027-01-02T06:11:41Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401879179",
@@ -484,7 +485,8 @@
      },
      "atualizado": "2027-01-02T06:11:41Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401876362",
@@ -527,7 +529,8 @@
      },
      "atualizado": "2027-01-02T06:13:15Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401882752",
@@ -572,7 +575,8 @@
      },
      "atualizado": "2027-01-02T06:12:29Z"
     }
-   }
+   },
+   "cotas_antigas": true
   },
   {
    "id": "401876657",
@@ -649,7 +653,42 @@
      },
      "atualizado": "2027-01-02T06:11:41Z"
     }
-   }
+   },
+   "cotas_antigas": true
+  },
+  {
+   "id": "401880004",
+   "data": "2027-01-09T12:30Z",
+   "casa": {
+    "nome": "Oxford United",
+    "posicao": 3,
+    "total": 24,
+    "pontos": 40,
+    "jogos": 23,
+    "forma": "DDDVD",
+    "serie_derrotas": 3
+   },
+   "fora": {
+    "nome": "AFC Wimbledon",
+    "posicao": 21,
+    "total": 24,
+    "pontos": 20,
+    "jogos": 22,
+    "forma": "DDDDD",
+    "serie_derrotas": 5
+   },
+   "criterios": [
+    {
+     "tipo": "serie_derrotas",
+     "equipa": "fora",
+     "derrotas": 5,
+     "favorito": "casa",
+     "texto": "AFC Wimbledon com 5 derrotas seguidas vs melhor classificado"
+    }
+   ],
+   "liga": "League One",
+   "pais": "Inglaterra",
+   "liga_id": "eng.3"
   }
  ]
 }
